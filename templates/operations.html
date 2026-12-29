@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container section-padding">
+    <div class="page-header" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+        <div>
+            <h1 class="page-title" style="margin-bottom:4px" data-i18n="operations.title">Operations Board</h1>
+            <p class="text-muted" data-i18n="operations.subtitle">Plan and track farm work across your fields</p>
+        </div>
+        <button class="btn btn-primary" onclick="openOperationModal()">
+            <i class="fa-solid fa-plus"></i> <span data-i18n="operations.new_operation">New Operation</span>
+        </button>
+    </div>
+
+    <!-- Stats -->
+    <div class="grid grid-4" style="margin-bottom:24px" id="opStatsRow">
+        <div class="stat-card card" style="padding:16px">
+            <div class="stat-label" data-i18n="operations.total">Total</div>
+            <div class="stat-value" id="statTotal">0</div>
+        </div>
+        <div class="stat-card card" style="padding:16px">
+            <div class="stat-label" data-i18n="operations.planned">Planned</div>
+            <div class="stat-value" id="statPlanned" style="color:var(--agri-text-secondary,#5B6B62)">0</div>
+        </div>
+        <div class="stat-card card" style="padding:16px">
+            <div class="stat-label" data-i18n="operations.in_progress">In Progress</div>
+            <div class="stat-value" id="statInProgress" style="color:#F59E0B">0</div>
+        </div>
+        <div class="stat-card card" style="padding:16px">
+            <div class="stat-label" data-i18n="operations.completed">Completed</div>
+            <div class="stat-value" id="statCompleted" style="color:#10B981">0</div>
+        </div>
+    </div>
+
+    <!-- Filters -->
+    <div class="filter-bar" style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px">
+        <select class="form-select" id="filterField" onchange="loadOperations()" style="width:auto;min-width:160px">
+            <option value="" data-i18n="operations.all_fields">All Fields</option>
+            {% for f in fields %}
+            <option value="{{ f.id }}">{{ f.name }}</option>
+            {% endfor %}
+        </select>
+        <select class="form-select" id="filterType" onchange="loadOperations()" style="width:auto;min-width:160px">
+            <option value="" data-i18n="operations.all_types">All Types</option>
+            <option>Planting</option><option>Irrigation</option><option>Fertilization</option>
+            <option>Spraying</option><option>Soil Sampling</option><option>Field Scouting</option>
+            <option>Harvest</option><option>Maintenance</option><option>Other</option>
+        </select>
+    </div>
+
+    <!-- Kanban Board -->
+    <div class="kanban-board" id="kanbanBoard">
+        <div class="kanban-column" data-status="Planned">
+            <div class="kanban-column-header">
+                <span><span class="status-dot planned"></span> <span data-i18n="operations.planned">Planned</span></span>
+                <span class="badge badge-neutral kanban-column-count" id="countPlanned">0</span>
+            </div>
+            <div class="kanban-cards" id="cardsPlanned"></div>
+        </div>
+        <div class="kanban-column" data-status="In Progress">
+            <div class="kanban-column-header">
+                <span><span class="status-dot in-progress"></span> <span data-i18n="operations.in_progress">In Progress</span></span>
+                <span class="badge badge-neutral kanban-column-count" id="countInProgress">0</span>
+            </div>
+            <div class="kanban-cards" id="cardsInProgress"></div>
+        </div>
+        <div class="kanban-column" data-status="Completed">
+            <div class="kanban-column-header">
+                <span><span class="status-dot completed"></span> <span data-i18n="operations.completed">Completed</span></span>
+                <span class="badge badge-neutral kanban-column-count" id="countCompleted">0</span>
+            </div>
+            <div class="kanban-cards" id="cardsCompleted"></div>
+        </div>
+        <div class="kanban-column" data-status="Overdue">
+            <div class="kanban-column-header">
+                <span><span class="status-dot overdue"></span> <span data-i18n="operations.overdue">Overdue</span></span>
+                <span class="badge badge-danger kanban-column-count" id="countOverdue">0</span>
+            </div>
+            <div class="kanban-cards" id="cardsOverdue"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Operation Modal -->
+<div class="modal-overlay" id="operationModal" style="display:none">
+    <div class="modal">
+        <div class="modal-header">
+            <h3 class="modal-title" id="opModalTitle">Create Operation</h3>
+            <button class="modal-close" onclick="closeOperationModal()">&times;</button>
+        </div>
+        <div class="modal-body">
+            <form id="operationForm">
+                <input type="hidden" id="opId" value="">
+                <div class="form-group"><label class="form-label">Title *</label><input type="text" class="form-input" id="opTitle" required placeholder="e.g. Apply urea fertilizer"></div>
+                <div style="display:flex;gap:12px">
+                    <div class="form-group" style="flex:1"><label class="form-label">Type *</label>
+                        <select class="form-select" id="opType" required>
+                            <option value="">Select type</option>
+                            <option>Planting</option><option>Irrigation</option><option>Fertilization</option>
+                            <option>Spraying</option><option>Soil Sampling</option><option>Field Scouting</option>
+                            <option>Harvest</option><option>Maintenance</option><option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group" style="flex:1"><label class="form-label">Priority</label>
+                        <select class="form-select" id="opPriority"><option>Medium</option><option>Low</option><option>High</option></select>
+                    </div>
+                </div>
+                <div style="display:flex;gap:12px">
+                    <div class="form-group" style="flex:1"><label class="form-label">Planned Date</label><input type="date" class="form-input" id="opDate"></div>
+                    <div class="form-group" style="flex:1"><label class="form-label">Status</label>
+                        <select class="form-select" id="opStatus"><option>Planned</option><option>In Progress</option><option>Completed</option></select>
+                    </div>
+                </div>
+                <div class="form-group"><label class="form-label">Field</label>
+                    <select class="form-select" id="opFieldId">
+                        <option value="">No field</option>
+                        {% for f in fields %}
+                        <option value="{{ f.id }}">{{ f.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="form-group"><label class="form-label">Notes</label><textarea class="form-textarea" id="opNotes" rows="3" placeholder="Details"></textarea></div>
+            </form>
+        </div>
+        <div class="modal-footer">
+            <button class="btn btn-secondary" onclick="closeOperationModal()">Cancel</button>
+            <button class="btn btn-primary" onclick="saveOperation()">Save</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function() { loadOperations(); });
+</script>
+{% endblock %}

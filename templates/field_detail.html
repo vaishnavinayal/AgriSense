@@ -1,0 +1,370 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container section-padding">
+    <!-- Breadcrumb & Header -->
+    <div style="margin-bottom:8px">
+        <a href="{{ url_for('main.farm') }}" class="text-muted" style="text-decoration:none;font-size:13px">
+            <i class="fa-solid fa-arrow-left" style="margin-right:4px"></i> My Farm
+        </a>
+    </div>
+    <div class="page-header" style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:24px">
+        <div>
+            <h1 class="page-title" style="margin-bottom:4px">{{ field.name }}</h1>
+            <p class="text-muted" style="margin:0">
+                {% if field.area %}{{ field.area }} · {% endif %}
+                {% if field.current_crop %}{{ field.current_crop }} · {% endif %}
+                {% if field.season %}{{ field.season }}{% endif %}
+            </p>
+        </div>
+        <div style="display:flex;gap:8px">
+            <button class="btn btn-secondary btn-sm" onclick="editFieldFromDetail()">
+                <i class="fa-solid fa-pen"></i> Edit
+            </button>
+            <button class="btn btn-danger btn-sm" onclick="deleteField({{ field.id }})">
+                <i class="fa-solid fa-trash"></i> Delete
+            </button>
+        </div>
+    </div>
+
+    <!-- Info Cards -->
+    <div class="grid grid-4" style="margin-bottom:24px">
+        <div class="card" style="padding:16px">
+            <div class="stat-label">Area</div>
+            <div class="stat-value" style="font-size:18px">{{ field.area or '—' }}</div>
+        </div>
+        <div class="card" style="padding:16px">
+            <div class="stat-label">Current Crop</div>
+            <div class="stat-value" style="font-size:18px">{{ field.current_crop|default('Not set', true)|title }}</div>
+        </div>
+        <div class="card" style="padding:16px">
+            <div class="stat-label">Season</div>
+            <div class="stat-value" style="font-size:18px">{{ field.season or 'Not set' }}</div>
+        </div>
+        <div class="card" style="padding:16px">
+            <div class="stat-label">Created</div>
+            <div class="stat-value" style="font-size:18px">{{ field.created_at[:10] if field.created_at else '—' }}</div>
+        </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs" id="fieldTabs">
+        <div class="tab-item active" onclick="switchTab('fieldTabs','overview')">Overview</div>
+        <div class="tab-item" onclick="switchTab('fieldTabs','intelligence')">Intelligence</div>
+        <div class="tab-item" onclick="switchTab('fieldTabs','operations')">Operations</div>
+        <div class="tab-item" onclick="switchTab('fieldTabs','history')">History</div>
+    </div>
+
+    <!-- Tab: Overview -->
+    <div class="tab-pane active" data-tab="overview">
+        <div class="grid grid-2" style="margin-top:20px">
+            <!-- Latest Analysis -->
+            <div class="card">
+                <div class="card-header"><h3 class="card-title">Latest Analysis</h3></div>
+                {% set latest = None %}
+                {% for a in activities if a.activity_type == 'crop_recommendation' %}
+                    {% if loop.first %}{% set _ = namespace(found=a) %}
+                    <div style="display:flex;align-items:center;gap:16px;margin-bottom:12px">
+                        <div style="width:48px;height:48px;border-radius:12px;background:var(--agri-success-bg,#D1FAE5);display:flex;align-items:center;justify-content:center">
+                            <i class="fa-solid fa-seedling" style="color:var(--agri-primary,#1A6B3C);font-size:20px"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold" style="font-size:18px">{{ (a.metadata.predicted_crop if a.metadata else 'Unknown')|title }}</div>
+                            <span class="badge badge-success">{{ '%.1f'|format(a.metadata.confidence if a.metadata and a.metadata.confidence else 0) }}% confidence</span>
+                        </div>
+                    </div>
+                    {% if a.metadata %}
+                    <div style="display:flex;gap:12px;flex-wrap:wrap">
+                        {% if a.metadata.soil_health %}
+                        <span class="badge {% if a.metadata.soil_health == 'Good' %}badge-success{% elif a.metadata.soil_health == 'Fair' %}badge-warning{% else %}badge-danger{% endif %}">
+                            Soil: {{ a.metadata.soil_health }}
+                        </span>
+                        {% endif %}
+                        {% if a.metadata.fertilizer_status %}
+                        <span class="badge badge-info">Fertilizer: {{ a.metadata.fertilizer_status }}</span>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+                    {% endif %}
+                {% else %}
+                    <div class="empty-state" style="padding:24px">
+                        <div class="empty-state-icon"><i class="fa-solid fa-flask"></i></div>
+                        <div class="empty-state-title">No analysis yet</div>
+                        <p class="empty-state-text">Switch to the Intelligence tab to run a crop recommendation.</p>
+                    </div>
+                {% endfor %}
+            </div>
+
+            <!-- Upcoming Operations -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Upcoming Operations</h3>
+                    <button class="btn btn-sm btn-outline" onclick="switchTab('fieldTabs','operations')">View All</button>
+                </div>
+                {% set upcoming = operations|selectattr('status','in',['Planned','In Progress'])|list %}
+                {% if upcoming %}
+                    {% for op in upcoming[:5] %}
+                    <div style="display:flex;align-items:center;gap:12px;padding:10px 0;{% if not loop.last %}border-bottom:1px solid var(--agri-border,#E2E8E5);{% endif %}">
+                        <span class="status-dot {{ op.status|lower|replace(' ','-') }}"></span>
+                        <div style="flex:1">
+                            <div class="font-semibold" style="font-size:13px">{{ op.title }}</div>
+                            <div class="text-muted" style="font-size:12px">{{ op.operation_type }} · {{ op.planned_date or 'No date' }}</div>
+                        </div>
+                        <span class="badge badge-neutral">{{ op.status }}</span>
+                    </div>
+                    {% endfor %}
+                {% else %}
+                    <p class="text-muted" style="margin:16px 0">No upcoming operations for this field.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+    <!-- Tab: Intelligence -->
+    <div class="tab-pane" data-tab="intelligence">
+        <div style="margin-top:20px">
+            <div class="grid layout-sidebar-main">
+                <!-- Form sidebar -->
+                <div class="sidebar">
+                    <div class="card form-card">
+                        <h3 class="card-title" style="margin-bottom:16px">Soil & Climate Parameters</h3>
+                        {% if samples %}
+                        <div class="sample-data-actions" style="margin-bottom:16px">
+                            <p class="text-muted" style="font-size:12px;margin-bottom:8px">Try sample data:</p>
+                            <div class="sample-buttons" style="display:flex;flex-wrap:wrap;gap:6px">
+                                {% for s in samples %}
+                                <button type="button" class="btn btn-sm btn-outline sample-btn"
+                                    data-n="{{ s.N }}" data-p="{{ s.P }}" data-k="{{ s.K }}"
+                                    data-temp="{{ s.temperature }}" data-hum="{{ s.humidity }}"
+                                    data-ph="{{ s.ph }}" data-rain="{{ s.rainfall }}">{{ s.name }}</button>
+                                {% endfor %}
+                            </div>
+                        </div>
+                        {% endif %}
+                        <form id="predictionForm" data-field-id="{{ field.id }}">
+                            <div class="form-group">
+                                <label class="form-label">Nitrogen (N) <span class="unit">kg/ha</span></label>
+                                <input type="number" class="form-input" id="N" name="N" min="0" max="150" step="1" required placeholder="0–150">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Phosphorus (P) <span class="unit">kg/ha</span></label>
+                                <input type="number" class="form-input" id="P" name="P" min="0" max="150" step="1" required placeholder="0–150">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Potassium (K) <span class="unit">kg/ha</span></label>
+                                <input type="number" class="form-input" id="K" name="K" min="0" max="250" step="1" required placeholder="0–250">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Temperature <span class="unit">°C</span></label>
+                                <input type="number" class="form-input" id="temperature" name="temperature" min="0" max="50" step="0.1" required placeholder="0–50">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Humidity <span class="unit">%</span></label>
+                                <input type="number" class="form-input" id="humidity" name="humidity" min="0" max="100" step="0.1" required placeholder="0–100">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">pH</label>
+                                <input type="number" class="form-input" id="ph" name="ph" min="0" max="14" step="0.1" required placeholder="0–14">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Rainfall <span class="unit">mm</span></label>
+                                <input type="number" class="form-input" id="rainfall" name="rainfall" min="0" max="400" step="0.1" required placeholder="0–400">
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="analyzeBtn">
+                                <span class="btn-text"><i class="fa-solid fa-magnifying-glass-chart"></i> Analyze Field</span>
+                                <span class="spinner hidden"></span>
+                            </button>
+                            <div id="formError" class="alert alert-danger hidden" style="margin-top:12px"></div>
+                        </form>
+                    </div>
+                </div>
+                <!-- Results area -->
+                <div class="main-content-area">
+                    <div id="initialState">
+                        <div class="empty-state">
+                            <div class="empty-state-icon"><i class="fa-solid fa-seedling"></i></div>
+                            <div class="empty-state-title">Run Field Analysis</div>
+                            <p class="empty-state-text">Enter soil and climate parameters to get a crop recommendation for this field.</p>
+                        </div>
+                    </div>
+                    <div id="resultsSection" class="hidden results-container">
+                        <div class="primary-result-card card" style="text-align:center;padding:32px;margin-bottom:20px">
+                            <div class="result-title text-muted" style="font-size:13px;margin-bottom:4px">Recommended Crop</div>
+                            <div class="predicted-crop-display"><span class="crop-name text-primary" id="predictedCropName"></span></div>
+                            <div class="confidence-wrapper" style="display:flex;justify-content:center;margin:16px 0">
+                                <div class="confidence-circle" id="confidenceCircle"><span class="confidence-value" id="confidenceValue"></span></div>
+                            </div>
+                            <div class="confidence-label text-muted" style="font-size:12px">Model Confidence</div>
+                            <div class="model-info text-muted" style="font-size:12px;margin-top:8px" id="modelInfoText"></div>
+                        </div>
+                        <div class="grid grid-2" style="margin-bottom:20px">
+                            <div class="card"><h4 class="card-title" style="margin-bottom:12px">Top Predictions</h4><ul class="top-predictions-list" id="topPredictionsList"></ul></div>
+                            <div class="card"><h4 class="card-title" style="margin-bottom:12px">Soil Health</h4><div id="soilBadges"></div><div id="phInterpretation" style="margin-top:12px"></div></div>
+                        </div>
+                        <div class="card" style="margin-bottom:20px"><h4 class="card-title" style="margin-bottom:12px">Feature Analysis</h4><div class="table-responsive"><table class="data-table"><thead><tr><th>Feature</th><th>Input</th><th>Dataset Range</th><th>Status</th></tr></thead><tbody id="featureAnalysisTable"></tbody></table></div></div>
+                        <div class="card" style="margin-bottom:20px"><h4 class="card-title" style="margin-bottom:12px">Feature Importance</h4><div id="featureImportanceContainer"></div></div>
+                        <div class="card fertilizer-card" style="margin-bottom:20px"><h4 class="card-title" style="margin-bottom:12px">Fertilizer Guidance</h4><div id="fertilizerRecommendations"></div></div>
+                        <button class="btn btn-secondary btn-block" id="resetBtn"><i class="fa-solid fa-rotate-left"></i> New Analysis</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tab: Operations -->
+    <div class="tab-pane" data-tab="operations">
+        <div style="margin-top:20px">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+                <h3 class="section-title" style="margin:0">Field Operations</h3>
+                <button class="btn btn-primary btn-sm" onclick="openOperationModal(null, {{ field.id }})">
+                    <i class="fa-solid fa-plus"></i> New Operation
+                </button>
+            </div>
+            {% if operations %}
+                {% for op in operations %}
+                <div class="card" style="padding:16px;margin-bottom:10px;border-left:3px solid {% if op.priority=='High' %}#EF4444{% elif op.priority=='Low' %}#10B981{% else %}#F59E0B{% endif %}">
+                    <div style="display:flex;justify-content:space-between;align-items:flex-start">
+                        <div>
+                            <div class="font-semibold">{{ op.title }}</div>
+                            <div class="text-muted" style="font-size:12px;margin-top:4px">
+                                {{ op.operation_type }} · {{ op.planned_date or 'No date' }}
+                            </div>
+                            {% if op.notes %}<p class="text-muted" style="font-size:12px;margin-top:4px">{{ op.notes[:80] }}</p>{% endif %}
+                        </div>
+                        <div style="display:flex;gap:6px;align-items:center">
+                            <span class="badge {% if op.status=='Completed' %}badge-success{% elif op.status=='Overdue' %}badge-danger{% elif op.status=='In Progress' %}badge-warning{% else %}badge-neutral{% endif %}">
+                                {{ op.status }}
+                            </span>
+                            <div style="position:relative" class="op-actions">
+                                <button class="btn btn-icon btn-sm" onclick="this.nextElementSibling.style.display=this.nextElementSibling.style.display==='block'?'none':'block'" style="font-size:14px">⋮</button>
+                                <div style="display:none;position:absolute;right:0;top:100%;background:white;border:1px solid var(--agri-border,#E2E8E5);border-radius:8px;padding:4px;z-index:10;min-width:140px;box-shadow:var(--agri-shadow-hover)">
+                                    {% if op.status != 'Completed' %}<button class="btn btn-sm btn-block" style="justify-content:flex-start" onclick="updateOperationStatus({{ op.id }}, 'In Progress')">▶ In Progress</button>{% endif %}
+                                    {% if op.status != 'Completed' %}<button class="btn btn-sm btn-block" style="justify-content:flex-start" onclick="updateOperationStatus({{ op.id }}, 'Completed')">✓ Complete</button>{% endif %}
+                                    <button class="btn btn-sm btn-block btn-danger" style="justify-content:flex-start" onclick="deleteOperation({{ op.id }})">✕ Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            {% else %}
+                <div class="empty-state">
+                    <div class="empty-state-icon"><i class="fa-solid fa-list-check"></i></div>
+                    <div class="empty-state-title">No operations</div>
+                    <p class="empty-state-text">Plan field work by creating your first operation.</p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Tab: History -->
+    <div class="tab-pane" data-tab="history">
+        <div style="margin-top:20px">
+            {% if activities %}
+            <div class="activity-timeline">
+                {% for a in activities %}
+                <div class="activity-item">
+                    <div class="activity-dot {% if a.activity_type == 'crop_recommendation' %}recommendation{% elif a.activity_type == 'operation_completed' %}completed{% elif a.activity_type == 'operation_created' %}operation{% else %}field-update{% endif %}"></div>
+                    <div class="activity-content">
+                        <div style="font-size:14px">{{ a.description }}</div>
+                        <div class="activity-time">{{ a.created_at[:16] if a.created_at else '' }}</div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="empty-state">
+                <div class="empty-state-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                <div class="empty-state-title">No activity yet</div>
+                <p class="empty-state-text">Activities will appear here as you analyze this field and manage operations.</p>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+<!-- Field Edit Modal -->
+<div class="modal-overlay" id="fieldModal" style="display:none">
+    <div class="modal">
+        <div class="modal-header">
+            <h3 class="modal-title" id="fieldModalTitle">Edit Field</h3>
+            <button class="modal-close" onclick="closeFieldModal()">&times;</button>
+        </div>
+        <div class="modal-body">
+            <form id="fieldForm">
+                <input type="hidden" id="fieldId" value="{{ field.id }}">
+                <div class="form-group"><label class="form-label">Field Name *</label><input type="text" class="form-input" id="fieldName" value="{{ field.name }}" required></div>
+                <div style="display:flex;gap:12px">
+                    <div class="form-group" style="flex:1"><label class="form-label">Area</label><input type="text" class="form-input" id="fieldArea" value="{{ field.area or '' }}"></div>
+                    <div class="form-group" style="flex:1"><label class="form-label">Season</label>
+                        <select class="form-select" id="fieldSeason">
+                            <option value="">Select</option>
+                            <option {% if field.season=='Kharif' %}selected{% endif %}>Kharif</option>
+                            <option {% if field.season=='Rabi' %}selected{% endif %}>Rabi</option>
+                            <option {% if field.season=='Zaid' %}selected{% endif %}>Zaid</option>
+                            <option {% if field.season=='Year-round' %}selected{% endif %}>Year-round</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group"><label class="form-label">Current Crop</label><input type="text" class="form-input" id="fieldCrop" value="{{ field.current_crop or '' }}"></div>
+                <div class="form-group"><label class="form-label">Notes</label><textarea class="form-textarea" id="fieldNotes" rows="3">{{ field.notes or '' }}</textarea></div>
+            </form>
+        </div>
+        <div class="modal-footer">
+            <button class="btn btn-secondary" onclick="closeFieldModal()">Cancel</button>
+            <button class="btn btn-primary" onclick="saveField()">Save Changes</button>
+        </div>
+    </div>
+</div>
+
+<!-- Operation Modal -->
+<div class="modal-overlay" id="operationModal" style="display:none">
+    <div class="modal">
+        <div class="modal-header">
+            <h3 class="modal-title" id="opModalTitle">Create Operation</h3>
+            <button class="modal-close" onclick="closeOperationModal()">&times;</button>
+        </div>
+        <div class="modal-body">
+            <form id="operationForm">
+                <input type="hidden" id="opId" value="">
+                <input type="hidden" id="opFieldId" value="{{ field.id }}">
+                <div class="form-group"><label class="form-label">Title *</label><input type="text" class="form-input" id="opTitle" required placeholder="e.g. Apply urea fertilizer"></div>
+                <div style="display:flex;gap:12px">
+                    <div class="form-group" style="flex:1"><label class="form-label">Type *</label>
+                        <select class="form-select" id="opType" required>
+                            <option value="">Select type</option>
+                            <option>Planting</option><option>Irrigation</option><option>Fertilization</option>
+                            <option>Spraying</option><option>Soil Sampling</option><option>Field Scouting</option>
+                            <option>Harvest</option><option>Maintenance</option><option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group" style="flex:1"><label class="form-label">Priority</label>
+                        <select class="form-select" id="opPriority"><option>Medium</option><option>Low</option><option>High</option></select>
+                    </div>
+                </div>
+                <div style="display:flex;gap:12px">
+                    <div class="form-group" style="flex:1"><label class="form-label">Planned Date</label><input type="date" class="form-input" id="opDate"></div>
+                    <div class="form-group" style="flex:1"><label class="form-label">Status</label>
+                        <select class="form-select" id="opStatus"><option>Planned</option><option>In Progress</option><option>Completed</option></select>
+                    </div>
+                </div>
+                <div class="form-group"><label class="form-label">Notes</label><textarea class="form-textarea" id="opNotes" rows="3" placeholder="Details"></textarea></div>
+            </form>
+        </div>
+        <div class="modal-footer">
+            <button class="btn btn-secondary" onclick="closeOperationModal()">Cancel</button>
+            <button class="btn btn-primary" onclick="saveOperation()">Save</button>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+function editFieldFromDetail() {
+    document.getElementById('fieldModalTitle').textContent = 'Edit Field';
+    document.getElementById('fieldModal').style.display = 'flex';
+}
+</script>
+{% endblock %}

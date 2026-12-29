@@ -1,0 +1,233 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container section-padding">
+    <!-- Page Header -->
+    <div class="page-header" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+        <div>
+            <h1 class="page-title" style="margin-bottom:0.5rem;" data-i18n="farm.title">My Farm</h1>
+            <p class="text-muted">{{ fields|length }} field{{ 's' if fields|length != 1 else '' }} registered</p>
+        </div>
+        <button class="btn btn-primary" onclick="openFieldModal()">
+            <i class="fa-solid fa-plus"></i> <span data-i18n="farm.add_field">Add Field</span>
+        </button>
+    </div>
+
+    <!-- Field Cards Grid -->
+    {% if fields and fields|length > 0 %}
+    <div class="grid grid-3">
+        {% for field in fields %}
+        <div class="card field-card" style="padding:0; overflow:hidden;">
+            <!-- Field Card Header -->
+            <div class="field-card-header" style="padding:16px 20px; background:linear-gradient(135deg, var(--primary-dark), var(--primary)); color:var(--white); display:flex; justify-content:space-between; align-items:center;">
+                <h3 style="margin:0; color:var(--white); font-size:1.1rem;">
+                    <i class="fa-solid fa-map-pin"></i> {{ field.name }}
+                </h3>
+                <div class="dropdown" style="position:relative;">
+                    <button style="background:none; border:none; color:var(--white); cursor:pointer; padding:4px 8px; font-size:1rem;" onclick="this.nextElementSibling.classList.toggle('hidden')">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </button>
+                    <div class="hidden" style="position:absolute; right:0; top:100%; background:var(--white); border-radius:var(--radius); box-shadow:var(--shadow-md); min-width:140px; z-index:10;">
+                        <button style="display:block; width:100%; padding:10px 16px; border:none; background:none; cursor:pointer; text-align:left; font-size:0.9rem; color:var(--text);" onclick="editField({{ field|tojson }})">
+                            <i class="fa-solid fa-pen-to-square text-primary"></i> Edit
+                        </button>
+                        <button style="display:block; width:100%; padding:10px 16px; border:none; background:none; cursor:pointer; text-align:left; font-size:0.9rem; color:var(--danger);" onclick="deleteField({{ field.id }}, '{{ field.name }}')">
+                            <i class="fa-solid fa-trash"></i> Delete
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Field Card Body -->
+            <div class="field-card-body" style="padding:20px;">
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px;">
+                    <div>
+                        <div class="small text-muted">Area</div>
+                        <div style="font-weight:500;">{{ field.area or 'Not specified' }}</div>
+                    </div>
+                    <div>
+                        <div class="small text-muted">Current Crop</div>
+                        <div style="font-weight:500;">
+                            {% if field.current_crop %}
+                                <i class="fa-solid fa-seedling text-primary" style="font-size:0.8rem;"></i> {{ field.current_crop }}
+                            {% else %}
+                                <span class="text-muted">Not set</span>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                    {% if field.season %}
+                    <span class="badge badge-info">{{ field.season }}</span>
+                    {% else %}
+                    <span class="badge" style="background:#f0f0f0; color:var(--text-light);">No season</span>
+                    {% endif %}
+                    <span class="small text-muted">
+                        <i class="fa-regular fa-calendar"></i>
+                        {{ field.created_at[:10] if field.created_at else 'N/A' }}
+                    </span>
+                </div>
+            </div>
+            <!-- Field Card Footer -->
+            <div class="field-card-footer" style="padding:12px 20px; border-top:1px solid #eee; text-align:center;">
+                <a href="{{ url_for('main.field_detail', field_id=field.id) }}" class="btn btn-sm btn-outline" style="width:100%;">
+                    <i class="fa-solid fa-arrow-right"></i> View Details
+                </a>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <!-- Empty State -->
+    <div class="card empty-state text-center" style="padding:4rem 2rem;">
+        <i class="fa-solid fa-tractor text-muted" style="font-size:4rem; margin-bottom:1rem;"></i>
+        <h3 data-i18n="farm.no_fields">No fields yet</h3>
+        <p class="text-muted mb-3" data-i18n="farm.no_fields_desc">Create your first field to start managing your farm.</p>
+        <button class="btn btn-primary" onclick="openFieldModal()">
+            <i class="fa-solid fa-plus"></i> <span data-i18n="farm.add_field">Add Field</span>
+        </button>
+    </div>
+    {% endif %}
+</div>
+
+<!-- Field Create/Edit Modal -->
+<div class="modal-overlay" id="fieldModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:2000; display:none; align-items:center; justify-content:center;">
+    <div class="modal" style="background:var(--white); border-radius:var(--radius); width:90%; max-width:520px; max-height:90vh; overflow-y:auto; box-shadow:var(--shadow-lg);">
+        <div class="modal-header" style="padding:20px 24px; border-bottom:1px solid #eee; display:flex; justify-content:space-between; align-items:center;">
+            <h3 class="modal-title" id="fieldModalTitle" style="margin:0;">Add Field</h3>
+            <button class="modal-close" onclick="closeFieldModal()" style="background:none; border:none; font-size:1.5rem; cursor:pointer; color:var(--text-light);">&times;</button>
+        </div>
+        <div class="modal-body" style="padding:24px;">
+            <form id="fieldForm">
+                <input type="hidden" id="fieldId" value="">
+                <div class="form-group">
+                    <label class="form-label" style="display:block; margin-bottom:0.5rem; font-weight:500; color:var(--primary-dark);">Field Name *</label>
+                    <input type="text" class="form-input" id="fieldName" required placeholder="e.g. North Field" style="width:100%; padding:10px 15px; border:1px solid #ddd; border-radius:var(--radius); font-size:1rem;">
+                </div>
+                <div class="form-row" style="display:flex; gap:16px;">
+                    <div class="form-group" style="flex:1">
+                        <label class="form-label" style="display:block; margin-bottom:0.5rem; font-weight:500; color:var(--primary-dark);">Area</label>
+                        <input type="text" class="form-input" id="fieldArea" placeholder="e.g. 2 acres" style="width:100%; padding:10px 15px; border:1px solid #ddd; border-radius:var(--radius); font-size:1rem;">
+                    </div>
+                    <div class="form-group" style="flex:1">
+                        <label class="form-label" style="display:block; margin-bottom:0.5rem; font-weight:500; color:var(--primary-dark);">Season</label>
+                        <select class="form-select" id="fieldSeason" style="width:100%; padding:10px 15px; border:1px solid #ddd; border-radius:var(--radius); font-size:1rem; background:var(--white);">
+                            <option value="">Select season</option>
+                            <option>Kharif</option><option>Rabi</option><option>Zaid</option><option>Year-round</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" style="display:block; margin-bottom:0.5rem; font-weight:500; color:var(--primary-dark);">Current Crop</label>
+                    <input type="text" class="form-input" id="fieldCrop" placeholder="e.g. Rice" style="width:100%; padding:10px 15px; border:1px solid #ddd; border-radius:var(--radius); font-size:1rem;">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" style="display:block; margin-bottom:0.5rem; font-weight:500; color:var(--primary-dark);">Notes</label>
+                    <textarea class="form-textarea" id="fieldNotes" rows="3" placeholder="Optional notes about this field" style="width:100%; padding:10px 15px; border:1px solid #ddd; border-radius:var(--radius); font-size:1rem; resize:vertical;"></textarea>
+                </div>
+            </form>
+        </div>
+        <div class="modal-footer" style="padding:16px 24px; border-top:1px solid #eee; display:flex; justify-content:flex-end; gap:12px;">
+            <button class="btn btn-secondary" onclick="closeFieldModal()">Cancel</button>
+            <button class="btn btn-primary" onclick="saveField()"><span class="btn-text">Save Field</span><span class="spinner hidden"></span></button>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Close dropdown menus when clicking elsewhere
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.dropdown')) {
+            document.querySelectorAll('.dropdown > div').forEach(d => d.classList.add('hidden'));
+        }
+    });
+
+    function openFieldModal(field) {
+        document.getElementById('fieldModalTitle').textContent = field ? 'Edit Field' : 'Add Field';
+        document.getElementById('fieldId').value = field ? field.id : '';
+        document.getElementById('fieldName').value = field ? field.name : '';
+        document.getElementById('fieldArea').value = field ? (field.area || '') : '';
+        document.getElementById('fieldSeason').value = field ? (field.season || '') : '';
+        document.getElementById('fieldCrop').value = field ? (field.current_crop || '') : '';
+        document.getElementById('fieldNotes').value = field ? (field.notes || '') : '';
+        const overlay = document.getElementById('fieldModal');
+        overlay.style.display = 'flex';
+    }
+
+    function closeFieldModal() {
+        document.getElementById('fieldModal').style.display = 'none';
+        document.getElementById('fieldForm').reset();
+        document.getElementById('fieldId').value = '';
+    }
+
+    function editField(field) {
+        openFieldModal(field);
+    }
+
+    async function saveField() {
+        const id = document.getElementById('fieldId').value;
+        const data = {
+            name: document.getElementById('fieldName').value.trim(),
+            area: document.getElementById('fieldArea').value.trim(),
+            season: document.getElementById('fieldSeason').value,
+            current_crop: document.getElementById('fieldCrop').value.trim(),
+            notes: document.getElementById('fieldNotes').value.trim()
+        };
+
+        if (!data.name) {
+            alert('Field name is required.');
+            return;
+        }
+
+        const saveBtn = document.querySelector('#fieldModal .btn-primary');
+        saveBtn.classList.add('loading');
+        saveBtn.disabled = true;
+
+        try {
+            const url = id ? `/api/fields/${id}` : '/api/fields';
+            const method = id ? 'PUT' : 'POST';
+
+            const response = await fetch(url, {
+                method: method,
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            });
+
+            const result = await response.json();
+            if (result.success) {
+                closeFieldModal();
+                location.reload();
+            } else {
+                alert(result.error || 'Failed to save field.');
+            }
+        } catch (error) {
+            alert('Error saving field: ' + error.message);
+        } finally {
+            saveBtn.classList.remove('loading');
+            saveBtn.disabled = false;
+        }
+    }
+
+    async function deleteField(id, name) {
+        if (!confirm(`Are you sure you want to delete "${name}"? This action cannot be undone.`)) return;
+
+        try {
+            const response = await fetch(`/api/fields/${id}`, { method: 'DELETE' });
+            const result = await response.json();
+            if (result.success) {
+                location.reload();
+            } else {
+                alert(result.error || 'Failed to delete field.');
+            }
+        } catch (error) {
+            alert('Error deleting field: ' + error.message);
+        }
+    }
+
+    // Close modal on overlay click
+    document.getElementById('fieldModal').addEventListener('click', function(e) {
+        if (e.target === this) closeFieldModal();
+    });
+</script>
+{% endblock %}

@@ -1,0 +1,191 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container section-padding">
+    <div class="page-header">
+        <h1 class="page-title" data-i18n="integrated.title">Integrated Crop Health Analysis</h1>
+        <p class="page-subtitle" data-i18n="integrated.subtitle">Unified analysis combining ML crop prediction, rule-based soil &amp; fertilizer guidance, optional leaf disease CNN screening, and live Open-Meteo weather advisories.</p>
+    </div>
+
+    <div class="grid layout-sidebar-main">
+        <!-- Input Panel -->
+        <div class="sidebar">
+            <div class="card form-card">
+                <h2 class="mb-2" data-i18n="integrated.farm_params">Farm Parameters</h2>
+                <div class="mb-3">
+                    <p class="small text-muted mb-2" data-i18n="integrated.load_sample">Load sample parameters:</p>
+                    <div class="sample-buttons">
+                        {% for sample in samples %}
+                        <button type="button" class="btn btn-sm btn-outline integrated-sample-btn"
+                            data-n="{{ sample.N }}" data-p="{{ sample.P }}" data-k="{{ sample.K }}"
+                            data-temp="{{ sample.temperature }}" data-hum="{{ sample.humidity }}"
+                            data-ph="{{ sample.ph }}" data-rain="{{ sample.rainfall }}">
+                            {{ sample.name }}
+                        </button>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <form id="integratedAnalysisForm" enctype="multipart/form-data">
+                    <div class="form-row">
+                        <div class="form-group" style="flex:1">
+                            <label for="int_N">N (kg/ha)</label>
+                            <input type="number" id="int_N" name="N" min="0" max="200" step="0.1" required value="80">
+                        </div>
+                        <div class="form-group" style="flex:1">
+                            <label for="int_P">P (kg/ha)</label>
+                            <input type="number" id="int_P" name="P" min="0" max="200" step="0.1" required value="48">
+                        </div>
+                        <div class="form-group" style="flex:1">
+                            <label for="int_K">K (kg/ha)</label>
+                            <input type="number" id="int_K" name="K" min="0" max="250" step="0.1" required value="40">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group" style="flex:1">
+                            <label for="int_temp">Temp (°C)</label>
+                            <input type="number" id="int_temp" name="temperature" min="0" max="60" step="0.1" required value="24.5">
+                        </div>
+                        <div class="form-group" style="flex:1">
+                            <label for="int_hum">Humidity (%)</label>
+                            <input type="number" id="int_hum" name="humidity" min="0" max="100" step="0.1" required value="82">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group" style="flex:1">
+                            <label for="int_ph">Soil pH</label>
+                            <input type="number" id="int_ph" name="ph" min="0" max="14" step="0.1" required value="6.5">
+                        </div>
+                        <div class="form-group" style="flex:1">
+                            <label for="int_rain">Rainfall (mm)</label>
+                            <input type="number" id="int_rain" name="rainfall" min="0" max="500" step="0.1" required value="230">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="int_crop" data-i18n="integrated.selected_crop">Selected Crop (Optional for Fertilizer)</label>
+                        <select id="int_crop" name="selected_crop">
+                            <option value="" data-i18n="integrated.auto_crop">Auto (use ML recommended crop)</option>
+                            <option value="rice">Rice</option>
+                            <option value="maize">Maize</option>
+                            <option value="cotton">Cotton</option>
+                            <option value="potato">Potato</option>
+                            <option value="tomato">Tomato</option>
+                            <option value="chickpea">Chickpea</option>
+                            <option value="lentil">Lentil</option>
+                            <option value="banana">Banana</option>
+                            <option value="apple">Apple</option>
+                            <option value="coffee">Coffee</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="int_state" data-i18n="integrated.optional_state">State (Optional for Weather)</label>
+                        <select id="int_state" name="state">
+                            <option value="" data-i18n="integrated.skip_weather">Skip weather lookup</option>
+                            {% for state in locations.states %}
+                            <option value="{{ state }}">{{ state }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="int_district" data-i18n="weather.select_district">District</label>
+                        <select id="int_district" name="district" disabled>
+                            <option value="" data-i18n="weather.select_district_opt">Select District...</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="int_image" data-i18n="integrated.optional_image">Leaf Image (Optional for Disease CNN)</label>
+                        <input type="file" id="int_image" name="image" accept=".png,.jpg,.jpeg,.webp">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block mt-2" id="runIntegratedBtn">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span class="btn-text" data-i18n="integrated.run_analysis">Run Integrated Analysis</span>
+                        <div class="spinner hidden"></div>
+                    </button>
+                </form>
+                <div id="integratedError" class="alert alert-danger hidden mt-3"></div>
+            </div>
+        </div>
+
+        <!-- Output Panel -->
+        <div class="main-content-area">
+            <div id="integratedInitialState" class="card empty-state text-center">
+                <i class="fa-solid fa-layer-group text-muted fa-4x mb-3"></i>
+                <h3 data-i18n="integrated.ready_title">Ready for Integrated Analysis</h3>
+                <p class="text-muted" data-i18n="integrated.ready_desc">Submit soil parameters (and optionally location &amp; leaf image) to generate a complete source-attributed summary and downloadable PDF report.</p>
+            </div>
+
+            <div id="integratedLoadingState" class="hidden"></div>
+
+            <div id="integratedResultsSection" class="hidden">
+                <div class="flex flex-between items-center mb-3" style="flex-wrap:wrap;gap:10px;">
+                    <h2 class="section-title mb-0" data-i18n="integrated.results_title">Integrated Analysis Results</h2>
+                    <button type="button" class="btn btn-primary" id="downloadIntegratedPdfBtn" onclick="downloadIntegratedPdf()">
+                        <i class="fa-solid fa-file-pdf"></i> <span data-i18n="common.download_pdf">Download PDF Report</span>
+                    </button>
+                </div>
+
+                <!-- Module 1 & 2 Grid -->
+                <div class="grid grid-2 mb-4">
+                    <!-- Crop ML -->
+                    <div class="card">
+                        <div class="flex flex-between items-center mb-2">
+                            <h3><i class="fa-solid fa-seedling text-primary"></i> <span data-i18n="integrated.crop_prediction">Crop Prediction</span></h3>
+                            <span class="source-badge source-ml" data-i18n="integrated.source_ml">Crop Suitability Model</span>
+                        </div>
+                        <div id="intCropOutput"></div>
+                    </div>
+
+                    <!-- Soil Rule-based -->
+                    <div class="card">
+                        <div class="flex flex-between items-center mb-2">
+                            <h3><i class="fa-solid fa-flask text-success"></i> <span data-i18n="integrated.soil_analysis">Soil Analysis</span></h3>
+                            <span class="source-badge source-rule" data-i18n="integrated.source_rule">Rule-Based (ICAR)</span>
+                        </div>
+                        <div id="intSoilOutput"></div>
+                    </div>
+                </div>
+
+                <!-- Module 3: Fertilizer -->
+                <div class="card mb-4">
+                    <div class="flex flex-between items-center mb-2">
+                        <h3><i class="fa-solid fa-prescription-bottle text-warning"></i> <span data-i18n="integrated.fertilizer_guidance">Crop-Specific Fertilizer Guidance</span></h3>
+                        <span class="source-badge source-rule" data-i18n="integrated.source_rule">Rule-Based Guidelines</span>
+                    </div>
+                    <div id="intFertOutput"></div>
+                </div>
+
+                <!-- Module 4 & 5: Disease & Weather -->
+                <div class="grid grid-2 mb-4">
+                    <div class="card">
+                        <div class="flex flex-between items-center mb-2">
+                            <h3><i class="fa-solid fa-microscope"></i> <span data-i18n="integrated.disease_detection">Disease Screening</span></h3>
+                            <span class="source-badge source-dl" data-i18n="integrated.source_dl">Deep Learning (CNN)</span>
+                        </div>
+                        <div id="intDiseaseOutput"></div>
+                    </div>
+
+                    <div class="card">
+                        <div class="flex flex-between items-center mb-2">
+                            <h3><i class="fa-solid fa-cloud-sun"></i> <span data-i18n="integrated.weather_advisories">Weather &amp; Advisories</span></h3>
+                            <span class="source-badge source-external" data-i18n="integrated.source_api">Open-Meteo API</span>
+                        </div>
+                        <div id="intWeatherOutput"></div>
+                    </div>
+                </div>
+
+                <div class="alert alert-info">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <small id="intDisclaimer"></small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

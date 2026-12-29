@@ -1,0 +1,178 @@
+{
+  "manifest_version": "1.0",
+  "description": "Verified Agricultural Knowledge Repository for AgriSense Agricultural Knowledge Intelligence Engine.",
+  "documents": [
+    {
+      "doc_id": "agrisense_tomato_potato_diseases",
+      "title": "Tomato and Potato Disease Identification and Management Reference Guide",
+      "document_name": "agrisense_tomato_potato_diseases.txt",
+      "file_path": "data/knowledge_base/raw/agrisense_tomato_potato_diseases.txt",
+      "category": "disease_management",
+      "organization": "AgriSense Curated Technical Reference (Synthesized from Disease KB & IPM Principles)",
+      "publication_date": "2026",
+      "source_url": "",
+      "source_type": "agrisense_curated_reference",
+      "license_info": "AgriSense Academic Reference",
+      "crops": [
+        "tomato",
+        "potato"
+      ],
+      "diseases": [
+        "early blight",
+        "late blight",
+        "bacterial spot",
+        "leaf mold",
+        "septoria",
+        "target spot",
+        "yellow leaf curl",
+        "mosaic virus",
+        "spider mites"
+      ],
+      "regions": [
+        "india",
+        "uttarakhand"
+      ]
+    },
+    {
+      "doc_id": "agrisense_soil_nutrient_management",
+      "title": "Soil Health, pH Correction, and Integrated Nutrient Management Reference",
+      "document_name": "agrisense_soil_nutrient_management.txt",
+      "file_path": "data/knowledge_base/raw/agrisense_soil_nutrient_management.txt",
+      "category": "soil_health",
+      "organization": "AgriSense Curated Technical Reference (ICAR Thresholds & Soil Health Card Principles)",
+      "publication_date": "2026",
+      "source_url": "https://soilhealth.dac.gov.in/",
+      "source_type": "agrisense_curated_reference",
+      "license_info": "AgriSense Academic Reference",
+      "crops": [
+        "wheat",
+        "rice",
+        "tomato",
+        "potato",
+        "chickpea",
+        "lentil"
+      ],
+      "diseases": [],
+      "regions": [
+        "india",
+        "uttarakhand"
+      ]
+    },
+    {
+      "doc_id": "agrisense_irrigation_weather_precautions",
+      "title": "Irrigation Practices, Field Drainage, and Weather Risk Precautions Guide",
+      "document_name": "agrisense_irrigation_weather_precautions.txt",
+      "file_path": "data/knowledge_base/raw/agrisense_irrigation_weather_precautions.txt",
+      "category": "weather_advisory",
+      "organization": "AgriSense Curated Technical Reference (Agrometeorology & Irrigation Scheduling)",
+      "publication_date": "2026",
+      "source_url": "",
+      "source_type": "agrisense_curated_reference",
+      "license_info": "AgriSense Academic Reference",
+      "crops": [
+        "wheat",
+        "rice",
+        "potato",
+        "tomato",
+        "maize",
+        "cotton"
+      ],
+      "diseases": [
+        "late blight",
+        "early blight"
+      ],
+      "regions": [
+        "india",
+        "uttarakhand"
+      ]
+    },
+    {
+      "doc_id": "agrisense_crop_cultivation_guide",
+      "title": "Crop Cultivation and Agro-Climatic Suitability Guide (Rice, Wheat, Maize, Pulses, Horticulture)",
+      "document_name": "agrisense_crop_cultivation_guide.txt",
+      "file_path": "data/knowledge_base/raw/agrisense_crop_cultivation_guide.txt",
+      "category": "crop_cultivation",
+      "organization": "AgriSense Curated Technical Reference (Grounded in AgriSense Crop Dataset)",
+      "publication_date": "2026",
+      "source_url": "",
+      "source_type": "agrisense_curated_reference",
+      "license_info": "AgriSense Academic Reference",
+      "crops": [
+        "rice",
+        "wheat",
+        "maize",
+        "chickpea",
+        "lentil",
+        "cotton",
+        "coffee",
+        "apple",
+        "banana"
+      ],
+      "diseases": [],
+      "regions": [
+        "india",
+        "uttarakhand"
+      ]
+    },
+    {
+      "doc_id": "agrisense_indian_gov_schemes",
+      "title": "Indian Government Agricultural Schemes & Farmer Welfare Compendium",
+      "document_name": "agrisense_indian_gov_schemes.txt",
+      "file_path": "data/knowledge_base/raw/agrisense_indian_gov_schemes.txt",
+      "category": "government_schemes",
+      "organization": "Ministry of Agriculture & Farmers Welfare Portal Summaries (PMFBY, PM-KISAN, KCC, SHC, PKVY, PM-KUSUM)",
+      "publication_date": "2025",
+      "source_url": "https://pmfby.gov.in/",
+      "source_type": "official_government",
+      "license_info": "Public Government Scheme Information",
+      "crops": [
+        "rice",
+        "wheat",
+        "maize",
+        "potato",
+        "tomato"
+      ],
+      "diseases": [],
+      "regions": [
+        "india",
+        "uttarakhand"
+      ]
+    },
+    {
+      "doc_id": "agrisense_uttarakhand_sustainable_farming",
+      "title": "Uttarakhand Regional Agriculture & Sustainable Hill-to-Plains Farming Guide",
+      "document_name": "agrisense_uttarakhand_sustainable_farming.txt",
+      "file_path": "data/knowledge_base/raw/agrisense_uttarakhand_sustainable_farming.txt",
+      "category": "regional_uttarakhand",
+      "organization": "AgriSense Curated Technical Reference (Uttarakhand Hill & Terai Agronomy)",
+      "publication_date": "2026",
+      "source_url": "",
+      "source_type": "agrisense_curated_reference",
+      "license_info": "AgriSense Academic Reference",
+      "crops": [
+        "rice",
+        "wheat",
+        "tomato",
+        "potato",
+        "apple",
+        "mandua",
+        "ragi",
+        "rajma"
+      ],
+      "diseases": [
+        "late blight"
+      ],
+      "regions": [
+        "uttarakhand",
+        "nainital",
+        "dehradun",
+        "almora",
+        "haridwar",
+        "udham singh nagar",
+        "chamoli",
+        "tehri",
+        "pithoragarh"
+      ]
+    }
+  ]
+}

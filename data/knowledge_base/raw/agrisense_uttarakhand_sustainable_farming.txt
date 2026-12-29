@@ -1,0 +1,28 @@
+# Uttarakhand Regional Agriculture & Sustainable Hill-to-Plains Farming Guide
+Source Classification: AgriSense Curated Technical Reference (Regional Agronomy Overview across Uttarakhand Agro-Climatic Zones)
+Regions Covered: Uttarakhand (Dehradun, Haridwar, Udham Singh Nagar, Nainital, Almora, Pithoragarh, Bageshwar, Champawat, Tehri Garhwal, Pauri Garhwal, Chamoli, Rudraprayag, Uttarkashi)
+Category: Regional Agriculture & Sustainable Farming
+
+## Page 1: Agro-Climatic Diversity of Uttarakhand and Cropping Systems
+
+Uttarakhand spans three contrasting agricultural belts — the fertile irrigated **Terai and Bhabar plains** (Udham Singh Nagar, Haridwar, lower Dehradun, Haldwani-Ramnagar belt of Nainital), the **mid-hill terraces** (900–1,800 m: Almora, Champawat, Bageshwar, Pauri, Tehri, parts of Nainital & Pithoragarh), and the **high Himalayan valleys** (>1,800 m: Chamoli, Rudraprayag, Uttarkashi, upper Pithoragarh).
+
+### Plains Belt (Udham Singh Nagar, Haridwar, Dehradun)
+- Dominant Crops: Irrigated Basmati rice, high-yielding paddy, wheat, sugarcane, mustard, summer maize, and potato-tomato market vegetables supplying major mandis (Haldwani, Rudrapur, Kashipur, Roorkee, Haridwar, Niranjanpur Dehradun).
+- Key Priorities: Balanced split nitrogen with CRI wheat irrigation, Direct Seeded Rice (DSR) and Alternate Wetting & Drying (AWD) to protect Terai groundwater, crop residue incorporation instead of paddy straw burning, and timely mandi price monitoring across harvest weeks.
+
+### Mid-Hill Rainfed & Valley Terraces (Nainital Hills, Almora, Tehri, Pauri, Champawat, Bageshwar)
+- Traditional Resilient Crops ("Barahnaja" Mixed Cropping): Finger millet (**Mandua / Ragi**), barnyard millet (**Jhangora**), amaranth (**Chaulai**), hill pulses (**Gahat / horse gram, Bhatt / black soybean, Rajma / kidney bean, Urad, Lentil**), upland paddy, and oilseeds. Mandua and millets thrive with minimal external water on moderately acidic hill soils (pH 5.5–6.5).
+- Off-Season Hill Vegetables & Polyhouse Protected Cultivation: Summer off-season tomato, capsicum, French bean, cabbage, cauliflower, ginger, and turmeric bring premium prices in plains mandis during May–September when plains face extreme heat. Polyhouses and rainwater harvesting tanks (*Chal-Khal* ponds / low-cost poly-lined irrigation tanks) dramatically stabilize dry-season vegetable yields.
+
+## Page 2: High-Hill Temperate Horticulture and Sustainable Conservation Practices
+
+### High-Hill Temperate Orchards (Chamoli, Uttarkashi, Rudraprayag, Upper Nainital / Mukteshwar / Ramgarh / Harsil)
+- Major Crops: Apple, peach, plum, apricot, pear, walnut, kiwi, and high-altitude seeded potato / off-season green peas.
+- Orchard Care Precautions: Ensure 20–33% pollinizer varieties (e.g., Golden Delicious / Granny Smith / crabapple for Red Delicious), winter dormant pruning to open canopy light penetration, Bordeaux paste wound protection after pruning, micro-basin mulching to preserve snowmelt moisture, and anti-hail nets in spring-summer storm belts (April–June).
+
+### Sustainable Hill Soil, Water & Organic Farming Practices
+1. Bench Terrace Bund Maintenance & Vegetative Barriers: Maintain inward-sloping terraced risers reinforced with Napier grass, broom grass, or perennial fodder shrubs to prevent topsoil runoff during heavy Himalayan monsoon cloudbursts.
+2. Soil Acidity Management in Hill Districts: Since high mountain rainfall leaches basic cations (Ca2+, Mg2+), mid- and high-hill soils frequently trend acidic (pH 5.2–6.2). Test soil every 2 years under the Soil Health Card scheme and incorporate well-rotted forest-litter compost / FYM or recommended agricultural lime before planting pulses and vegetables.
+3. Rainwater Harvesting & Gravity Drip Irrigation: Capture roof/spring runoff in gravity-fed poly-tanks connected to terraced drip laterals — cutting manual water carrying on steep slopes while keeping tomato foliage dry against late blight (*Phytophthora infestans*).
+4. Bio-Inputs & PKVY Clusters: Uttarakhand has a strong organic farming heritage supported under PKVY and state organic initiatives; prepare enriched vermicompost, *Jeevamrit* / *Beejamrit* / *Trichoderma*-enriched FYM to sustain long-term soil biology safely alongside targeted disease vigilance.

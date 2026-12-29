@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title|default('AgriSense') }} — {{ app_name|default('AgriSense') }}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script>
+        (function() {
+            try {
+                var t = localStorage.getItem('agrisense_theme');
+                if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+            } catch (e) {}
+        })();
+    </script>
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <div id="globalProgressBar" class="global-progress-bar"></div>
+    <div class="app-layout">
+        <!-- Mobile Toggle -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Sidebar Navigation -->
+        <aside class="app-sidebar" id="appSidebar">
+            <div class="sidebar-brand">
+                <span class="brand-emblem"><i class="fa-solid fa-leaf"></i></span>
+                <div class="brand-copy">
+                    <span class="brand-name">AgriSense</span>
+                    <span class="brand-tag">Smart Precision Ag</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <div class="nav-section-title" data-i18n="nav_sections.overview">Overview</div>
+                    <a href="{{ url_for('main.index') }}" class="nav-item {{ 'active' if request.endpoint == 'main.index' }}">
+                        <i class="fa-solid fa-th-large nav-icon"></i> <span data-i18n="nav.dashboard">Dashboard</span>
+                    </a>
+                </div>
+                <div class="nav-section">
+                    <div class="nav-section-title" data-i18n="nav_sections.farm">Farm</div>
+                    <a href="{{ url_for('main.farm') }}" class="nav-item {{ 'active' if request.endpoint in ['main.farm', 'main.field_detail'] }}">
+                        <i class="fa-solid fa-tractor nav-icon"></i> <span data-i18n="nav.my_farm">My Farm</span>
+                    </a>
+                </div>
+                <div class="nav-section">
+                    <div class="nav-section-title" data-i18n="nav_sections.operations">Operations</div>
+                    <a href="{{ url_for('main.operations') }}" class="nav-item {{ 'active' if request.endpoint == 'main.operations' }}">
+                        <i class="fa-solid fa-list-check nav-icon"></i> <span data-i18n="nav.operations_board">Operations Board</span>
+                    </a>
+                    <a href="{{ url_for('main.calendar') }}" class="nav-item {{ 'active' if request.endpoint == 'main.calendar' }}">
+                        <i class="fa-regular fa-calendar nav-icon"></i> <span data-i18n="nav.calendar">Calendar</span>
+                    </a>
+                </div>
+                <div class="nav-section">
+                    <div class="nav-section-title" data-i18n="nav_sections.intelligence">Intelligence</div>
+                    <a href="{{ url_for('main.crop_recommendation') }}" class="nav-item {{ 'active' if request.endpoint == 'main.crop_recommendation' }}">
+                        <i class="fa-solid fa-seedling nav-icon"></i> <span data-i18n="nav.crop_recommendation">Crop Recommendation</span>
+                    </a>
+                    <a href="{{ url_for('main.soil_analysis') }}" class="nav-item {{ 'active' if request.endpoint == 'main.soil_analysis' }}">
+                        <i class="fa-solid fa-flask nav-icon"></i> <span data-i18n="nav.soil_fertilizer">Soil & Fertilizer</span>
+                    </a>
+                    <a href="{{ url_for('main.disease_detection') }}" class="nav-item {{ 'active' if request.endpoint == 'main.disease_detection' }}">
+                        <i class="fa-solid fa-microscope nav-icon"></i> <span data-i18n="nav.disease_detection">Disease Detection</span>
+                    </a>
+                    <a href="{{ url_for('main.weather') }}" class="nav-item {{ 'active' if request.endpoint == 'main.weather' }}">
+                        <i class="fa-solid fa-cloud-sun nav-icon"></i> <span data-i18n="nav.weather">Weather Intelligence</span>
+                    </a>
+                    <a href="{{ url_for('main.integrated_analysis') }}" class="nav-item {{ 'active' if request.endpoint == 'main.integrated_analysis' }}">
+                        <i class="fa-solid fa-layer-group nav-icon"></i> <span data-i18n="nav.integrated_analysis">Integrated Analysis</span>
+                    </a>
+                    <a href="{{ url_for('main.knowledge_assistant') }}" class="nav-item {{ 'active' if request.endpoint == 'main.knowledge_assistant' }}">
+                        <i class="fa-solid fa-book-open-reader nav-icon"></i> <span data-i18n="nav.knowledge_assistant">Knowledge Assistant</span>
+                    </a>
+                </div>
+                <div class="nav-section">
+                    <div class="nav-section-title" data-i18n="nav_sections.market_schemes">Market &amp; Schemes</div>
+                    <a href="{{ url_for('main.mandi_prices') }}" class="nav-item {{ 'active' if request.endpoint == 'main.mandi_prices' }}">
+                        <i class="fa-solid fa-indian-rupee-sign nav-icon"></i> <span data-i18n="nav.mandi_prices">Mandi Prices</span>
+                    </a>
+                    <a href="{{ url_for('main.government_schemes') }}" class="nav-item {{ 'active' if request.endpoint == 'main.government_schemes' }}">
+                        <i class="fa-solid fa-landmark nav-icon"></i> <span data-i18n="nav.government_schemes">Government Schemes</span>
+                    </a>
+                </div>
+                <div class="nav-section">
+                    <div class="nav-section-title" data-i18n="nav_sections.ml_lab">ML Lab</div>
+                    <a href="{{ url_for('main.ml_lab') }}" class="nav-item {{ 'active' if request.endpoint == 'main.ml_lab' }}">
+                        <i class="fa-solid fa-chart-line nav-icon"></i> <span data-i18n="nav.ml_lab">Dataset &amp; Models</span>
+                    </a>
+                </div>
+                <div class="nav-section">
+                    <div class="nav-section-title" data-i18n="nav_sections.records">Records</div>
+                    <a href="{{ url_for('main.history') }}" class="nav-item {{ 'active' if request.endpoint == 'main.history' }}">
+                        <i class="fa-solid fa-clock-rotate-left nav-icon"></i> <span data-i18n="nav.field_history">Analysis History</span>
+                    </a>
+                    <a href="{{ url_for('main.reports') }}" class="nav-item {{ 'active' if request.endpoint == 'main.reports' }}">
+                        <i class="fa-solid fa-file-lines nav-icon"></i> <span data-i18n="nav.reports">Reports</span>
+                    </a>
+                </div>
+                <div class="nav-section">
+                    <a href="{{ url_for('main.about') }}" class="nav-item {{ 'active' if request.endpoint == 'main.about' }}">
+                        <i class="fa-solid fa-circle-info nav-icon"></i> <span data-i18n="nav.about">About</span>
+                    </a>
+                </div>
+            </nav>
+
+            <!-- Sidebar Footer: Language & Theme Controls -->
+            <div class="sidebar-controls">
+                <div class="control-row">
+                    <button type="button" class="sidebar-ctrl-btn" id="langToggleBtn" onclick="toggleLanguage()" title="Switch Language (English / हिन्दी)">
+                        <i class="fa-solid fa-language"></i> <span id="langLabel">EN / हिं</span>
+                    </button>
+                    <button type="button" class="sidebar-ctrl-btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle Dark/Light Theme">
+                        <i class="fa-solid fa-moon" id="themeIcon"></i> <span id="themeLabel">Theme</span>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

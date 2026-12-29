@@ -1,0 +1,241 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container section-padding">
+    <!-- Page Header -->
+    <div class="page-header" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+        <div>
+            <h1 class="page-title" style="margin-bottom:0.5rem;" data-i18n="dashboard.farm_overview">Farm Overview</h1>
+            <p class="text-muted">{{ now().strftime('%A, %B %d, %Y') if now is defined else '' }}</p>
+        </div>
+        <div>
+            <a href="{{ url_for('main.farm') }}" class="btn btn-primary">
+                <i class="fa-solid fa-plus"></i> <span data-i18n="dashboard.add_field">Add Field</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="grid grid-4 mb-4">
+        <div class="card stat-card">
+            <div class="stat-icon">
+                <i class="fa-solid fa-map"></i>
+            </div>
+            <div>
+                <div class="stat-value">{{ fields|length }}</div>
+                <div class="text-muted small" data-i18n="dashboard.total_fields">Total Fields</div>
+            </div>
+        </div>
+        <div class="card stat-card">
+            <div class="stat-icon">
+                <i class="fa-solid fa-flask"></i>
+            </div>
+            <div>
+                <div class="stat-value">{{ stats.total_analyses }}</div>
+                <div class="text-muted small" data-i18n="dashboard.total_analyses">Total Analyses</div>
+            </div>
+        </div>
+        <div class="card stat-card">
+            <div class="stat-icon">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <div>
+                <div class="stat-value">{{ stats.avg_confidence }}%</div>
+                <div class="text-muted small" data-i18n="dashboard.avg_confidence">Avg Confidence</div>
+            </div>
+        </div>
+        <div class="card stat-card">
+            <div class="stat-icon">
+                <i class="fa-solid fa-list-check"></i>
+            </div>
+            <div>
+                <div class="stat-value">{{ op_stats.in_progress if op_stats.in_progress is defined else 0 }}</div>
+                <div class="text-muted small" data-i18n="dashboard.active_operations">Active Operations</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Intelligence Launchpad -->
+    <div class="launchpad-grid mb-4">
+        <a href="{{ url_for('main.crop_recommendation') }}" class="launchpad-card">
+            <div class="launchpad-icon lp-green"><i class="fa-solid fa-seedling"></i></div>
+            <div class="launchpad-body">
+                <div class="launchpad-title" data-i18n="nav.crop_recommendation">Crop Recommendation</div>
+                <div class="launchpad-sub">Soil Nutrients, Climate &amp; Simulator</div>
+            </div>
+            <i class="fa-solid fa-arrow-right launchpad-arrow"></i>
+        </a>
+        <a href="{{ url_for('main.soil_analysis') }}" class="launchpad-card">
+            <div class="launchpad-icon lp-teal"><i class="fa-solid fa-flask"></i></div>
+            <div class="launchpad-body">
+                <div class="launchpad-title" data-i18n="nav.soil_fertilizer">Soil &amp; Fertilizer</div>
+                <div class="launchpad-sub">NPK Thresholds, pH &amp; Nutrients</div>
+            </div>
+            <i class="fa-solid fa-arrow-right launchpad-arrow"></i>
+        </a>
+        <a href="{{ url_for('main.disease_detection') }}" class="launchpad-card">
+            <div class="launchpad-icon lp-purple"><i class="fa-solid fa-microscope"></i></div>
+            <div class="launchpad-body">
+                <div class="launchpad-title" data-i18n="nav.disease_detection">Disease Detection</div>
+                <div class="launchpad-sub">Leaf Photo Screening &amp; Highlights</div>
+            </div>
+            <i class="fa-solid fa-arrow-right launchpad-arrow"></i>
+        </a>
+        <a href="{{ url_for('main.knowledge_assistant') }}" class="launchpad-card">
+            <div class="launchpad-icon lp-amber"><i class="fa-solid fa-book-open-reader"></i></div>
+            <div class="launchpad-body">
+                <div class="launchpad-title" data-i18n="nav.knowledge_assistant">Knowledge Assistant</div>
+                <div class="launchpad-sub">Cultivation Guides &amp; References</div>
+            </div>
+            <i class="fa-solid fa-arrow-right launchpad-arrow"></i>
+        </a>
+    </div>
+
+    <!-- Fields Quick View & Upcoming Operations -->
+    <div class="grid grid-2 mb-4">
+        <!-- My Fields -->
+        <div class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+                <h3 style="margin-bottom:0;"><i class="fa-solid fa-map-location-dot text-primary"></i> <span data-i18n="dashboard.my_fields">My Fields</span></h3>
+                <a href="{{ url_for('main.farm') }}" class="btn btn-sm btn-outline" data-i18n="common.view_all">View All</a>
+            </div>
+            {% if fields and fields|length > 0 %}
+                <div class="grid grid-2" style="gap:12px;">
+                    {% for field in fields[:4] %}
+                    <div style="padding:12px; background:#f8faf9; border-radius:var(--radius); border-left:3px solid var(--primary);">
+                        <div style="font-weight:600; margin-bottom:4px;">{{ field.name }}</div>
+                        <div class="small text-muted">
+                            {% if field.current_crop %}
+                                <i class="fa-solid fa-seedling"></i> {{ field.current_crop }}
+                            {% else %}
+                                <i class="fa-solid fa-seedling"></i> <span data-i18n="farm.not_set">No crop set</span>
+                            {% endif %}
+                        </div>
+                        {% if field.season %}
+                        <span class="badge badge-info" style="margin-top:4px;">{{ field.season }}</span>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+                {% if fields|length > 4 %}
+                <p class="text-muted small mt-3 text-center">
+                    + {{ fields|length - 4 }} more field{{ 's' if fields|length - 4 > 1 else '' }}
+                </p>
+                {% endif %}
+            {% else %}
+                <div class="empty-state text-center" style="padding:2rem;">
+                    <i class="fa-solid fa-tractor text-muted" style="font-size:2rem; margin-bottom:0.5rem;"></i>
+                    <p class="text-muted" data-i18n="dashboard.no_fields">No fields yet.</p>
+                    <a href="{{ url_for('main.farm') }}" class="btn btn-sm btn-primary mt-2" data-i18n="dashboard.create_first_field">Create First Field</a>
+                </div>
+            {% endif %}
+        </div>
+
+        <!-- Upcoming & Overdue Operations -->
+        <div class="card">
+            <h3 style="margin-bottom:1rem;"><i class="fa-solid fa-clock text-primary"></i> <span data-i18n="dashboard.upcoming_operations">Upcoming Operations</span></h3>
+
+            {% if overdue_ops and overdue_ops|length > 0 %}
+            <div style="background:rgba(220,53,69,0.08); border-left:3px solid var(--danger); padding:12px; border-radius:var(--radius); margin-bottom:1rem;">
+                <h4 style="color:var(--danger); margin-bottom:0.5rem; font-size:0.9rem;">
+                    <i class="fa-solid fa-exclamation-triangle"></i> Overdue ({{ overdue_ops|length }})
+                </h4>
+                {% for op in overdue_ops %}
+                <div style="display:flex; align-items:center; gap:10px; padding:6px 0; {% if not loop.last %}border-bottom:1px solid rgba(220,53,69,0.15);{% endif %}">
+                    <i class="fa-solid fa-circle" style="font-size:6px; color:var(--danger);"></i>
+                    <div style="flex:1;">
+                        <span style="font-weight:500;">{{ op.title }}</span>
+                        {% if op.field_name %}<span class="text-muted small"> — {{ op.field_name }}</span>{% endif %}
+                    </div>
+                    <span class="small text-muted">{{ op.planned_date }}</span>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+
+            {% if upcoming_ops and upcoming_ops|length > 0 %}
+                {% for op in upcoming_ops %}
+                <div style="display:flex; align-items:center; gap:12px; padding:10px 0; {% if not loop.last %}border-bottom:1px solid #eee;{% endif %}">
+                    <div style="width:36px; height:36px; border-radius:50%; background:rgba(45,106,79,0.1); display:flex; align-items:center; justify-content:center;">
+                        <i class="fa-solid fa-{% if op.operation_type == 'Planting' %}seedling{% elif op.operation_type == 'Irrigation' %}droplet{% elif op.operation_type == 'Fertilization' %}prescription-bottle{% elif op.operation_type == 'Spraying' %}spray-can{% elif op.operation_type == 'Harvest' %}wheat-awn{% elif op.operation_type == 'Soil Sampling' %}vial{% elif op.operation_type == 'Field Scouting' %}binoculars{% elif op.operation_type == 'Maintenance' %}wrench{% else %}clipboard-list{% endif %} text-primary" style="font-size:0.85rem;"></i>
+                    </div>
+                    <div style="flex:1;">
+                        <div style="font-weight:500;">{{ op.title }}</div>
+                        <div class="small text-muted">
+                            {{ op.operation_type }}{% if op.field_name %} · {{ op.field_name }}{% endif %}
+                        </div>
+                    </div>
+                    <span class="small text-muted">{{ op.planned_date }}</span>
+                </div>
+                {% endfor %}
+            {% elif not overdue_ops or overdue_ops|length == 0 %}
+                <div class="text-center" style="padding:2rem;">
+                    <i class="fa-solid fa-calendar-check text-muted" style="font-size:2rem; margin-bottom:0.5rem;"></i>
+                    <p class="text-muted" data-i18n="dashboard.no_upcoming">No upcoming operations.</p>
+                    <a href="{{ url_for('main.operations') }}" class="btn btn-sm btn-outline mt-2" data-i18n="dashboard.create_operation">Create Operation</a>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="card mb-4">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <h3 style="margin-bottom:0;"><i class="fa-solid fa-timeline text-primary"></i> <span data-i18n="dashboard.recent_activity">Recent Activity</span></h3>
+        </div>
+        {% if recent_activities and recent_activities|length > 0 %}
+            <div class="activity-timeline">
+                {% for activity in recent_activities %}
+                <div class="activity-item" style="display:flex; gap:12px; padding:10px 0; {% if not loop.last %}border-bottom:1px solid #f0f0f0;{% endif %}">
+                    <div class="activity-dot" style="width:10px; height:10px; border-radius:50; margin-top:6px; flex-shrink:0;
+                        background:{% if activity.activity_type == 'field_created' %}var(--primary){% elif activity.activity_type == 'crop_recommendation' %}var(--success){% elif activity.activity_type == 'operation_created' %}var(--info){% elif activity.activity_type == 'operation_completed' %}var(--success){% elif activity.activity_type == 'field_updated' %}var(--warning){% elif activity.activity_type == 'field_deleted' or activity.activity_type == 'operation_deleted' %}var(--danger){% else %}var(--text-light){% endif %};
+                        border-radius:50%;"></div>
+                    <div class="activity-content" style="flex:1;">
+                        <div>{{ activity.description }}</div>
+                        {% if activity.field_name %}
+                        <span class="small text-muted">{{ activity.field_name }}</span>
+                        {% endif %}
+                    </div>
+                    <div class="activity-time small text-muted" style="white-space:nowrap;">
+                        {{ activity.created_at[:16] if activity.created_at else '' }}
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="empty-state text-center" style="padding:2rem; border:none;">
+                <i class="fa-solid fa-clock-rotate-left text-muted" style="font-size:2rem; margin-bottom:0.5rem;"></i>
+                <p class="text-muted" data-i18n="dashboard.no_activity">No recent activity. Start by creating a field or running an analysis.</p>
+            </div>
+        {% endif %}
+    </div>
+
+    <!-- Latest Recommendation -->
+    {% if stats.latest %}
+    <div class="card mb-4">
+        <h3 style="margin-bottom:1rem;"><i class="fa-solid fa-lightbulb text-primary"></i> <span data-i18n="dashboard.latest_recommendation">Latest Recommendation</span></h3>
+        <div class="latest-details">
+            <div class="latest-crop">
+                <i class="fa-solid fa-leaf"></i> {{ stats.latest.predicted_crop|title }}
+            </div>
+            <div class="latest-meta">
+                <span class="confidence-badge">
+                    <i class="fa-solid fa-bullseye"></i>
+                    <span class="badge {% if stats.latest.confidence > 85 %}badge-success{% elif stats.latest.confidence > 70 %}badge-warning{% else %}badge-danger{% endif %}">
+                        {{ stats.latest.confidence }}% Confidence
+                    </span>
+                </span>
+                {% if stats.latest.soil_health is defined and stats.latest.soil_health %}
+                <span>
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    <span class="badge {% if stats.latest.soil_health == 'Good' %}badge-success{% elif stats.latest.soil_health == 'Needs Attention' %}badge-danger{% else %}badge-warning{% endif %}">
+                        Soil: {{ stats.latest.soil_health }}
+                    </span>
+                </span>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

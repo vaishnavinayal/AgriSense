@@ -1,0 +1,53 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local application databases
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Generated RAG database and indexes
+data/knowledge_base/metadata/knowledge.db
+data/indexes/
+data/knowledge_base/processed/*.embeddings.npy
+data/knowledge_base/processed/*.cleaned.txt
+data/knowledge_base/raw/pytest_apple_pruning_temp.txt
+data/processed/feature_statistics.csv
+data/knowledge_base/raw/fao_integrated_soil_management.pdf
+data/knowledge_base/raw/fao_save_grow_cereals.pdf
+data/knowledge_base/metadata/documents_manifest.local.json
+
+# Weather cache
+data/cache/
+
+# External PlantVillage training dataset
+data/raw/plantvillage/
+data/raw/_pv_temp/
+
+# User uploads and generated images
+static/uploads/diseases/*
+!static/uploads/diseases/.gitkeep
+
+# Logs
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

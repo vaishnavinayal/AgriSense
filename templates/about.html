@@ -1,0 +1,187 @@
+{% extends "base.html" %}
+
+{% block head %}
+<style>
+  .about-section { margin-bottom: 2rem; }
+  .tech-list { list-style: none; padding: 0; margin: 0; }
+  .tech-list li { padding: 0.6rem 0; border-bottom: 1px solid var(--border-color, #f1f5f9); display: flex; align-items: center; gap: 0.75rem; }
+  .tech-list li:last-child { border-bottom: none; }
+  .tech-list li i { color: var(--color-primary, #16a34a); width: 20px; text-align: center; }
+  .pipeline-steps { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1.5rem 0; }
+  .pipeline-step { background: var(--bg-secondary, #f1f5f9); padding: 0.75rem 1.25rem; border-radius: 0.5rem; font-size: 0.9rem; font-weight: 500; text-align: center; }
+  .pipeline-step.highlight { background: var(--color-primary, #16a34a); color: #fff; }
+  .pipeline-arrow { color: var(--text-secondary, #64748b); font-size: 1.2rem; }
+  .limitation-list, .future-list { list-style: none; padding: 0; margin: 0; }
+  .limitation-list li, .future-list li { padding: 0.5rem 0; padding-left: 1.5rem; position: relative; font-size: 0.95rem; }
+  .limitation-list li::before { content: "⚠"; position: absolute; left: 0; }
+  .future-list li::before { content: "→"; position: absolute; left: 0; color: var(--color-primary, #16a34a); font-weight: bold; }
+  .method-card { border-left: 3px solid var(--color-primary, #16a34a); }
+  .method-card.rule-based { border-left-color: #f59e0b; }
+  .method-tag { display: inline-block; padding: 0.2rem 0.6rem; border-radius: 0.25rem; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; margin-bottom: 0.5rem; }
+  .method-tag.ml { background: rgba(22,163,74,0.1); color: #16a34a; }
+  .method-tag.rule { background: rgba(245,158,11,0.1); color: #f59e0b; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h1><i class="fas fa-info-circle"></i> <span data-i18n="about.title">About AgriSense</span></h1>
+</div>
+
+<!-- What is AgriSense -->
+<div class="card about-section">
+  <div class="card-header">
+    <h3><i class="fas fa-leaf"></i> <span data-i18n="about.what_is">What is AgriSense</span></h3>
+  </div>
+  <div class="card-body">
+    <p>AgriSense is a unified agricultural decision-support platform that combines soil &amp; climate crop suitability modeling, ICAR-aligned soil &amp; fertilizer guidance, automated plant leaf disease screening, regional weather advisories, market intelligence, government scheme discovery, and an agricultural Knowledge Assistant.</p>
+    <p style="margin-top: 0.75rem;">Farmers and agronomists can evaluate field parameters, inspect leaf symptoms, search verified farming publications, track farm operations, and export structured PDF field reports from a single workspace.</p>
+  </div>
+</div>
+
+<!-- Technical Stack + ML vs Rule-based -->
+<div class="grid grid-2 about-section">
+  <div class="card">
+    <div class="card-header">
+      <h3><i class="fas fa-code"></i> <span data-i18n="about.tech_stack">Technical Stack</span></h3>
+    </div>
+    <div class="card-body">
+      <ul class="tech-list">
+        <li><i class="fab fa-python"></i> <strong>Python / Flask</strong> — Web framework and backend</li>
+        <li><i class="fas fa-brain"></i> <strong>scikit-learn</strong> — Model training and evaluation</li>
+        <li><i class="fas fa-database"></i> <strong>SQLite</strong> — Local database for fields, operations, history</li>
+        <li><i class="fab fa-html5"></i> <strong>HTML / CSS / JavaScript</strong> — Frontend (no frameworks)</li>
+        <li><i class="fas fa-chart-line"></i> <strong>pandas / numpy</strong> — Data processing and analysis</li>
+        <li><i class="fas fa-image"></i> <strong>matplotlib / seaborn</strong> — EDA visualization</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h3><i class="fas fa-balance-scale"></i> <span data-i18n="about.ml_vs_rule">ML-based vs Rule-based</span></h3>
+    </div>
+    <div class="card-body">
+      <div style="margin-bottom: 1.25rem;">
+        <span class="method-tag ml">Machine Learning</span>
+        <p style="margin-top: 0.25rem;"><strong>Crop Recommendation</strong> uses a trained Random Forest classifier. The model learns patterns from 2,200 labeled data points and predicts the most suitable crop based on soil nutrients (N, P, K), temperature, humidity, pH, and rainfall.</p>
+      </div>
+      <div>
+        <span class="method-tag rule">Rule-based</span>
+        <p style="margin-top: 0.25rem;"><strong>Soil Assessment</strong> and <strong>Fertilizer Guidance</strong> use deterministic rules calibrated to ICAR threshold ranges. <strong>Leaf Disease Screening</strong> and the <strong>Knowledge Assistant</strong> complement these tools with automated visual pattern analysis and verified extension publications.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ML Pipeline -->
+<div class="card about-section">
+  <div class="card-header">
+    <h3><i class="fas fa-project-diagram"></i> <span data-i18n="about.ml_pipeline">ML Pipeline</span></h3>
+  </div>
+  <div class="card-body">
+    <div class="pipeline-steps">
+      <div class="pipeline-step">
+        <i class="fas fa-database"></i><br>
+        <strong>Dataset</strong><br>
+        <small>2,200 records, 22 crops</small>
+      </div>
+      <span class="pipeline-arrow">→</span>
+      <div class="pipeline-step">
+        <i class="fas fa-broom"></i><br>
+        <strong>Preprocessing</strong><br>
+        <small>Cleaning, StandardScaler</small>
+      </div>
+      <span class="pipeline-arrow">→</span>
+      <div class="pipeline-step">
+        <i class="fas fa-cogs"></i><br>
+        <strong>Training</strong><br>
+        <small>6 models evaluated</small>
+      </div>
+      <span class="pipeline-arrow">→</span>
+      <div class="pipeline-step highlight">
+        <i class="fas fa-trophy"></i><br>
+        <strong>{{ model_info.model_name }}</strong><br>
+        <small>{{ "%.1f"|format(model_info.accuracy * 100) }}% accuracy</small>
+      </div>
+    </div>
+
+    <p style="margin-top: 1rem;">The dataset is sourced from Kaggle's Crop Recommendation Dataset. Each record contains 7 input features (N, P, K, temperature, humidity, pH, rainfall) and a crop label. Data was cleaned, checked for duplicates and missing values, then standardized using scikit-learn's StandardScaler. Six classification algorithms were trained and evaluated using stratified train-test split.</p>
+
+    {% if model_info.model_comparison %}
+    <div style="overflow-x: auto; margin-top: 1.5rem;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>Accuracy (%)</th>
+            <th>Precision (%)</th>
+            <th>Recall (%)</th>
+            <th>F1-Score</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for m in model_info.model_comparison %}
+          <tr{% if m['Model'] == model_info.model_name %} style="background: rgba(22,163,74,0.06); font-weight: 600;"{% endif %}>
+            <td>{{ m['Model'] }}</td>
+            <td>{{ "%.2f"|format(m['Accuracy'] * 100) }}</td>
+            <td>{{ "%.2f"|format(m['Precision'] * 100) }}</td>
+            <td>{{ "%.2f"|format(m['Recall'] * 100) }}</td>
+            <td>{{ "%.4f"|format(m['F1-Score']) }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% endif %}
+  </div>
+</div>
+
+<!-- Farm Operations -->
+<div class="card about-section">
+  <div class="card-header">
+    <h3><i class="fas fa-tractor"></i> <span data-i18n="about.farm_operations">Farm Operations</span></h3>
+  </div>
+  <div class="card-body">
+    <p>Beyond crop recommendation, AgriSense includes a field and operations management system:</p>
+    <ul style="margin-top: 0.75rem; padding-left: 1.5rem;">
+      <li><strong>Fields</strong> — Create and manage farm fields with details like area, current crop, and season.</li>
+      <li><strong>Field Analysis</strong> — Run crop recommendations scoped to a specific field. Results are saved to the field's activity history.</li>
+      <li><strong>Operations</strong> — Plan and track farming tasks (planting, irrigation, harvesting, etc.) with status tracking (planned → in progress → completed).</li>
+      <li><strong>History</strong> — All prediction analyses are stored and accessible for review.</li>
+      <li><strong>Calendar</strong> — View planned operations on a monthly calendar grid.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Scope & Limitations -->
+<div class="card about-section">
+  <div class="card-header">
+    <h3><i class="fas fa-exclamation-triangle"></i> Scope & Limitations</h3>
+  </div>
+  <div class="card-body">
+    <ul class="limitation-list">
+      <li>Crop recommendation accuracy depends on the training dataset (2,200 records, 22 crops) and should be combined with local agronomic expertise.</li>
+      <li>Soil and fertilizer guidance follows general ICAR thresholds and is not a substitute for certified laboratory soil testing.</li>
+      <li>Leaf disease screening covers Tomato and Potato leaf classes; field confirmation by an agronomist or plant pathologist is always advised before spraying.</li>
+      <li>Market prices displayed in Mandi Intelligence are historical/sample datasets for regional reference — verify daily auction rates on agmarknet.gov.in.</li>
+      <li>Government scheme eligibility screening is indicative only; official rules and cut-off dates on government portals govern final approval.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Future Scope -->
+<div class="card about-section">
+  <div class="card-header">
+    <h3><i class="fas fa-rocket"></i> Future Scope</h3>
+  </div>
+  <div class="card-body">
+    <ul class="future-list">
+      <li><strong>Expanded Crop &amp; Disease Coverage</strong> — Extend leaf screening beyond Tomato &amp; Potato to cereals, pulses, and orchard crops.</li>
+      <li><strong>Regional ICAR &amp; KVK Library Growth</strong> — Index additional state agricultural university manuals and vernacular Hindi PDFs in Knowledge Assistant.</li>
+      <li><strong>Yield Forecasting</strong> — Add multi-season yield estimation models calibrated with historical district harvest records.</li>
+      <li><strong>Multi-user Accounts &amp; Offline PWA</strong> — Support farmer cooperative accounts and offline field synchronization.</li>
+    </ul>
+  </div>
+</div>
+{% endblock %}

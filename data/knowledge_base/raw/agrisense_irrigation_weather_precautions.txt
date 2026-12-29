@@ -1,0 +1,42 @@
+# Irrigation Practices, Field Drainage, and Weather Risk Precautions Guide
+Source Classification: AgriSense Curated Technical Reference (Based on Standard Agronomy Water Management & Agrometeorological Advisory Principles)
+Category: Irrigation & Weather Advisory
+
+## Page 1: Precautions Farmers Should Take During Heavy Rainfall
+
+Sudden intense rainfall, cloudbursts, or prolonged monsoon wet spells create immediate risks of field waterlogging, root hypoxia (oxygen starvation), nutrient leaching, soil erosion, and rapid outbreak of fungal/bacterial diseases.
+
+### Immediate Field Precautions During Heavy Rainfall
+1. Clear Surface Drainage Channels Immediately: Open and clear field perimeter bund outlets, shallow surface furrows, and drainage trenches before or during heavy rain so excess standing water drains cleanly away from non-aquatic crops within 12–24 hours. Prolonged waterlogging (>48 hours) suffocates roots of maize, pulses, vegetables, and wheat.
+2. Postpone Agrochemical & Fertilizer Applications: Never spray foliar pesticides, fungicides, herbicides, or broadcast urea right before or during heavy rainfall. Rain washes sprays off foliage (wasting chemical inputs and polluting runoff) and leaches soluble nitrogen past the root zone. Wait until foliage dries and storm systems pass.
+3. Support Tall or Trellised Crops: Check stakes, trellises (tomato, climbers), and earthing-up ridges (potato, maize, sugarcane) to prevent wind lodging and exposed roots from topsoil sheet erosion.
+4. Safe Grain & Harvest Protection: Postpone harvesting of mature cereals or pulses if storms are forecast; shift already harvested produce onto raised dry platforms covered with waterproof tarpaulins with bottom aeration to stop mycotoxin mold and grain sprouting.
+5. Livestock, Electrical & Machinery Safety: Move farm machinery and electrical irrigation pumps above flood lines, disconnect exposed starters during lightning/storms, and relocate stored fertilizer/seed bags onto wooden pallets away from damp floors.
+6. Post-Rain Scouting (Important Caution): Warm humid microclimates following heavy rainfall elevate fungal spore germination (such as Phytophthora late blight and bacterial leaf spots). Scout crop fields proactively once fields become accessible, while remembering that weather risk alone is a preventive warning and never substitutes for actual symptom inspection.
+
+## Page 2: Heat Stress, Drought, Frost, and High-Humidity Crop Advisories
+
+### High Temperature & Heat Wave Management (Temp > 38–42°C)
+- Crop Impacts: High daytime heat and hot dry winds accelerate evapotranspiration, scorch tender leaves, desiccate pollen grains, cause flower and fruit drop (especially in tomato, pulses, and late-sown wheat at grain filling), and reduce grain weight.
+- Mitigation Steps: Provide light, frequent irrigations during early morning or late evening (never midday sprinkler irrigation that can scald foliage); spread 5–7 cm straw/organic mulch across row interspaces to cool topsoil by 2–4°C and cut soil evaporation; use partial shade-nets (35–50%) on high-value vegetable nurseries.
+
+### High Humidity Risk Management (RH > 85%)
+- Elevated humidity traps prolonged leaf-wetness duration overnight, creating ideal infection windows for powdery mildew, downy mildew, early blight, and late blight.
+- Precautions: Irrigate in the morning rather than evening so canopy dries rapidly; space rows aligned with prevailing wind direction; prune lower non-productive suckers in tomato/polyhouses; remove standing puddles near greenhouse entrances.
+
+### Frost & Cold Wave Precautions (Winter Plains & Hills)
+- Light evening surface irrigation before expected clear frost nights releases latent heat from moist soil and limits temperature drops near seedlings; burn controlled smoky mulch mounds only safely upwind if local bylaws permit, or cover nurseries with low poly-tunnels / thatch overnight and uncover during sunny mornings.
+
+## Page 3: Efficient Irrigation Practices and Critical Crop Growth Stages
+
+Water scarcity and groundwater depletion make precision irrigation critical across Indian agriculture. Matching irrigation to crop critical physiological stages protects yields while saving 25–50% water.
+
+### Critical Moisture-Sensitive Stages by Crop
+- Wheat (Triticum aestivum): The most critical irrigation stage is Crown Root Initiation (CRI, 20–25 days after sowing), followed by Tillering (40–45 DAS), Late Jointing / Booting (60–65 DAS), Flowering (80–85 DAS), and Milk/Dough Grain Filling (100–115 DAS). Missing CRI irrigation causes irreversible yield reduction.
+- Rice (Oryza sativa): Practice Alternate Wetting and Drying (AWD) using simple perforated field water tubes during vegetative phases to save 20–30% water and cut methane emissions, while ensuring zero moisture stress during active tillering, panicle initiation, and flowering.
+- Potato (Solanum tuberosum): Requires uniform light irrigation during stolonization and tuber initiation/bulking. Wide wet-dry swings cause malformed "knobby" tubers, secondary growth cracks, and hollow heart.
+- Tomato (Solanum lycopersicum): Sensitive during transplanting establishment, flowering, and fruit sizing. Irregular sudden heavy watering after dry spells causes blossom-end rot (calcium transport disruption) and radial fruit cracking.
+
+### Pressurized Micro-Irrigation Systems (Drip & Sprinkler)
+- Drip Irrigation: Delivers water slowly and directly to the crop root zone, achieving 85–90% water application efficiency, reducing weed germination between rows, suppressing fungal leaf wetness diseases, and enabling precise fertigation of water-soluble nutrients. Ideal for vegetables (tomato, capsicum, potato), orchards (apple, mango, citrus, banana), cotton, and sugarcane.
+- Sprinkler Irrigation: Suitable for undulating terrain, sandy soils, wheat, pulses, and oilseeds where surface flooding causes uneven percolation losses. Avoid high-pressure sprinklers during flowering in cross-pollinated crops or during strong winds (>15 km/h).

@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container section-padding">
+    <div class="page-header flex flex-between items-center" style="flex-wrap:wrap;gap:12px;">
+        <div>
+            <h1 class="page-title" data-i18n="weather.title">Weather Intelligence</h1>
+            <p class="page-subtitle" data-i18n="weather.subtitle">Real-time weather forecast via Open-Meteo and deterministic agricultural advisories.</p>
+        </div>
+        <span class="source-badge source-external">
+            <i class="fa-solid fa-cloud"></i> <span data-i18n="weather.source_label">Open-Meteo API</span>
+        </span>
+    </div>
+
+    <!-- Location Selector -->
+    <div class="card mb-4">
+        <form id="weatherSearchForm" class="weather-filter-bar">
+            <div class="form-group mb-0" style="min-width:220px;flex:1;">
+                <label for="weatherState" data-i18n="weather.select_state">State</label>
+                <select id="weatherState" name="state" required>
+                    <option value="" data-i18n="weather.select_state_opt">Select State...</option>
+                    {% for state in locations.states %}
+                    <option value="{{ state }}">{{ state }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="form-group mb-0" style="min-width:220px;flex:1;">
+                <label for="weatherDistrict" data-i18n="weather.select_district">District</label>
+                <select id="weatherDistrict" name="district" disabled>
+                    <option value="" data-i18n="weather.select_district_opt">Select District...</option>
+                </select>
+            </div>
+            <div style="align-self:flex-end;">
+                <button type="submit" class="btn btn-primary" id="getWeatherBtn">
+                    <i class="fa-solid fa-cloud-sun-rain"></i>
+                    <span class="btn-text" data-i18n="weather.get_weather">Get Weather</span>
+                    <div class="spinner hidden"></div>
+                </button>
+            </div>
+        </form>
+        <div id="weatherError" class="alert alert-danger hidden mt-3"></div>
+    </div>
+
+    <!-- Initial State -->
+    <div id="weatherInitialState" class="card empty-state text-center">
+        <i class="fa-solid fa-cloud-sun text-muted fa-4x mb-3"></i>
+        <h3 data-i18n="weather.select_location_title">Select Your Location</h3>
+        <p class="text-muted" data-i18n="weather.select_location_desc">Choose an Indian state and district above to fetch live Open-Meteo weather data and crop care advisories.</p>
+    </div>
+
+    <div id="weatherLoadingState" class="hidden mb-4"></div>
+
+    <!-- Results -->
+    <div id="weatherResultsSection" class="hidden">
+        <div class="flex flex-between items-center mb-3" style="flex-wrap:wrap;gap:8px;">
+            <h2 id="weatherLocationHeading" class="section-title mb-0">--</h2>
+            <div class="small text-muted" id="weatherMetaInfo">--</div>
+        </div>
+
+        <!-- Current Weather Stats -->
+        <div class="grid grid-4 mb-4">
+            <div class="card stat-card">
+                <div class="stat-icon" style="background:var(--agri-warning-bg);color:var(--agri-warning);"><i class="fa-solid fa-temperature-half"></i></div>
+                <div class="stat-value" id="curTemp">-- °C</div>
+                <div class="stat-label" data-i18n="weather.temperature">Temperature</div>
+            </div>
+            <div class="card stat-card">
+                <div class="stat-icon" style="background:var(--agri-info-bg);color:var(--agri-info);"><i class="fa-solid fa-droplet"></i></div>
+                <div class="stat-value" id="curHumidity">-- %</div>
+                <div class="stat-label" data-i18n="weather.humidity">Humidity</div>
+            </div>
+            <div class="card stat-card">
+                <div class="stat-icon" style="background:var(--agri-success-bg);color:var(--agri-success);"><i class="fa-solid fa-cloud-rain"></i></div>
+                <div class="stat-value" id="curPrecip">-- mm</div>
+                <div class="stat-label" data-i18n="weather.rainfall">Precipitation</div>
+            </div>
+            <div class="card stat-card">
+                <div class="stat-icon" style="background:#EDE9FE;color:#5B21B6;"><i class="fa-solid fa-wind"></i></div>
+                <div class="stat-value" id="curWind">-- km/h</div>
+                <div class="stat-label" data-i18n="weather.wind_speed">Wind Speed</div>
+            </div>
+        </div>
+
+        <!-- Weather-Based Agricultural Advisories -->
+        <div class="card mb-4">
+            <div class="flex flex-between items-center mb-3" style="flex-wrap:wrap;gap:8px;">
+                <h3><i class="fa-solid fa-triangle-exclamation text-warning"></i> <span data-i18n="weather.advisories">Agricultural Advisories</span></h3>
+                <span class="source-badge source-rule" data-i18n="weather.advisory_badge">Rule-Based Advisory (Deterministic)</span>
+            </div>
+            <p class="small text-muted mb-3" data-i18n="weather.advisory_note">Note: Weather advisories highlight environmental risk factors and are advisory guidance, not guaranteed disease diagnoses.</p>
+            <div id="weatherAdvisoriesList" class="grid grid-2"></div>
+        </div>
+
+        <!-- 7-Day Forecast -->
+        <div class="card">
+            <div class="flex flex-between items-center mb-3">
+                <h3><i class="fa-solid fa-calendar-days"></i> <span data-i18n="weather.forecast">7-Day Forecast</span></h3>
+                <span class="source-badge source-external" data-i18n="weather.source_label">Source: Open-Meteo</span>
+            </div>
+            <div id="weatherForecastGrid" class="forecast-grid"></div>
+        </div>
+
+        <!-- Supporting Weather Risk Knowledge (RAG) -->
+        <div id="weatherRagSection" class="card mt-4 hidden"></div>
+    </div>
+</div>
+{% endblock %}

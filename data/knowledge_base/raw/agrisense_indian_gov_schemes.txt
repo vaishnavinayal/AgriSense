@@ -1,0 +1,41 @@
+# Indian Government Agricultural Schemes & Farmer Welfare Compendium
+Source Classification: AgriSense Curated Official-Portal Summary (Synthesized from Verified Public Scheme Guidelines in AgriSense gov_schemes.json)
+Category: Government Schemes
+Notice: Scheme summaries and eligibility rules here are indicative informational references only. Always verify current notifications, deadlines, and final eligibility on official government portals or through Common Service Centres (CSCs).
+
+## Page 1: Pradhan Mantri Fasal Bima Yojana (PMFBY) — Crop Insurance
+
+- Official Portal: https://pmfby.gov.in/ (Ministry of Agriculture & Farmers Welfare, Government of India)
+- Objective: Provides affordable, comprehensive crop insurance coverage to farmers against non-preventable natural risks from pre-sowing to post-harvest stages, stabilizing farm incomes and encouraging adoption of modern agricultural inputs.
+- Who Covers What (Premium Structure): Farmers pay a uniform maximum ceiling premium of only **2.0% of Sum Insured for all Kharif crops**, **1.5% for all Rabi crops**, and **5.0% for annual commercial and horticultural crops**. The remaining actuarial premium balance is shared as subsidy equally between Central and State Governments.
+- Risks Covered: Prevented sowing/planting due to deficit rainfall or adverse seasonal weather; standing crop losses from flood, inundation, drought, dry spells, hailstorm, cyclone, pest epidemics, and plant diseases; post-harvest crop losses up to 14 days after cutting (for crops spread in field to dry); localized calamities such as hailstorm, landslide, and cloudburst.
+- Eligibility & How to Apply: All farmers growing notified crops in notified insurance areas — including tenant farmers and sharecroppers — are eligible. Coverage is voluntary for loanee farmers too. Apply online via the National Crop Insurance Portal (pmfby.gov.in), through your bank branch (for KCC loanee accounts), insurance intermediary, or local Common Service Centre (CSC).
+- Required Documents: Aadhaar Card, Land Ownership Records (Khatauni / Record of Rights / Sowing Certificate or valid tenancy agreement for sharecroppers), Bank Account Passbook with IFSC, and filled Proposal Form within seasonal cut-off deadlines.
+
+## Page 2: PM-KISAN, Kisan Credit Card (KCC), and Soil Health Card (SHC)
+
+### Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)
+- Official Portal: https://pmkisan.gov.in/
+- Objective: Direct financial income support of **Rs. 6,000 per year**, transferred directly via DBT (Direct Benefit Transfer) into Aadhaar-seeded bank accounts in **three equal installments of Rs. 2,000 every four months**, helping small, marginal, and land-holding farmer families procure seeds, fertilizers, and farm inputs.
+- Eligibility Conditions & Exclusions: Land-holding farmer families with cultivable land records are eligible, subject to income/institutional exclusions (institutional landholders, income-tax payers in the preceding assessment year, constitutional post holders, and retired government pensioners above Rs. 10,000/month are excluded). e-KYC is mandatory.
+- Application & Documents: Register via pmkisan.gov.in ("New Farmer Registration"), CSC, or State Nodal Officer with Aadhaar Card, Land Record (Khatauni/ROR), Bank Account details, and mobile number for e-KYC OTP verification.
+
+### Kisan Credit Card (KCC) Scheme
+- Objective: Timely, flexible short-term institutional credit at subsidized interest rates (7% p.a. with an additional 3% prompt repayment incentive, effectively **4% per annum** up to Rs. 3 lakh) for crop cultivation expenses, post-harvest storage, animal husbandry, and fisheries. Collateral-free limit applies up to Rs. 1.60 lakh as per RBI norms.
+- Application & Documents: Submit completed KCC application to any Commercial Bank, Regional Rural Bank (RRB), or Cooperative Bank branch with Aadhaar, PAN/Voter ID, Land Holding documents, cropping pattern details, and passport photographs.
+
+### Soil Health Card (SHC) Scheme
+- Official Portal: https://soilhealth.dac.gov.in/
+- Purpose & Benefits: Provides farm-specific soil testing and a free printed/digital card assessing 12 soil parameters (Macro-nutrients N, P, K; Secondary Sulphur; Micro-nutrients Zn, Fe, Cu, Mn, B; and physical pH, EC, Organic Carbon) along with crop-wise balanced fertilizer and soil amendment recommendations every two years to prevent excessive urea overuse and cut cultivation cost.
+
+## Page 3: Paramparagat Krishi Vikas Yojana (PKVY), PM-KUSUM, and MIDH
+
+### Paramparagat Krishi Vikas Yojana (PKVY) — Organic Farming Clusters
+- Objective: Promotes chemical-free, sustainable organic farming through cluster formation (20+ farmers / 20 hectares), PGS-India participatory organic certification, bio-fertilizers, vermicomposting, and direct market linkage. Financial assistance covers cluster mobilization, organic inputs, and branding/packaging support.
+
+### Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan (PM-KUSUM)
+- Objective: Supports solarization of agricultural irrigation via standalone off-grid solar water pumps (Component B) and solarizing existing grid-connected pumps (Component C), offering capital subsidy assistance (typically 60% Central + State subsidy share, higher in Himalayan North-Eastern and hill states like Uttarakhand, with 30% bank loan and 10% farmer contribution) to cut diesel irrigation expenses.
+
+### Mission for Integrated Development of Horticulture (MIDH) & State Polyhouse Subsidies
+- Supports high-value horticultural crops, protected cultivation (polyhouses, shade-nets, anti-hail nets), drip irrigation under Per Drop More Crop (PDMC / PMKSY), cold storage, and orchard rejuvenation — particularly relevant for hill vegetables, apples, stone fruits, and floriculture.
+- Caution on Entitlement: AgriSense only retrieves and summarizes scheme eligibility rules; final sanction, subsidy rates, and cut-off dates depend strictly on state agriculture department notifications and bank/CSC verification.

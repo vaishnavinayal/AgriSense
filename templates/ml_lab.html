@@ -1,0 +1,281 @@
+{% extends "base.html" %}
+
+{% block head %}
+<style>
+  .kv-list { list-style: none; padding: 0; margin: 0; }
+  .kv-list li { display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid var(--border-color, #f1f5f9); }
+  .kv-list li:last-child { border-bottom: none; }
+  .kv-label { color: var(--text-secondary, #64748b); font-size: 0.9rem; }
+  .kv-value { font-weight: 600; color: var(--text-primary, #1e293b); }
+  .class-item { display: flex; align-items: center; gap: 0.75rem; padding: 0.4rem 0; }
+  .class-bar-track { flex: 1; height: 8px; background: var(--bg-secondary, #f1f5f9); border-radius: 4px; overflow: hidden; }
+  .class-bar-fill { height: 100%; background: var(--color-primary, #16a34a); border-radius: 4px; transition: width 0.6s ease; }
+  .class-name { min-width: 120px; font-size: 0.85rem; text-transform: capitalize; }
+  .class-count { min-width: 40px; text-align: right; font-weight: 600; font-size: 0.85rem; }
+  .importance-bar-container { margin-bottom: 0.75rem; }
+  .importance-label { display: flex; justify-content: space-between; margin-bottom: 0.25rem; font-size: 0.9rem; }
+  .importance-bar-track { height: 24px; background: var(--bg-secondary, #f1f5f9); border-radius: 6px; overflow: hidden; }
+  .importance-bar-fill { height: 100%; background: linear-gradient(90deg, var(--color-primary, #16a34a), #22c55e); border-radius: 6px; transition: width 1s ease; }
+  .best-model-highlight { background: linear-gradient(135deg, rgba(22,163,74,0.08), rgba(34,197,94,0.04)); border: 1px solid rgba(22,163,74,0.2); }
+  .accuracy-badge { display: inline-block; background: var(--color-primary, #16a34a); color: #fff; padding: 0.25rem 0.75rem; border-radius: 1rem; font-weight: 700; font-size: 1.1rem; }
+  .best-row { background: rgba(22,163,74,0.06); font-weight: 600; }
+  .plot-card img { width: 100%; height: auto; border-radius: 0.5rem; display: block; }
+  .plot-card .card-body { padding: 0.75rem; }
+  .plot-title { font-size: 0.9rem; font-weight: 600; text-align: center; color: var(--text-secondary, #64748b); margin-top: 0.5rem; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h1><i class="fas fa-flask"></i> <span data-i18n="ml_lab.title">ML Lab</span></h1>
+  <p data-i18n="ml_lab.subtitle">Explore the dataset, model performance, and visualizations behind AgriSense's crop recommendations.</p>
+</div>
+
+<div class="tabs" id="mlLabTabs">
+  <div class="tab-item active" onclick="switchMLTab('dataset')">
+    <i class="fas fa-database"></i> <span data-i18n="ml_lab.tab_dataset">Dataset</span>
+  </div>
+  <div class="tab-item" onclick="switchMLTab('performance')">
+    <i class="fas fa-chart-bar"></i> <span data-i18n="ml_lab.tab_performance">Model Performance</span>
+  </div>
+  <div class="tab-item" onclick="switchMLTab('visualizations')">
+    <i class="fas fa-images"></i> <span data-i18n="ml_lab.tab_visualizations">EDA Visualizations</span>
+  </div>
+  <div class="tab-item" onclick="switchMLTab('disease-model')">
+    <i class="fas fa-microscope"></i> <span data-i18n="ml_lab.tab_disease_model">Disease CNN Model</span>
+  </div>
+</div>
+
+  <!-- Tab 1: Dataset -->
+  <div class="tab-pane active" data-tab="dataset">
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="card-header">
+          <h3><i class="fas fa-info-circle"></i> <span data-i18n="ml_lab.dataset_overview">Dataset Overview</span></h3>
+        </div>
+        <div class="card-body">
+          <ul class="kv-list">
+            <li><span class="kv-label">Total Rows</span><span class="kv-value">{{ dataset_stats.rows }}</span></li>
+            <li><span class="kv-label">Columns</span><span class="kv-value">{{ dataset_stats.columns }}</span></li>
+            <li><span class="kv-label">Features</span><span class="kv-value">{{ dataset_stats.features|length }}</span></li>
+            <li><span class="kv-label">Target Variable</span><span class="kv-value">{{ dataset_stats.target }}</span></li>
+            <li><span class="kv-label">Number of Classes</span><span class="kv-value">{{ dataset_stats.num_classes }}</span></li>
+            <li><span class="kv-label">Missing Values</span><span class="kv-value">{{ dataset_stats.missing_values }}</span></li>
+            <li><span class="kv-label">Duplicates</span><span class="kv-value">{{ dataset_stats.duplicates }}</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3><i class="fas fa-chart-pie"></i> <span data-i18n="ml_lab.class_distribution">Class Distribution</span></h3>
+        </div>
+        <div class="card-body">
+          {% set max_count = dataset_stats.class_distribution.values()|max %}
+          {% for crop, count in dataset_stats.class_distribution.items()|sort %}
+          <div class="class-item">
+            <span class="class-name">{{ crop }}</span>
+            <div class="class-bar-track">
+              <div class="class-bar-fill" style="width: {{ (count / max_count * 100)|round(1) }}%"></div>
+            </div>
+            <span class="class-count">{{ count }}</span>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top: 1.5rem;">
+      <div class="card-header">
+        <h3><i class="fas fa-table"></i> <span data-i18n="ml_lab.feature_statistics">Feature Statistics</span></h3>
+      </div>
+      <div class="card-body" style="overflow-x: auto;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Statistic</th>
+              {% for feature in dataset_stats.features %}
+              <th>{{ feature }}</th>
+              {% endfor %}
+            </tr>
+          </thead>
+          <tbody>
+            {% for stat in ['mean', 'std', 'min', '25%', '50%', '75%', 'max'] %}
+            <tr>
+              <td><strong>{{ stat }}</strong></td>
+              {% for feature in dataset_stats.features %}
+              <td>
+                {% if feature in dataset_stats.feature_stats and stat in dataset_stats.feature_stats[feature] %}
+                  {{ "%.2f"|format(dataset_stats.feature_stats[feature][stat]) }}
+                {% else %}
+                  —
+                {% endif %}
+              </td>
+              {% endfor %}
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tab 2: Model Performance -->
+  <div class="tab-pane" data-tab="performance">
+    <div class="card best-model-highlight" style="margin-bottom: 1.5rem;">
+      <div class="card-body" style="text-align: center; padding: 2rem;">
+        <p style="margin-bottom: 0.5rem; color: var(--text-secondary);" data-i18n="ml_lab.best_model">Best Performing Model</p>
+        <h2 style="margin-bottom: 1rem; font-size: 1.5rem;">{{ model_info.model_name }}</h2>
+        <span class="accuracy-badge">{{ "%.1f"|format(model_info.accuracy * 100) }}% Accuracy</span>
+        <div style="margin-top: 1rem; display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+          <div><span class="kv-label">Precision</span><br><strong>{{ "%.3f"|format(model_info.precision) }}</strong></div>
+          <div><span class="kv-label">Recall</span><br><strong>{{ "%.3f"|format(model_info.recall) }}</strong></div>
+          <div><span class="kv-label">F1-Score</span><br><strong>{{ "%.3f"|format(model_info.f1_score) }}</strong></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom: 1.5rem;">
+      <div class="card-header">
+        <h3><i class="fas fa-trophy"></i> <span data-i18n="ml_lab.model_comparison">Model Comparison</span></h3>
+      </div>
+      <div class="card-body" style="overflow-x: auto;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>Accuracy (%)</th>
+              <th>Precision (%)</th>
+              <th>Recall (%)</th>
+              <th>F1-Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for m in model_info.model_comparison %}
+            <tr class="{{ 'best-row' if m['Model'] == model_info.model_name else '' }}">
+              <td>
+                {% if m['Model'] == model_info.model_name %}<i class="fas fa-crown" style="color: #f59e0b; margin-right: 0.25rem;"></i>{% endif %}
+                {{ m['Model'] }}
+              </td>
+              <td>{{ "%.2f"|format(m['Accuracy'] * 100) }}</td>
+              <td>{{ "%.2f"|format(m['Precision'] * 100) }}</td>
+              <td>{{ "%.2f"|format(m['Recall'] * 100) }}</td>
+              <td>{{ "%.4f"|format(m['F1-Score']) }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h3><i class="fas fa-sort-amount-down"></i> <span data-i18n="ml_lab.feature_importance">Feature Importance</span></h3>
+      </div>
+      <div class="card-body">
+        {% set sorted_features = model_info.feature_importance|dictsort(by='value', reverse=true) %}
+        {% set max_importance = sorted_features[0][1] if sorted_features else 1 %}
+        {% for feature, importance in sorted_features %}
+        <div class="importance-bar-container">
+          <div class="importance-label">
+            <span style="text-transform: capitalize;">{{ feature }}</span>
+            <span style="font-weight: 600;">{{ "%.1f"|format(importance * 100) }}%</span>
+          </div>
+          <div class="importance-bar-track">
+            <div class="importance-bar-fill" style="width: {{ (importance / max_importance * 100)|round(1) }}%;"></div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <!-- Tab 3: EDA Visualizations -->
+  <div class="tab-pane" data-tab="visualizations">
+    <div class="grid grid-2">
+      {% for filename in plot_files %}
+      <div class="card plot-card">
+        <div class="card-body">
+          <img src="{{ url_for('static', filename='images/plots/' + filename) }}" alt="{{ filename }}" loading="lazy">
+          <p class="plot-title">
+            {% set title = filename.replace('.png', '').replace('_', ' ').replace('-', ' ') %}
+            {{ title|title }}
+          </p>
+        </div>
+      </div>
+      {% endfor %}
+      {% if not plot_files %}
+      <div class="card" style="grid-column: 1 / -1;">
+        <div class="card-body" style="text-align: center; padding: 3rem;">
+          <i class="fas fa-image" style="font-size: 3rem; color: var(--text-secondary); margin-bottom: 1rem;"></i>
+          <p>No visualization plots found. Run the ML pipeline to generate EDA plots.</p>
+        </div>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+
+  <!-- Tab 4: Disease Detection CNN Model -->
+  <div class="tab-pane" data-tab="disease-model">
+    <div class="card">
+      <div class="card-header">
+        <h3><i class="fas fa-brain"></i> <span data-i18n="ml_lab.disease_cnn_title">Plant Disease Detection CNN (MobileNetV2 Transfer Learning)</span></h3>
+      </div>
+      <div class="card-body">
+        {% if disease_model_info and disease_model_info.available %}
+        <ul class="kv-list">
+          <li><span class="kv-label">Architecture</span><span class="kv-value">{{ disease_model_info.model_type }} ({{ disease_model_info.framework }})</span></li>
+          <li><span class="kv-label">Dataset</span><span class="kv-value">{{ disease_model_info.training_dataset }} ({{ disease_model_info.total_images }} images)</span></li>
+          <li><span class="kv-label">Classes</span><span class="kv-value">{{ disease_model_info.num_classes }}</span></li>
+          <li><span class="kv-label">Test Accuracy</span><span class="kv-value">{{ disease_model_info.test_accuracy }}%</span></li>
+          <li><span class="kv-label">Trained At</span><span class="kv-value">{{ disease_model_info.trained_at }}</span></li>
+        </ul>
+        <div class="grid grid-2 mt-4">
+          {% for pfile in ['disease_training_curves.png', 'disease_confusion_matrix.png', 'disease_per_class_metrics.png'] %}
+          {% if pfile in plot_files %}
+          <div class="card plot-card">
+            <div class="card-body">
+              <img src="{{ url_for('static', filename='images/plots/' + pfile) }}" alt="{{ pfile }}" loading="lazy">
+              <p class="plot-title">{{ pfile.replace('.png', '').replace('_', ' ')|title }}</p>
+            </div>
+          </div>
+          {% endif %}
+          {% endfor %}
+        </div>
+        {% else %}
+        <div class="alert alert-warning">
+          <i class="fas fa-info-circle"></i>
+          <div>
+            <strong>Disease Detection Model Weights Not Present</strong><br>
+            <span>{{ disease_model_info.error|default('Train locally on PlantVillage dataset to generate verified model weights and evaluation metrics.') }}</span>
+          </div>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+  function switchMLTab(tabName) {
+    document.querySelectorAll('#mlLabTabs .tab-item').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    // Activate clicked tab
+    event.currentTarget.classList.add('active');
+    // Activate matching pane
+    const pane = document.querySelector('.tab-pane[data-tab="' + tabName + '"]');
+    if (pane) pane.classList.add('active');
+  }
+
+  // Animate importance bars
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.importance-bar-fill').forEach(function(bar) {
+      const w = bar.style.width;
+      bar.style.width = '0%';
+      setTimeout(function() { bar.style.width = w; }, 100);
+    });
+  });
+</script>
+{% endblock %}

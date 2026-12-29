@@ -1,0 +1,359 @@
+{
+  "schemes": [
+    {
+      "id": "pm-kisan",
+      "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "name_hi": "पीएम-किसान (प्रधानमंत्री किसान सम्मान निधि)",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "ministry_hi": "कृषि एवं किसान कल्याण मंत्रालय",
+      "purpose": "Direct income support to small and marginal farmer families to supplement their financial needs for procurement of inputs and other needs.",
+      "purpose_hi": "छोटे और सीमांत किसान परिवारों को इनपुट खरीद और अन्य आवश्यकताओं के लिए प्रत्यक्ष आय सहायता।",
+      "benefits": [
+        "Rs. 6,000 per year in three equal installments of Rs. 2,000 each",
+        "Amount directly transferred to bank account of the farmer"
+      ],
+      "benefits_hi": [
+        "प्रति वर्ष ₹6,000 तीन समान किस्तों (₹2,000 प्रत्येक) में",
+        "राशि सीधे किसान के बैंक खाते में डीबीटी द्वारा हस्तांतरित"
+      ],
+      "eligibility_criteria": [
+        "Must be a farmer with cultivable land holding",
+        "All land-holding farmer families are eligible (subject to exclusion criteria)",
+        "Institutional land holders are excluded",
+        "Current or former holders of constitutional posts are excluded",
+        "Serving or retired government employees drawing pension above Rs. 10,000/month are excluded",
+        "Income tax payers in the last assessment year are excluded"
+      ],
+      "eligibility_criteria_hi": [
+        "कृषि योग्य भूमि वाला किसान होना आवश्यक है",
+        "सभी भूमि-धारक किसान परिवार पात्र हैं (अपवर्जन मानदंडों के अधीन)",
+        "संस्थागत भूमि धारक पात्र नहीं हैं",
+        "संवैधानिक पदों के वर्तमान/पूर्व धारक और आयकर दाता अपवर्जित हैं"
+      ],
+      "eligibility_rules": {
+        "is_farmer": true,
+        "has_land": true,
+        "max_land_hectares": null,
+        "min_age": null,
+        "max_age": null
+      },
+      "official_url": "https://pmkisan.gov.in/",
+      "how_to_apply": "Apply through local Common Service Centre (CSC), State Nodal Officer, or the PM-KISAN portal.",
+      "how_to_apply_hi": "स्थानीय जन सेवा केंद्र (CSC), राज्य नोडल अधिकारी या PM-KISAN पोर्टल के माध्यम से आवेदन करें।",
+      "last_verified_date": "2024-10-15",
+      "source": "pmkisan.gov.in"
+    },
+    {
+      "id": "pmfby",
+      "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "name_hi": "प्रधानमंत्री फसल बीमा योजना (PMFBY)",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "ministry_hi": "कृषि एवं किसान कल्याण मंत्रालय",
+      "purpose": "Crop insurance scheme to provide financial support to farmers suffering crop loss/damage due to unforeseen events like natural calamities, pests, and diseases.",
+      "purpose_hi": "प्राकृतिक आपदाओं, कीटों और रोगों जैसी अप्रत्याशित घटनाओं के कारण फसल हानि से पीड़ित किसानों को वित्तीय सहायता प्रदान करने वाली फसल बीमा योजना।",
+      "benefits": [
+        "Farmer premium: 2% for Kharif crops, 1.5% for Rabi crops, 5% for commercial/horticultural crops",
+        "Remaining premium paid by Central and State Government equally",
+        "Coverage for yield loss, post-harvest losses, localized calamities, and prevented sowing"
+      ],
+      "benefits_hi": [
+        "किसान प्रीमियम: खरीफ के लिए 2%, रबी के लिए 1.5%, बागवानी/वाणिज्यिक फसलों के लिए 5%",
+        "शेष प्रीमियम केंद्र और राज्य सरकार द्वारा समान रूप से वहन किया जाता है",
+        "उपज हानि, कटाई के बाद के नुकसान और स्थानीय आपदाओं का बीमा कवर"
+      ],
+      "eligibility_criteria": [
+        "All farmers including sharecroppers and tenant farmers growing notified crops",
+        "Voluntary for all farmers since Kharif 2020",
+        "Must have insurable interest in the crop",
+        "Available in notified areas for notified crops"
+      ],
+      "eligibility_criteria_hi": [
+        "अधिसूचित फसलें उगाने वाले बटाईदार व काश्तकार किसानों सहित सभी किसान",
+        "खरीफ 2020 से सभी किसानों के लिए स्वैच्छिक",
+        "फसल में बीमा योग्य हित होना आवश्यक",
+        "अधिसूचित क्षेत्रों में अधिसूचित फसलों के लिए उपलब्ध"
+      ],
+      "eligibility_rules": {
+        "is_farmer": true,
+        "has_land": null,
+        "max_land_hectares": null,
+        "min_age": null,
+        "max_age": null
+      },
+      "official_url": "https://pmfby.gov.in/",
+      "how_to_apply": "Apply through banks, insurance companies, CSC, or the PMFBY portal/app.",
+      "how_to_apply_hi": "बैंकों, बीमा कंपनियों, CSC या PMFBY पोर्टल/ऐप के माध्यम से आवेदन करें।",
+      "last_verified_date": "2024-10-15",
+      "source": "pmfby.gov.in"
+    },
+    {
+      "id": "soil-health-card",
+      "name": "Soil Health Card Scheme",
+      "name_hi": "मृदा स्वास्थ्य कार्ड योजना",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "ministry_hi": "कृषि एवं किसान कल्याण मंत्रालय",
+      "purpose": "Issue Soil Health Cards to farmers with crop-wise nutrient recommendations to help improve productivity through judicious use of inputs.",
+      "purpose_hi": "किसानों को फसलवार पोषक तत्व सिफारिशों के साथ मृदा स्वास्थ्य कार्ड जारी करना ताकि इनपुट के विवेकपूर्ण उपयोग से उत्पादकता में सुधार हो।",
+      "benefits": [
+        "Free soil testing for 12 parameters (pH, EC, OC, N, P, K, S, Zn, Fe, Cu, Mn, B)",
+        "Crop-wise fertilizer recommendations",
+        "Soil Health Card issued every 2 years",
+        "Helps reduce input costs and improve soil health"
+      ],
+      "benefits_hi": [
+        "12 मापदंडों (pH, EC, OC, N, P, K, S, Zn, Fe, Cu, Mn, B) का निःशुल्क मिट्टी परीक्षण",
+        "फसलवार उर्वरक सिफारिशें",
+        "प्रत्येक 2 वर्ष में मृदा स्वास्थ्य कार्ड जारी किया जाता है",
+        "लागत घटाने और मिट्टी की उर्वरता बढ़ाने में सहायक"
+      ],
+      "eligibility_criteria": [
+        "All farmers across the country are eligible",
+        "No specific land holding requirement",
+        "Must provide soil sample from their farm land"
+      ],
+      "eligibility_criteria_hi": [
+        "देश भर के सभी किसान पात्र हैं",
+        "भूमि जोत की कोई विशेष सीमा नहीं",
+        "अपने खेत की मिट्टी का नमूना देना आवश्यक"
+      ],
+      "eligibility_rules": {
+        "is_farmer": true,
+        "has_land": true,
+        "max_land_hectares": null,
+        "min_age": null,
+        "max_age": null
+      },
+      "official_url": "https://soilhealth.dac.gov.in/",
+      "how_to_apply": "Contact nearest Krishi Vigyan Kendra, Agriculture Department office, or village-level agriculture extension worker.",
+      "how_to_apply_hi": "निकटतम कृषि विज्ञान केंद्र (KVK), कृषि विभाग कार्यालय या ग्राम स्तर के कृषि विस्तार कार्यकर्ता से संपर्क करें।",
+      "last_verified_date": "2024-10-15",
+      "source": "soilhealth.dac.gov.in"
+    },
+    {
+      "id": "kcc",
+      "name": "Kisan Credit Card (KCC)",
+      "name_hi": "किसान क्रेडिट कार्ड (KCC)",
+      "ministry": "Ministry of Finance / Ministry of Agriculture",
+      "ministry_hi": "वित्त मंत्रालय / कृषि मंत्रालय",
+      "purpose": "Provide adequate and timely credit support to farmers for their cultivation and other needs at reduced interest rate.",
+      "purpose_hi": "किसानों को उनकी खेती और अन्य आवश्यकताओं के लिए कम ब्याज दर पर पर्याप्त और समय पर ऋण सहायता प्रदान करना।",
+      "benefits": [
+        "Short-term credit at 7% interest rate (further reduced to 4% with interest subvention for prompt repayment)",
+        "Credit limit based on land holding and crop pattern",
+        "Covers crop production, post-harvest expenses, consumption, and investment credit",
+        "Personal accident insurance cover of Rs. 50,000 to Rs. 1,00,000",
+        "Flexible withdrawal and repayment"
+      ],
+      "benefits_hi": [
+        "7% ब्याज दर पर अल्पकालिक कृषि ऋण (समय पर भुगतान पर ब्याज सब्सिडी के साथ प्रभावी 4%)",
+        "भूमि जोत और फसल पैटर्न के आधार पर ऋण सीमा",
+        "फसल उत्पादन, कटाई के बाद के खर्च और निवेश ऋण शामिल",
+        "₹50,000 से ₹1,00,000 तक का व्यक्तिगत दुर्घटना बीमा कवर"
+      ],
+      "eligibility_criteria": [
+        "Individual farmer, joint borrower, tenant farmer, sharecropper, or oral lessee",
+        "Self Help Groups (SHGs) or Joint Liability Groups (JLGs) of farmers",
+        "Must have cultivable land (own or leased)",
+        "Fisheries and animal husbandry farmers also eligible"
+      ],
+      "eligibility_criteria_hi": [
+        "व्यक्तिगत किसान, संयुक्त उधारकर्ता, काश्तकार या बटाईदार",
+        "स्वयं सहायता समूह (SHG) या संयुक्त देयता समूह (JLG)",
+        "कृषि योग्य भूमि (स्वयं की या पट्टे पर) होनी चाहिए",
+        "मत्स्य पालन और पशुपालन किसान भी पात्र हैं"
+      ],
+      "eligibility_rules": {
+        "is_farmer": true,
+        "has_land": true,
+        "max_land_hectares": null,
+        "min_age": 18,
+        "max_age": 75
+      },
+      "official_url": "https://www.nabard.org/content.aspx?id=591",
+      "how_to_apply": "Apply at any bank branch (commercial, cooperative, or regional rural bank) with land records and ID proof.",
+      "how_to_apply_hi": "भूमि अभिलेखों और पहचान प्रमाण के साथ किसी भी वाणिज्यिक, सहकारी या क्षेत्रीय ग्रामीण बैंक शाखा में आवेदन करें।",
+      "last_verified_date": "2024-10-15",
+      "source": "nabard.org / Reserve Bank of India"
+    },
+    {
+      "id": "pmksy",
+      "name": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+      "name_hi": "प्रधानमंत्री कृषि सिंचाई योजना (PMKSY)",
+      "ministry": "Ministry of Agriculture & Farmers Welfare / Ministry of Jal Shakti",
+      "ministry_hi": "कृषि एवं किसान कल्याण मंत्रालय / जल शक्ति मंत्रालय",
+      "purpose": "Achieve convergence of investments in irrigation at field level, expand cultivable area under assured irrigation (Har Khet Ko Pani), improve on-farm water use efficiency (More Crop Per Drop).",
+      "purpose_hi": "क्षेत्र स्तर पर सिंचाई में निवेश का समन्वय प्राप्त करना, सुनिश्चित सिंचाई (हर खेत को पानी) के तहत कृषि योग्य क्षेत्र का विस्तार करना, और जल उपयोग दक्षता (प्रति बूंद अधिक फसल) में सुधार करना।",
+      "benefits": [
+        "Subsidized drip and sprinkler irrigation systems (up to 55% for small/marginal farmers, 45% for others)",
+        "Water harvesting and management infrastructure",
+        "Watershed development support",
+        "Per Drop More Crop component for micro-irrigation"
+      ],
+      "benefits_hi": [
+        "ड्रिप और स्प्रिंकलर सिंचाई प्रणाली पर सब्सिडी (छोटे/सीमांत किसानों हेतु 55% तक, अन्य हेतु 45%)",
+        "जल संचयन और प्रबंधन अवसंरचना",
+        "सूक्ष्म सिंचाई हेतु 'प्रति बूंद अधिक फसल' सहायता"
+      ],
+      "eligibility_criteria": [
+        "All categories of farmers are eligible",
+        "Must have own or leased agricultural land",
+        "Priority given to small and marginal farmers",
+        "Land should be suitable for irrigation infrastructure"
+      ],
+      "eligibility_criteria_hi": [
+        "सभी श्रेणियों के किसान पात्र हैं",
+        "स्वयं की या पट्टे की कृषि भूमि होनी चाहिए",
+        "छोटे और सीमांत किसानों को प्राथमिकता",
+        "भूमि सिंचाई अवसंरचना के लिए उपयुक्त होनी चाहिए"
+      ],
+      "eligibility_rules": {
+        "is_farmer": true,
+        "has_land": true,
+        "max_land_hectares": null,
+        "min_age": null,
+        "max_age": null
+      },
+      "official_url": "https://pmksy.gov.in/",
+      "how_to_apply": "Apply through State Agriculture/Horticulture Department, District Agriculture Officer, or the PMKSY portal.",
+      "how_to_apply_hi": "राज्य कृषि/बागवानी विभाग, जिला कृषि अधिकारी या PMKSY पोर्टल के माध्यम से आवेदन करें।",
+      "last_verified_date": "2024-10-15",
+      "source": "pmksy.gov.in"
+    },
+    {
+      "id": "nmsa",
+      "name": "National Mission for Sustainable Agriculture (NMSA)",
+      "name_hi": "राष्ट्रीय सतत कृषि मिशन (NMSA)",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "ministry_hi": "कृषि एवं किसान कल्याण मंत्रालय",
+      "purpose": "Make agriculture more productive, sustainable, and climate-resilient through adaptation and mitigation measures.",
+      "purpose_hi": "अनुकूलन और शमन उपायों के माध्यम से कृषि को अधिक उत्पादक, टिकाऊ और जलवायु-प्रतिरोधी बनाना।",
+      "benefits": [
+        "Soil health management programs",
+        "Rainfed area development support",
+        "On-farm water management assistance",
+        "Organic and natural farming promotion",
+        "Climate change adaptation support"
+      ],
+      "benefits_hi": [
+        "मृदा स्वास्थ्य प्रबंधन कार्यक्रम",
+        "वर्षा आधारित क्षेत्र विकास सहायता",
+        "जैविक और प्राकृतिक खेती को बढ़ावा",
+        "जलवायु परिवर्तन अनुकूलन सहायता"
+      ],
+      "eligibility_criteria": [
+        "All farmers with focus on rainfed and dryland areas",
+        "Must be engaged in agricultural activities",
+        "Priority to vulnerable regions and marginal farmers"
+      ],
+      "eligibility_criteria_hi": [
+        "वर्षा आधारित व शुष्क भूमि क्षेत्रों के किसानों पर विशेष ध्यान",
+        "कृषि गतिविधियों में संलग्न होना आवश्यक",
+        "संवेदनशील क्षेत्रों व सीमांत किसानों को प्राथमिकता"
+      ],
+      "eligibility_rules": {
+        "is_farmer": true,
+        "has_land": null,
+        "max_land_hectares": null,
+        "min_age": null,
+        "max_age": null
+      },
+      "official_url": "https://nmsa.dac.gov.in/",
+      "how_to_apply": "Contact District Agriculture Officer or State Agriculture Department.",
+      "how_to_apply_hi": "जिला कृषि अधिकारी या राज्य कृषि विभाग से संपर्क करें।",
+      "last_verified_date": "2024-10-15",
+      "source": "nmsa.dac.gov.in"
+    },
+    {
+      "id": "e-nam",
+      "name": "e-NAM (National Agriculture Market)",
+      "name_hi": "ई-नाम (राष्ट्रीय कृषि बाज़ार)",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "ministry_hi": "कृषि एवं किसान कल्याण मंत्रालय",
+      "purpose": "Pan-India electronic trading portal linking existing APMC mandis to create a unified national market for agricultural commodities.",
+      "purpose_hi": "कृषि उपज के लिए एकीकृत राष्ट्रीय बाज़ार बनाने के लिए मौजूदा APMC मंडियों को जोड़ने वाला अखिल भारतीय इलेक्ट्रॉनिक ट्रेडिंग पोर्टल।",
+      "benefits": [
+        "Transparent price discovery",
+        "Online competitive bidding",
+        "Direct payment to farmer's bank account",
+        "Access to a larger number of buyers across the country",
+        "Real-time market information"
+      ],
+      "benefits_hi": [
+        "पारदर्शी मूल्य निर्धारण",
+        "ऑनलाइन प्रतिस्पर्धी बोली प्रक्रिया",
+        "किसान के बैंक खाते में सीधा भुगतान",
+        "देश भर के अधिक खरीदारों तक सीधी पहुंच"
+      ],
+      "eligibility_criteria": [
+        "All farmers can sell produce on e-NAM",
+        "Must register on the e-NAM portal",
+        "Mandi should be integrated with e-NAM"
+      ],
+      "eligibility_criteria_hi": [
+        "सभी किसान e-NAM पर उपज बेच सकते हैं",
+        "e-NAM पोर्टल पर पंजीकरण आवश्यक है",
+        "स्थानीय मंडी e-NAM से जुड़ी होनी चाहिए"
+      ],
+      "eligibility_rules": {
+        "is_farmer": true,
+        "has_land": null,
+        "max_land_hectares": null,
+        "min_age": null,
+        "max_age": null
+      },
+      "official_url": "https://enam.gov.in/",
+      "how_to_apply": "Register on the e-NAM portal or through local APMC mandi office.",
+      "how_to_apply_hi": "e-NAM पोर्टल या स्थानीय APMC मंडी कार्यालय के माध्यम से पंजीकरण करें।",
+      "last_verified_date": "2024-10-15",
+      "source": "enam.gov.in"
+    },
+    {
+      "id": "pm-kisan-mandhan",
+      "name": "PM Kisan MAN-DHAN Yojana (Pension Scheme)",
+      "name_hi": "पीएम किसान मान-धन योजना (पेंशन योजना)",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "ministry_hi": "कृषि एवं किसान कल्याण मंत्रालय",
+      "purpose": "Voluntary contributory pension scheme for small and marginal farmers to provide a minimum fixed pension of Rs. 3,000/month on attaining the age of 60 years.",
+      "purpose_hi": "छोटे और सीमांत किसानों के लिए स्वैच्छिक अंशदायी पेंशन योजना, 60 वर्ष की आयु पर न्यूनतम ₹3,000/माह की निश्चित पेंशन प्रदान करना।",
+      "benefits": [
+        "Monthly pension of Rs. 3,000 after age 60",
+        "Contributory scheme: farmer pays Rs. 55 to Rs. 200/month based on entry age",
+        "Equal matching contribution by Central Government",
+        "Family pension to spouse (50%) on death of pensioner"
+      ],
+      "benefits_hi": [
+        "60 वर्ष की आयु के बाद ₹3,000 मासिक पेंशन",
+        "अंशदायी योजना: प्रवेश आयु के अनुसार ₹55 से ₹200/माह योगदान",
+        "केंद्र सरकार द्वारा समान योगदान",
+        "पेंशनभोगी की मृत्यु पर जीवनसाथी को 50% पारिवारिक पेंशन"
+      ],
+      "eligibility_criteria": [
+        "Small and Marginal Farmers (SMFs) with cultivable land up to 2 hectares",
+        "Age between 18 and 40 years at time of enrollment",
+        "Should not be covered under any other social security scheme (NPS, ESIC, EPFO etc.)",
+        "Should not be an income tax payer"
+      ],
+      "eligibility_criteria_hi": [
+        "2 हेक्टेयर तक कृषि भूमि वाले छोटे व सीमांत किसान",
+        "नामांकन के समय आयु 18 से 40 वर्ष के बीच",
+        "अन्य सामाजिक सुरक्षा योजना (NPS, ESIC, EPFO) में शामिल न हों",
+        "आयकर दाता न हों"
+      ],
+      "eligibility_rules": {
+        "is_farmer": true,
+        "has_land": true,
+        "max_land_hectares": 2.0,
+        "min_age": 18,
+        "max_age": 40
+      },
+      "official_url": "https://maandhan.in/",
+      "how_to_apply": "Enroll through CSC centres or the Maandhan portal with Aadhaar and bank account details.",
+      "how_to_apply_hi": "आधार और बैंक खाते के विवरण के साथ CSC केंद्रों या Maandhan पोर्टल के माध्यम से नामांकन करें।",
+      "last_verified_date": "2024-10-15",
+      "source": "maandhan.in"
+    }
+  ],
+  "disclaimer": "This information is compiled from official government sources for general awareness only. Scheme details, eligibility criteria, and benefits may change. Always verify with the official scheme website or your nearest government agriculture office before making any decisions. AgriSense does not guarantee eligibility or benefits.",
+  "disclaimer_hi": "यह जानकारी केवल सामान्य जागरूकता के लिए आधिकारिक सरकारी स्रोतों से संकलित है। योजना के विवरण, पात्रता मानदंड और लाभ बदल सकते हैं। कोई भी निर्णय लेने से पहले हमेशा आधिकारिक योजना वेबसाइट या निकटतम सरकारी कृषि कार्यालय से पुष्टि करें।",
+  "last_updated": "2024-10-15"
+}

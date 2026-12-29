@@ -1,0 +1,264 @@
+{
+  "states": {
+    "Andhra Pradesh": {
+      "districts": {
+        "Anantapur": {"lat": 14.68, "lon": 77.6},
+        "Chittoor": {"lat": 13.22, "lon": 79.1},
+        "East Godavari": {"lat": 17.0, "lon": 82.0},
+        "Guntur": {"lat": 16.3, "lon": 80.45},
+        "Krishna": {"lat": 16.6, "lon": 80.7},
+        "Kurnool": {"lat": 15.83, "lon": 78.04},
+        "Prakasam": {"lat": 15.5, "lon": 79.5},
+        "Srikakulam": {"lat": 18.3, "lon": 83.9},
+        "Visakhapatnam": {"lat": 17.68, "lon": 83.2},
+        "West Godavari": {"lat": 16.9, "lon": 81.3}
+      }
+    },
+    "Bihar": {
+      "districts": {
+        "Begusarai": {"lat": 25.42, "lon": 86.13},
+        "Bhagalpur": {"lat": 25.24, "lon": 86.97},
+        "Gaya": {"lat": 24.75, "lon": 85.0},
+        "Muzaffarpur": {"lat": 26.12, "lon": 85.4},
+        "Patna": {"lat": 25.6, "lon": 85.1},
+        "Purnia": {"lat": 25.78, "lon": 87.47},
+        "Samastipur": {"lat": 25.86, "lon": 85.78},
+        "Vaishali": {"lat": 25.69, "lon": 85.22}
+      }
+    },
+    "Gujarat": {
+      "districts": {
+        "Ahmedabad": {"lat": 23.02, "lon": 72.57},
+        "Amreli": {"lat": 21.6, "lon": 71.22},
+        "Bhavnagar": {"lat": 21.76, "lon": 72.15},
+        "Junagadh": {"lat": 21.52, "lon": 70.47},
+        "Kutch": {"lat": 23.73, "lon": 69.86},
+        "Mehsana": {"lat": 23.6, "lon": 72.4},
+        "Rajkot": {"lat": 22.3, "lon": 70.78},
+        "Surat": {"lat": 21.17, "lon": 72.83},
+        "Vadodara": {"lat": 22.3, "lon": 73.19}
+      }
+    },
+    "Haryana": {
+      "districts": {
+        "Ambala": {"lat": 30.38, "lon": 76.78},
+        "Hisar": {"lat": 29.15, "lon": 75.72},
+        "Karnal": {"lat": 29.69, "lon": 76.98},
+        "Kurukshetra": {"lat": 29.97, "lon": 76.84},
+        "Panipat": {"lat": 29.39, "lon": 76.97},
+        "Rohtak": {"lat": 28.9, "lon": 76.57},
+        "Sirsa": {"lat": 29.53, "lon": 75.03},
+        "Sonipat": {"lat": 28.99, "lon": 77.02}
+      }
+    },
+    "Karnataka": {
+      "districts": {
+        "Bagalkot": {"lat": 16.18, "lon": 75.7},
+        "Bangalore Rural": {"lat": 13.22, "lon": 77.56},
+        "Belgaum": {"lat": 15.85, "lon": 74.5},
+        "Bellary": {"lat": 15.14, "lon": 76.92},
+        "Davangere": {"lat": 14.47, "lon": 75.92},
+        "Dharwad": {"lat": 15.46, "lon": 75.01},
+        "Hassan": {"lat": 13.0, "lon": 76.1},
+        "Mysore": {"lat": 12.3, "lon": 76.65},
+        "Raichur": {"lat": 16.21, "lon": 77.37},
+        "Shimoga": {"lat": 13.93, "lon": 75.57}
+      }
+    },
+    "Kerala": {
+      "districts": {
+        "Alappuzha": {"lat": 9.49, "lon": 76.33},
+        "Ernakulam": {"lat": 10.0, "lon": 76.3},
+        "Idukki": {"lat": 9.85, "lon": 76.97},
+        "Kottayam": {"lat": 9.59, "lon": 76.52},
+        "Palakkad": {"lat": 10.78, "lon": 76.65},
+        "Thrissur": {"lat": 10.52, "lon": 76.21},
+        "Trivandrum": {"lat": 8.52, "lon": 76.94},
+        "Wayanad": {"lat": 11.69, "lon": 76.08}
+      }
+    },
+    "Madhya Pradesh": {
+      "districts": {
+        "Bhopal": {"lat": 23.26, "lon": 77.41},
+        "Dewas": {"lat": 22.97, "lon": 76.05},
+        "Gwalior": {"lat": 26.22, "lon": 78.18},
+        "Hoshangabad": {"lat": 22.75, "lon": 77.73},
+        "Indore": {"lat": 22.72, "lon": 75.86},
+        "Jabalpur": {"lat": 23.17, "lon": 79.95},
+        "Rewa": {"lat": 24.53, "lon": 81.3},
+        "Sagar": {"lat": 23.84, "lon": 78.74},
+        "Ujjain": {"lat": 23.18, "lon": 75.77},
+        "Vidisha": {"lat": 23.53, "lon": 77.81}
+      }
+    },
+    "Maharashtra": {
+      "districts": {
+        "Ahmednagar": {"lat": 19.08, "lon": 74.73},
+        "Akola": {"lat": 20.71, "lon": 77.0},
+        "Aurangabad": {"lat": 19.88, "lon": 75.34},
+        "Jalgaon": {"lat": 21.0, "lon": 75.57},
+        "Kolhapur": {"lat": 16.7, "lon": 74.24},
+        "Latur": {"lat": 18.4, "lon": 76.57},
+        "Nagpur": {"lat": 21.15, "lon": 79.09},
+        "Nashik": {"lat": 19.99, "lon": 73.79},
+        "Pune": {"lat": 18.52, "lon": 73.86},
+        "Sangli": {"lat": 16.85, "lon": 74.56},
+        "Solapur": {"lat": 17.68, "lon": 75.9}
+      }
+    },
+    "Odisha": {
+      "districts": {
+        "Balasore": {"lat": 21.49, "lon": 86.93},
+        "Cuttack": {"lat": 20.46, "lon": 85.88},
+        "Ganjam": {"lat": 19.59, "lon": 84.68},
+        "Kalahandi": {"lat": 19.91, "lon": 83.17},
+        "Khordha": {"lat": 20.18, "lon": 85.62},
+        "Mayurbhanj": {"lat": 21.94, "lon": 86.73},
+        "Puri": {"lat": 19.81, "lon": 85.83},
+        "Sambalpur": {"lat": 21.47, "lon": 83.97}
+      }
+    },
+    "Punjab": {
+      "districts": {
+        "Amritsar": {"lat": 31.63, "lon": 74.87},
+        "Bathinda": {"lat": 30.21, "lon": 74.95},
+        "Jalandhar": {"lat": 31.33, "lon": 75.58},
+        "Ludhiana": {"lat": 30.9, "lon": 75.86},
+        "Moga": {"lat": 30.82, "lon": 75.17},
+        "Patiala": {"lat": 30.34, "lon": 76.39},
+        "Sangrur": {"lat": 30.25, "lon": 75.84},
+        "Ferozepur": {"lat": 30.93, "lon": 74.61}
+      }
+    },
+    "Rajasthan": {
+      "districts": {
+        "Ajmer": {"lat": 26.45, "lon": 74.64},
+        "Alwar": {"lat": 27.56, "lon": 76.63},
+        "Bikaner": {"lat": 28.02, "lon": 73.31},
+        "Jaipur": {"lat": 26.92, "lon": 75.79},
+        "Jodhpur": {"lat": 26.24, "lon": 73.02},
+        "Kota": {"lat": 25.18, "lon": 75.83},
+        "Nagaur": {"lat": 27.2, "lon": 73.74},
+        "Udaipur": {"lat": 24.58, "lon": 73.68}
+      }
+    },
+    "Tamil Nadu": {
+      "districts": {
+        "Chennai": {"lat": 13.08, "lon": 80.27},
+        "Coimbatore": {"lat": 11.0, "lon": 76.96},
+        "Erode": {"lat": 11.34, "lon": 77.73},
+        "Madurai": {"lat": 9.93, "lon": 78.12},
+        "Salem": {"lat": 11.65, "lon": 78.16},
+        "Thanjavur": {"lat": 10.79, "lon": 79.14},
+        "Tiruchirapalli": {"lat": 10.79, "lon": 78.69},
+        "Tirunelveli": {"lat": 8.73, "lon": 77.7},
+        "Villupuram": {"lat": 11.94, "lon": 79.49}
+      }
+    },
+    "Telangana": {
+      "districts": {
+        "Adilabad": {"lat": 19.67, "lon": 78.53},
+        "Hyderabad": {"lat": 17.39, "lon": 78.49},
+        "Karimnagar": {"lat": 18.44, "lon": 79.13},
+        "Khammam": {"lat": 17.25, "lon": 80.15},
+        "Mahbubnagar": {"lat": 16.74, "lon": 78.0},
+        "Medak": {"lat": 18.05, "lon": 78.26},
+        "Nalgonda": {"lat": 17.06, "lon": 79.27},
+        "Warangal": {"lat": 17.98, "lon": 79.6}
+      }
+    },
+    "Uttar Pradesh": {
+      "districts": {
+        "Agra": {"lat": 27.18, "lon": 78.02},
+        "Allahabad": {"lat": 25.43, "lon": 81.85},
+        "Bareilly": {"lat": 28.37, "lon": 79.42},
+        "Gorakhpur": {"lat": 26.76, "lon": 83.37},
+        "Kanpur": {"lat": 26.45, "lon": 80.35},
+        "Lucknow": {"lat": 26.85, "lon": 80.95},
+        "Mathura": {"lat": 27.49, "lon": 77.67},
+        "Meerut": {"lat": 28.98, "lon": 77.71},
+        "Moradabad": {"lat": 28.84, "lon": 78.78},
+        "Varanasi": {"lat": 25.32, "lon": 83.01}
+      }
+    },
+    "West Bengal": {
+      "districts": {
+        "Bankura": {"lat": 23.23, "lon": 87.07},
+        "Bardhaman": {"lat": 23.24, "lon": 87.86},
+        "Hooghly": {"lat": 22.89, "lon": 88.39},
+        "Howrah": {"lat": 22.59, "lon": 88.26},
+        "Malda": {"lat": 25.01, "lon": 88.14},
+        "Midnapore": {"lat": 22.42, "lon": 87.32},
+        "Murshidabad": {"lat": 24.18, "lon": 88.27},
+        "Nadia": {"lat": 23.47, "lon": 88.56},
+        "North 24 Parganas": {"lat": 22.62, "lon": 88.44}
+      }
+    },
+    "Assam": {
+      "districts": {
+        "Dibrugarh": {"lat": 27.47, "lon": 94.91},
+        "Guwahati (Kamrup)": {"lat": 26.14, "lon": 91.74},
+        "Jorhat": {"lat": 26.76, "lon": 94.22},
+        "Nagaon": {"lat": 26.35, "lon": 92.68},
+        "Sonitpur": {"lat": 26.63, "lon": 92.8},
+        "Tinsukia": {"lat": 27.49, "lon": 95.36}
+      }
+    },
+    "Chhattisgarh": {
+      "districts": {
+        "Bilaspur": {"lat": 22.08, "lon": 82.15},
+        "Durg": {"lat": 21.19, "lon": 81.28},
+        "Raipur": {"lat": 21.25, "lon": 81.63},
+        "Rajnandgaon": {"lat": 21.1, "lon": 81.03},
+        "Surguja": {"lat": 23.12, "lon": 83.09}
+      }
+    },
+    "Jharkhand": {
+      "districts": {
+        "Dhanbad": {"lat": 23.8, "lon": 86.44},
+        "Dumka": {"lat": 24.27, "lon": 87.25},
+        "Hazaribagh": {"lat": 23.99, "lon": 85.36},
+        "Ranchi": {"lat": 23.34, "lon": 85.31}
+      }
+    },
+    "Uttarakhand": {
+      "districts": {
+        "Almora": {"lat": 29.59, "lon": 79.65},
+        "Bageshwar": {"lat": 29.84, "lon": 79.77},
+        "Chamoli": {"lat": 30.41, "lon": 79.32},
+        "Champawat": {"lat": 29.34, "lon": 80.09},
+        "Dehradun": {"lat": 30.32, "lon": 78.03},
+        "Haridwar": {"lat": 29.95, "lon": 78.16},
+        "Nainital": {"lat": 29.38, "lon": 79.45},
+        "Pauri Garhwal": {"lat": 30.15, "lon": 78.78},
+        "Pithoragarh": {"lat": 29.58, "lon": 80.22},
+        "Rudraprayag": {"lat": 30.28, "lon": 78.98},
+        "Tehri Garhwal": {"lat": 30.38, "lon": 78.48},
+        "Udham Singh Nagar": {"lat": 28.99, "lon": 79.41},
+        "Uttarkashi": {"lat": 30.73, "lon": 78.44}
+      }
+    },
+    "Himachal Pradesh": {
+      "districts": {
+        "Kangra": {"lat": 32.1, "lon": 76.27},
+        "Kullu": {"lat": 31.96, "lon": 77.11},
+        "Mandi": {"lat": 31.71, "lon": 76.93},
+        "Shimla": {"lat": 31.1, "lon": 77.17},
+        "Solan": {"lat": 30.91, "lon": 77.1}
+      }
+    },
+    "Jammu & Kashmir": {
+      "districts": {
+        "Anantnag": {"lat": 33.73, "lon": 75.15},
+        "Jammu": {"lat": 32.73, "lon": 74.87},
+        "Srinagar": {"lat": 34.08, "lon": 74.79}
+      }
+    },
+    "Goa": {
+      "districts": {
+        "North Goa": {"lat": 15.53, "lon": 73.96},
+        "South Goa": {"lat": 15.28, "lon": 74.08}
+      }
+    }
+  }
+}

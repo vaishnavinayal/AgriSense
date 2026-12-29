@@ -1,0 +1,33 @@
+# Crop Cultivation and Agro-Climatic Suitability Guide (Rice, Wheat, Maize, Pulses, Horticulture)
+Source Classification: AgriSense Curated Technical Reference (Grounded in AgriSense Agricultural Dataset & Standard Indian Extension Agronomy)
+Category: Crop Cultivation
+
+## Page 1: Soil Conditions and Cultivation Practices Suitable for Rice (Paddy)
+
+Rice (Oryza sativa) is India's staple Kharif crop and requires abundant warmth, solar radiation, and sustained soil moisture.
+
+### Suitable Soil Conditions for Rice Cultivation
+- Soil Texture and Drainage: Clayey, clay-loam, silty clay-loam, and alluvial soils with low percolation rates are ideal for transplanted lowland rice because they hold standing water efficiently and retain nutrients. Loamy soils work well for aerobic or direct-seeded rice (DSR) systems.
+- Ideal Soil pH: Rice tolerates a relatively broad pH range of **5.5 to 7.0** (slightly acidic to neutral); submerged flooded conditions naturally drift soil pH toward neutrality (6.5–7.0), making phosphorus and iron more available. Strongly saline or sodic soils (>8.2 pH) require gypsum reclamation before planting.
+- Organic Matter & Fertility: Good soil organic carbon (>0.5%) enhances water retention and soil buffering. Recommended balanced N-P-K ranges in the AgriSense crop dataset center around high nitrogen demand (N ~60–100 kg/ha test index), moderate phosphorus (P ~35–60 kg/ha), moderate potassium (K ~35–45 kg/ha), warm temperatures (20–27°C), high relative humidity (78–85%), and seasonal rainfall/irrigation equivalent above 180–250 mm during active growth.
+
+### Rice Crop Establishment & Management Practices
+- Nursery & Transplanting / DSR: Transplant healthy 21–25 day old seedlings at shallow depth (2–3 cm) with proper spacing (20 × 15 cm) — or adopt System of Rice Intensification (SRI) using single young 10–14 day seedlings at 25 × 25 cm spacing to boost tillering and root volume while reducing seed rate. Direct Seeded Rice (DSR) saves puddling water and labor in plains (such as Udham Singh Nagar and Haridwar).
+- Weed & Pest Vigilance: Keep fields weed-free during the critical first 30–45 days; monitor stem borer, leaf folder, brown plant hopper, and rice blast under humid overcast spells.
+
+## Page 2: Wheat, Maize, Pulses, Cotton, and Coffee Agro-Climatic Profiles
+
+### Wheat (Triticum aestivum — Rabi Staple)
+- Soil & Climate: Well-drained loam to clay-loam soils with neutral pH 6.0–7.5. Optimal vegetative growth requires cool temperatures (12–22°C) and grain filling thrives under mild dry warmth (22–26°C). Late sowing beyond mid-December risks terminal heat stress in March–April.
+- Key Practices: Prepare a firm weed-free seedbed using zero-till drills (which conserve moisture after rice harvest and stop residue burning); place seed 4–5 cm deep; ensure timely CRI irrigation at 21 days and split nitrogen top-dressing.
+
+### Maize (Zea mays)
+- Soil & Climate: Well-drained fertile sandy-loam to silt-loam soils (pH 5.8–7.2). Extremely sensitive to stagnant waterlogging during germination and knee-high stages — ridge-and-furrow sowing helps drain monsoon excess while storing supplementary moisture. Temperature 18–27°C, rainfall/moisture 60–110 mm monthly.
+
+### Pulses (Chickpea, Lentil, Pigeonpea, Mungbean, Blackgram)
+- Legumes improve long-term cereal cropping systems through biological nitrogen fixation. Require well-drained light-to-medium loam soils (pH 6.0–7.5), moderate rainfall (35–90 mm), and seed treatment with Rhizobium + Trichoderma before sowing. Avoid excessive irrigation or nitrogen, which causes rank vegetative growth and pod drop.
+
+### Commercial & Beverage Crops (Cotton, Coffee, Apple, Banana)
+- Cotton: Deep black cotton soils (Vertisols) or alluvial loams with high moisture retention; high K and balanced N; warm growing season (22–28°C). Pick dry bolls cleanly without leaf trash contamination.
+- Coffee: Well-drained, deep forest-loam soils rich in humus and slightly acidic (pH 5.5–6.5); high nitrogen & potassium requirement under partial shade trees, high humidity, and annual rainfall >140–200+ mm in monsoon months. Apply split nutrients pre-blossom, post-blossom, and post-monsoon.
+- Apple (Temperate Hill Regions): Deep, well-drained loam soil (pH 5.8–6.8) at 1,500–2,700 m elevation requiring adequate winter chilling hours below 7°C; avoid frost pockets and ensure pollinizer tree placement (20–33%) in orchard blocks.

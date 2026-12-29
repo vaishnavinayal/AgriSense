@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container section-padding">
+    <div class="page-header flex flex-between items-center" style="flex-wrap:wrap;gap:12px;">
+        <div>
+            <h1 class="page-title" data-i18n="schemes.title">Government Agricultural Schemes</h1>
+            <p class="page-subtitle" data-i18n="schemes.subtitle">Browse verified central schemes and perform deterministic eligibility screening.</p>
+        </div>
+        <span class="source-badge source-rule">
+            <i class="fa-solid fa-landmark"></i> <span data-i18n="schemes.verified_badge">Verified Government Sources</span>
+        </span>
+    </div>
+
+    <div class="grid layout-sidebar-main">
+        <!-- Eligibility Checker Sidebar -->
+        <div class="sidebar">
+            <div class="card">
+                <h2 class="mb-2" data-i18n="schemes.check_eligibility">Eligibility Checker</h2>
+                <p class="small text-muted mb-3" data-i18n="schemes.elig_desc">Rule-based screening against scheme criteria. Indicative only.</p>
+                <form id="eligibilityCheckForm">
+                    <div class="form-group">
+                        <label for="elig_is_farmer" data-i18n="schemes.is_farmer">Are you a farmer?</label>
+                        <select id="elig_is_farmer" name="is_farmer">
+                            <option value="true" data-i18n="common.yes">Yes</option>
+                            <option value="false" data-i18n="common.no">No</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="elig_land" data-i18n="schemes.land_holding">Cultivable Land Holding (Hectares)</label>
+                        <input type="number" id="elig_land" name="land_holding_hectares" min="0" max="500" step="0.1" value="1.5" placeholder="e.g. 1.5">
+                    </div>
+                    <div class="form-group">
+                        <label for="elig_age" data-i18n="schemes.age">Farmer Age (Years)</label>
+                        <input type="number" id="elig_age" name="age" min="18" max="100" value="35" placeholder="e.g. 35">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fa-solid fa-check-double"></i> <span data-i18n="schemes.check_all_btn">Check All Schemes</span>
+                    </button>
+                </form>
+
+                <div id="eligibilityResultsBox" class="mt-4 hidden">
+                    <h4 class="mb-2" data-i18n="schemes.indicative_results">Indicative Screening Results</h4>
+                    <div id="eligibilityResultsList"></div>
+                    <p class="small text-muted mt-2" data-i18n="schemes.disclaimer">Indicative only. Always verify official rules on government portals.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Schemes Browser -->
+        <div class="main-content-area">
+            <div class="card mb-4">
+                <div class="flex gap-2">
+                    <input type="text" id="schemeSearchInput" data-i18n-placeholder="schemes.search_placeholder" placeholder="Search schemes by name, purpose, or benefit (e.g., insurance, credit, PM-KISAN)..." style="flex:1;">
+                    <button type="button" class="btn btn-primary" onclick="searchSchemesUI()">
+                        <i class="fa-solid fa-search"></i> <span data-i18n="common.search">Search</span>
+                    </button>
+                    <button type="button" class="btn btn-outline" onclick="loadSchemesUI('')" data-i18n="common.reset">Reset</button>
+                </div>
+            </div>
+
+            <div id="schemesGrid" class="grid grid-2">
+                <div class="card text-center text-muted">Loading government schemes...</div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

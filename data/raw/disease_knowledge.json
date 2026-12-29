@@ -1,0 +1,659 @@
+{
+  "diseases": {
+    "Tomato___Bacterial_spot": {
+      "disease_name": "Bacterial Spot",
+      "disease_name_hi": "जीवाणु धब्बा रोग (बैक्टीरियल स्पॉट)",
+      "crop": "Tomato",
+      "crop_hi": "टमाटर",
+      "is_healthy": false,
+      "description": "Bacterial spot is caused by Xanthomonas species. It affects leaves, stems, and fruits, causing small water-soaked spots that turn brown with yellow halos.",
+      "description_hi": "जीवाणु धब्बा रोग ज़ैंथोमोनास (Xanthomonas) जीवाणु के कारण होता है। यह पत्तियों, तनों और फलों को प्रभावित करता है, जिससे छोटे पानी-भीगे धब्बे बनते हैं जो बाद में पीले घेरे के साथ भूरे हो जाते हैं।",
+      "symptoms": [
+        "Small, dark, water-soaked circular spots on leaves",
+        "Spots may have yellow halos",
+        "Spots on fruits appear raised and scab-like",
+        "Severe defoliation in advanced cases",
+        "Lesions may coalesce and cause leaf blight"
+      ],
+      "symptoms_hi": [
+        "पत्तियों पर छोटे, गहरे, पानी-भीगे गोल धब्बे",
+        "धब्बों के चारों ओर पीला घेरा हो सकता है",
+        "फलों पर उभरे हुए और खुरदुरे पपड़ी जैसे धब्बे",
+        "गंभीर स्थिति में पत्तियों का तेज़ी से झड़ना",
+        "धब्बे मिलकर पत्ती झुलसा का रूप ले सकते हैं"
+      ],
+      "causes": "Caused by Xanthomonas campestris pv. vesicatoria bacteria. Spread through infected seeds, transplants, rain splash, and contaminated tools.",
+      "causes_hi": "यह Xanthomonas campestris pv. vesicatoria जीवाणु से होता है। संक्रमित बीज, पौध, बारिश की छींटों और दूषित कृषि उपकरणों से फैलता है।",
+      "management": [
+        "Use disease-free certified seeds and transplants",
+        "Apply copper-based bactericides as preventive sprays",
+        "Practice crop rotation with non-solanaceous crops for 2-3 years",
+        "Remove and destroy infected plant debris",
+        "Avoid overhead irrigation to reduce leaf wetness",
+        "Sanitize tools and equipment between fields"
+      ],
+      "management_hi": [
+        "रोग-मुक्त प्रमाणित बीज और स्वस्थ पौध का उपयोग करें",
+        "रोकथाम के लिए तांबा-आधारित (कॉपर) जीवाणुनाशक का छिड़काव करें",
+        "2-3 वर्षों तक गैर-सोलेनेशियस फसलों के साथ फसल चक्र अपनाएं",
+        "संक्रमित पौधों के अवशेष हटाकर नष्ट करें",
+        "पत्तियों पर नमी कम करने के लिए ऊपर से सिंचाई (ओवरहेड) से बचें",
+        "खेतों के बीच उपकरणों और औजारों को स्वच्छ रखें"
+      ],
+      "prevention": [
+        "Use resistant varieties when available",
+        "Treat seeds with hot water (50°C for 25 minutes) before planting",
+        "Ensure proper plant spacing for air circulation",
+        "Avoid working in fields when plants are wet"
+      ],
+      "prevention_hi": [
+        "उपलब्ध होने पर रोग-प्रतिरोधी किस्में लगाएं",
+        "बुवाई से पहले बीजों को 50°C गर्म पानी में 25 मिनट तक उपचारित करें",
+        "हवा के संचार के लिए पौधों के बीच उचित दूरी रखें",
+        "पौधे गीले होने पर खेत में काम करने से बचें"
+      ]
+    },
+    "Tomato___Early_blight": {
+      "disease_name": "Early Blight",
+      "disease_name_hi": "अगेती झुलसा (अर्ली ब्लाइट)",
+      "crop": "Tomato",
+      "crop_hi": "टमाटर",
+      "is_healthy": false,
+      "description": "Early blight is caused by the fungus Alternaria solani. It is one of the most common tomato diseases, producing characteristic concentric ring (target-like) lesions on older leaves.",
+      "description_hi": "अगेती झुलसा Alternaria solani फफूंद के कारण होता है। यह टमाटर के सबसे आम रोगों में से एक है, जो पुरानी पत्तियों पर लक्ष्य-चिह्न (संकेंद्रित छल्लों) जैसे भूरे धब्बे बनाता है।",
+      "symptoms": [
+        "Dark brown to black spots with concentric rings (target-board pattern) on older leaves first",
+        "Yellowing of tissue surrounding the spots",
+        "Lesions on stems appear as dark, sunken cankers",
+        "Fruit spots are dark, leathery, and usually near the stem end",
+        "Progressive defoliation from lower canopy upward"
+      ],
+      "symptoms_hi": [
+        "सबसे पहले निचली पुरानी पत्तियों पर संकेंद्रित छल्लों वाले गहरे भूरे-काले धब्बे",
+        "धब्बों के आसपास की पत्ती का पीला पड़ना",
+        "तनों पर गहरे, धंसे हुए घाव (कैंकर)",
+        "फलों पर डंठल के पास गहरे, चमड़े जैसे धब्बे",
+        "नीचे से ऊपर की ओर पत्तियों का क्रमिक झड़ना"
+      ],
+      "causes": "Caused by Alternaria solani fungus. Survives in soil and plant debris. Favored by warm temperatures (24-29°C) and alternating wet and dry conditions.",
+      "causes_hi": "Alternaria solani फफूंद के कारण होता है, जो मिट्टी और फसल अवशेषों में जीवित रहता है। गर्म तापमान (24-29°C) और बारी-बारी गीली-सूखी परिस्थितियां इसे बढ़ावा देती हैं।",
+      "management": [
+        "Apply fungicides (chlorothalonil or mancozeb) as preventive spray",
+        "Remove lower infected leaves to slow disease spread",
+        "Practice crop rotation (3 years with non-solanaceous crops)",
+        "Mulch around plants to prevent soil splash onto leaves",
+        "Ensure adequate plant nutrition especially potassium",
+        "Stake or cage plants to improve air circulation"
+      ],
+      "management_hi": [
+        "निवारक छिड़काव के रूप में फफूंदनाशी (क्लोरोथालोनिल या मैन्कोज़ेब) का उपयोग करें",
+        "रोग के प्रसार को धीमा करने के लिए निचली संक्रमित पत्तियां हटा दें",
+        "गैर-सोलेनेशियस फसलों के साथ 3-वर्षीय फसल चक्र अपनाएं",
+        "मिट्टी की छींटों से बचाने के लिए पौधों के चारों ओर मल्चिंग करें",
+        "पौधों में पर्याप्त पोषण, विशेषकर पोटैशियम सुनिश्चित करें",
+        "हवा के संचार के लिए पौधों को सहारा (स्टेकिंग) दें"
+      ],
+      "prevention": [
+        "Use resistant or tolerant varieties",
+        "Start with disease-free transplants",
+        "Water at the base of plants, avoid wetting leaves",
+        "Remove all crop debris after harvest"
+      ],
+      "prevention_hi": [
+        "प्रतिरोधी या सहनशील किस्मों का उपयोग करें",
+        "रोग-मुक्त स्वस्थ पौध से शुरुआत करें",
+        "पत्तियों को भिगोए बिना पौधों की जड़ के पास सिंचाई करें",
+        "कटाई के बाद सभी फसल अवशेष खेत से हटा दें"
+      ]
+    },
+    "Tomato___Late_blight": {
+      "disease_name": "Late Blight",
+      "disease_name_hi": "पछेती झुलसा (लेट ब्लाइट)",
+      "crop": "Tomato",
+      "crop_hi": "टमाटर",
+      "is_healthy": false,
+      "description": "Late blight is caused by the oomycete Phytophthora infestans. It is a devastating disease that can destroy entire tomato crops within days under favorable conditions.",
+      "description_hi": "पछेती झुलसा Phytophthora infestans के कारण होता है। अनुकूल मौसम में यह अत्यंत विनाशकारी रोग कुछ ही दिनों में पूरी टमाटर फसल को नष्ट कर सकता है।",
+      "symptoms": [
+        "Large, irregularly shaped water-soaked lesions on leaves",
+        "White fuzzy fungal growth on undersides of leaves in humid conditions",
+        "Dark brown to black lesions on stems",
+        "Firm, dark, greasy-looking spots on fruits",
+        "Rapid wilting and death of entire plants under severe infection"
+      ],
+      "symptoms_hi": [
+        "पत्तियों पर बड़े, अनियमित आकार के पानी-भीगे धब्बे",
+        "नमी में पत्तियों के निचले हिस्से पर सफेद रुई जैसी फफूंद वृद्धि",
+        "तनों पर गहरे भूरे से काले धब्बे",
+        "फलों पर सख्त, गहरे और चिकने दिखने वाले धब्बे",
+        "गंभीर संक्रमण में पूरे पौधे का तेज़ी से मुरझाकर सूख जाना"
+      ],
+      "causes": "Caused by Phytophthora infestans. Favored by cool (10-25°C), wet conditions with high humidity. Spreads rapidly via wind-dispersed sporangia.",
+      "causes_hi": "Phytophthora infestans के कारण होता है। ठंडे (10-25°C), नम और उच्च आर्द्रता वाले मौसम में हवा के माध्यम से तेज़ी से फैलता है।",
+      "management": [
+        "Apply systemic fungicides (metalaxyl or dimethomorph) at first sign of disease",
+        "Remove and destroy all infected plants immediately",
+        "Do not compost infected material — burn or deep-bury",
+        "Improve drainage around plants",
+        "Harvest fruits early if disease pressure is high",
+        "Monitor weather forecasts for cool, humid conditions"
+      ],
+      "management_hi": [
+        "रोग के पहले लक्षण दिखते ही सिस्टमिक फफूंदनाशी (मेटालैक्सिल या डाइमेथोमॉर्फ) का छिड़काव करें",
+        "सभी संक्रमित पौधों को तुरंत उखाड़कर नष्ट करें",
+        "संक्रमित अवशेषों की खाद न बनाएं — जला दें या गहरा गाड़ दें",
+        "खेत में जल निकासी की व्यवस्था सुधारें",
+        "रोग का दबाव अधिक होने पर पके फलों की शीघ्र तुड़ाई करें",
+        "ठंडे व नम मौसम के लिए मौसम पूर्वानुमान पर नज़र रखें"
+      ],
+      "prevention": [
+        "Plant resistant varieties (e.g., with Ph-2 or Ph-3 genes)",
+        "Avoid planting near potato fields",
+        "Provide adequate spacing for air circulation",
+        "Apply preventive fungicide sprays during favorable disease conditions"
+      ],
+      "prevention_hi": [
+        "प्रतिरोधी किस्में (जैसे Ph-2 या Ph-3 जीन युक्त) लगाएं",
+        "आलू के खेतों के बिल्कुल पास टमाटर लगाने से बचें",
+        "हवा के प्रवाह के लिए पौधों के बीच पर्याप्त दूरी रखें",
+        "अनुकूल रोग मौसम में निवारक फफूंदनाशी का छिड़काव करें"
+      ]
+    },
+    "Tomato___Leaf_Mold": {
+      "disease_name": "Leaf Mold",
+      "disease_name_hi": "पत्ती फफूंदी (लीफ मोल्ड)",
+      "crop": "Tomato",
+      "crop_hi": "टमाटर",
+      "is_healthy": false,
+      "description": "Leaf mold is caused by the fungus Passalora fulva (formerly Cladosporium fulvum). It primarily occurs in greenhouse and high-tunnel production but can also affect field tomatoes in humid regions.",
+      "description_hi": "पत्ती फफूंदी Passalora fulva फफूंद के कारण होती है। यह मुख्य रूप से ग्रीनहाउस/पॉलीहाउस और अधिक नमी वाले क्षेत्रों के टमाटरों को प्रभावित करती है।",
+      "symptoms": [
+        "Pale green to yellowish spots on upper leaf surface",
+        "Olive-green to brown velvety fungal growth on lower leaf surface",
+        "Heavily infected leaves curl, wither, and drop",
+        "Rarely affects stems or fruits",
+        "Starts on lower leaves and progresses upward"
+      ],
+      "symptoms_hi": [
+        "पत्ती की ऊपरी सतह पर हल्के हरे से पीले धब्बे",
+        "पत्ती की निचली सतह पर जैतूनी-हरे से भूरे मखमली फफूंद की परत",
+        "अधिक संक्रमित पत्तियों का मुड़ना, सूखना और झड़ना",
+        "तनों या फलों पर बहुत कम प्रभाव",
+        "निचली पत्तियों से शुरू होकर ऊपर की ओर बढ़ना"
+      ],
+      "causes": "Caused by Passalora fulva. Favored by high humidity (>85%) and moderate temperatures (22-24°C). Common in poorly ventilated greenhouses.",
+      "causes_hi": "Passalora fulva फफूंद के कारण होता है। 85% से अधिक आर्द्रता और 22-24°C तापमान में, विशेषकर कम वेंटिलेशन वाले ग्रीनहाउस में फैलता है।",
+      "management": [
+        "Improve ventilation in greenhouse/tunnel production",
+        "Reduce humidity below 85% using fans or venting",
+        "Apply fungicides (chlorothalonil) if needed",
+        "Remove severely infected leaves",
+        "Avoid overhead watering"
+      ],
+      "management_hi": [
+        "ग्रीनहाउस/पॉलीहाउस में वेंटिलेशन (हवा का संचार) बढ़ाएं",
+        "पंखों या वेंट से आर्द्रता को 85% से नीचे रखें",
+        "आवश्यकतानुसार अनुशंसित फफूंदनाशी (क्लोरोथालोनिल) का प्रयोग करें",
+        "गंभीर रूप से संक्रमित पत्तियां हटा दें",
+        "ऊपर से पानी छिड़कने से बचें"
+      ],
+      "prevention": [
+        "Use resistant tomato varieties",
+        "Ensure proper greenhouse ventilation",
+        "Avoid high plant densities",
+        "Sanitize greenhouse structures between crops"
+      ],
+      "prevention_hi": [
+        "रोग-प्रतिरोधी टमाटर किस्में चुनें",
+        "ग्रीनहाउस में उचित हवा निकासी सुनिश्चित करें",
+        "पौधों को बहुत घना न लगाएं",
+        "फसल चक्र के बीच ग्रीनहाउस संरचनाओं को साफ करें"
+      ]
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "disease_name": "Septoria Leaf Spot",
+      "disease_name_hi": "सेप्टोरिया पत्ती धब्बा",
+      "crop": "Tomato",
+      "crop_hi": "टमाटर",
+      "is_healthy": false,
+      "description": "Septoria leaf spot is caused by the fungus Septoria lycopersici. It is one of the most damaging foliar diseases of tomato, causing severe defoliation.",
+      "description_hi": "सेप्टोरिया पत्ती धब्बा Septoria lycopersici फफूंद से होता है। यह टमाटर की पत्तियों को गंभीर नुकसान पहुंचाता है जिससे पत्तियां झड़ जाती हैं।",
+      "symptoms": [
+        "Numerous small circular spots (1-3 mm) with dark borders and grey-white centers",
+        "Tiny black fruiting bodies (pycnidia) visible in spot centers",
+        "Lower leaves affected first",
+        "Severe yellowing and defoliation",
+        "Rarely affects fruits directly but reduces yield through defoliation"
+      ],
+      "symptoms_hi": [
+        "गहरे किनारों और सलेटी-सफेद केंद्र वाले अनेक छोटे गोल धब्बे (1-3 मिमी)",
+        "धब्बों के केंद्र में छोटे काले बिंदु (पिकनिडिया) दिखाई देना",
+        "सबसे पहले निचली पत्तियां प्रभावित होना",
+        "पत्तियों का तेज़ी से पीला पड़ना और झड़ना",
+        "फलों को सीधे कम प्रभावित करता है पर पत्तियां झड़ने से उपज घटती है"
+      ],
+      "causes": "Caused by Septoria lycopersici fungus. Survives on crop debris and solanaceous weeds. Favored by warm temperatures (20-25°C) and prolonged leaf wetness.",
+      "causes_hi": "Septoria lycopersici फफूंद के कारण होता है जो फसल अवशेषों और खरपतवारों में रहता है। 20-25°C तापमान व पत्तियों पर लगातार नमी से फैलता है।",
+      "management": [
+        "Apply fungicides (mancozeb, chlorothalonil, or copper-based products) at first symptoms",
+        "Remove and destroy lower infected leaves",
+        "Practice 2-3 year crop rotation with non-solanaceous crops",
+        "Mulch to reduce soil splash",
+        "Prune suckers to improve air circulation"
+      ],
+      "management_hi": [
+        "शुरुआती लक्षणों पर मैन्कोज़ेब, क्लोरोथालोनिल या कॉपर फफूंदनाशी का छिड़काव करें",
+        "निचली संक्रमित पत्तियों को हटाकर नष्ट करें",
+        "2-3 साल का गैर-सोलेनेशियस फसल चक्र अपनाएं",
+        "मिट्टी की छींटें रोकने हेतु मल्चिंग करें",
+        "हवा के संचार के लिए अतिरिक्त शाखाओं की छंटाई करें"
+      ],
+      "prevention": [
+        "Use disease-free seeds",
+        "Avoid overhead irrigation",
+        "Remove all crop debris after harvest",
+        "Control solanaceous weeds in and around fields"
+      ],
+      "prevention_hi": [
+        "रोग-मुक्त बीजों का उपयोग करें",
+        "ओवरहेड सिंचाई से बचें",
+        "कटाई के बाद सभी फसल अवशेष हटा दें",
+        "खेत के आसपास के खरपतवारों को नियंत्रित करें"
+      ]
+    },
+    "Tomato___Spider_mites Two-spotted_spider_mite": {
+      "disease_name": "Spider Mite Infestation (Two-Spotted Spider Mite)",
+      "disease_name_hi": "दो-धब्बा मकड़ी माइट (स्पाइडर माइट प्रकोप)",
+      "crop": "Tomato",
+      "crop_hi": "टमाटर",
+      "is_healthy": false,
+      "description": "Two-spotted spider mites (Tetranychus urticae) are tiny arachnid pests, not a disease. They feed on leaf undersides, causing stippling, yellowing, and webbing.",
+      "description_hi": "दो-धब्बा स्पाइडर माइट (Tetranychus urticae) सूक्ष्म कीट/मकड़ी हैं जो पत्तियों की निचली सतह से रस चूसते हैं, जिससे पीले बिंदु और जाले बनते हैं।",
+      "symptoms": [
+        "Fine stippling (tiny yellow dots) on upper leaf surface",
+        "Fine silk webbing on leaf undersides and between leaves",
+        "Leaves become bronze or yellow and may drop",
+        "Tiny mites visible with a hand lens on leaf undersides",
+        "Plants appear dusty or dry in severe infestations"
+      ],
+      "symptoms_hi": [
+        "पत्ती की ऊपरी सतह पर बारीक पीले-सफेद बिंदु (स्टिपलिंग)",
+        "पत्तियों के नीचे और बीच में महीन रेशमी जाले",
+        "पत्तियों का तांबे जैसा या पीला पड़कर झड़ना",
+        "हैंड लेंस से निचली सतह पर सूक्ष्म माइट दिखाई देना",
+        "गंभीर प्रकोप में पौधों का सूखा व धूल भरा दिखना"
+      ],
+      "causes": "Caused by Tetranychus urticae (two-spotted spider mite). Favored by hot, dry conditions. Often worse when natural predators are eliminated by broad-spectrum insecticides.",
+      "causes_hi": "Tetranychus urticae माइट के कारण होता है। गर्म और शुष्क मौसम तथा व्यापक कीटनाशकों से प्राकृतिक शत्रु नष्ट होने पर प्रकोप बढ़ता है।",
+      "management": [
+        "Spray with miticides (abamectin or spiromesifen) targeting leaf undersides",
+        "Release predatory mites (Phytoseiulus persimilis) for biological control",
+        "Increase humidity around plants (spider mites thrive in dry conditions)",
+        "Use strong water sprays to dislodge mites",
+        "Remove and destroy heavily infested leaves"
+      ],
+      "management_hi": [
+        "पत्तियों की निचली सतह पर मकड़ी-नाशक (मिटिसाइड जैसे स्पाइरोमेसिफेन) का छिड़काव करें",
+        "जैविक नियंत्रण के लिए परभक्षी माइट का उपयोग करें",
+        "पौधों के आसपास नमी बढ़ाएं",
+        "माइट हटाने के लिए तेज़ पानी की धार से धुलाई करें",
+        "अत्यधिक प्रभावित पत्तियों को हटाकर नष्ट करें"
+      ],
+      "prevention": [
+        "Avoid overuse of broad-spectrum insecticides that kill natural predators",
+        "Maintain adequate irrigation to avoid plant stress",
+        "Monitor regularly, especially during hot and dry periods",
+        "Introduce beneficial insects early in the season"
+      ],
+      "prevention_hi": [
+        "प्राकृतिक मित्र कीटों को मारने वाले कीटनाशकों के अत्यधिक प्रयोग से बचें",
+        "पौधों को सूखे के तनाव से बचाने हेतु पर्याप्त सिंचाई रखें",
+        "गर्म व शुष्क मौसम में नियमित निगरानी करें",
+        "सीज़न की शुरुआत में लाभकारी कीटों को बढ़ावा दें"
+      ]
+    },
+    "Tomato___Target_Spot": {
+      "disease_name": "Target Spot",
+      "disease_name_hi": "टारगेट स्पॉट (लक्ष्य धब्बा रोग)",
+      "crop": "Tomato",
+      "crop_hi": "टमाटर",
+      "is_healthy": false,
+      "description": "Target spot is caused by the fungus Corynespora cassiicola. It produces concentric ring lesions on leaves, stems, and fruits.",
+      "description_hi": "टारगेट स्पॉट Corynespora cassiicola फफूंद के कारण होता है। यह पत्तियों, तनों और फलों पर संकेंद्रित छल्लों वाले धब्बे बनाता है।",
+      "symptoms": [
+        "Small brown spots with concentric rings on leaves (similar to early blight but on younger leaves too)",
+        "Spots may enlarge and cause significant defoliation",
+        "Cankers on stems",
+        "Small, sunken spots on fruits",
+        "Can affect all above-ground parts of the plant"
+      ],
+      "symptoms_hi": [
+        "पत्तियों पर संकेंद्रित छल्लों वाले छोटे भूरे धब्बे (नई पत्तियों पर भी)",
+        "धब्बे बढ़कर पत्तियों के भारी झड़ने का कारण बनते हैं",
+        "तनों पर गहरे घाव (कैंकर)",
+        "फलों पर छोटे धंसे हुए धब्बे",
+        "पौधे के जमीन से ऊपर के सभी भागों को प्रभावित कर सकता है"
+      ],
+      "causes": "Caused by Corynespora cassiicola. Favored by warm, humid conditions. The fungus has a wide host range.",
+      "causes_hi": "Corynespora cassiicola फफूंद के कारण होता है। गर्म और नम मौसम में तेज़ी से बढ़ता है।",
+      "management": [
+        "Apply fungicides (chlorothalonil, azoxystrobin) at regular intervals",
+        "Remove infected plant material",
+        "Practice crop rotation",
+        "Improve air circulation through proper spacing and staking",
+        "Avoid working in wet fields"
+      ],
+      "management_hi": [
+        "नियमित अंतराल पर अनुशंसित फफूंदनाशी (क्लोरोथालोनिल, एज़ोक्सिस्ट्रोबिन) का छिड़काव करें",
+        "संक्रमित पौधे के हिस्से हटाएं",
+        "फसल चक्र अपनाएं",
+        "उचित दूरी और सहारे से हवा का संचार बढ़ाएं",
+        "गीले खेत में काम करने से बचें"
+      ],
+      "prevention": [
+        "Use resistant varieties when available",
+        "Ensure good field sanitation",
+        "Avoid overhead irrigation",
+        "Remove all crop debris after harvest season"
+      ],
+      "prevention_hi": [
+        "प्रतिरोधी किस्मों का उपयोग करें",
+        "खेत की स्वच्छता बनाए रखें",
+        "ओवरहेड सिंचाई से बचें",
+        "फसल कटाई के बाद सभी अवशेष हटा दें"
+      ]
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "disease_name": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+      "disease_name_hi": "टमाटर पीला पत्ता मरोड़ विषाणु (TYLCV)",
+      "crop": "Tomato",
+      "crop_hi": "टमाटर",
+      "is_healthy": false,
+      "description": "TYLCV is a devastating viral disease transmitted by whiteflies (Bemisia tabaci). It causes severe stunting, leaf curling, and yield loss.",
+      "description_hi": "TYLCV सफेद मक्खी (Bemisia tabaci) द्वारा फैलने वाला गंभीर विषाणु रोग है। इससे पौधे बौने रह जाते हैं, पत्तियां मुड़ जाती हैं और भारी उपज हानि होती है।",
+      "symptoms": [
+        "Upward curling and cupping of leaves",
+        "Yellowing of leaf margins and interveinal areas",
+        "Severe stunting of plants",
+        "Flowers may drop without fruit set",
+        "Plants infected early may produce no harvestable fruit"
+      ],
+      "symptoms_hi": [
+        "पत्तियों का ऊपर की ओर मुड़ना और कप जैसा आकार लेना",
+        "पत्तियों के किनारों और शिराओं के बीच पीलापन",
+        "पौधों की वृद्धि गंभीर रूप से रुकना (बौनापन)",
+        "फल बने बिना फूलों का झड़ जाना",
+        "जल्दी संक्रमण होने पर फल न लगना"
+      ],
+      "causes": "Caused by Tomato Yellow Leaf Curl Virus (genus Begomovirus). Transmitted persistently by whitefly Bemisia tabaci. Not mechanically transmissible or seed-borne in tomato.",
+      "causes_hi": "बेगोमोवायरस (TYLCV) के कारण होता है, जो सफेद मक्खी (Bemisia tabaci) द्वारा फैलता है। यह बीज या स्पर्श से नहीं फैलता।",
+      "management": [
+        "Remove and destroy infected plants immediately",
+        "Control whitefly populations with insecticides (imidacloprid, pyriproxyfen) or biological agents",
+        "Use yellow sticky traps to monitor whitefly populations",
+        "Cover nursery beds with insect-proof netting",
+        "Avoid planting new tomato crops adjacent to infected fields"
+      ],
+      "management_hi": [
+        "संक्रमित पौधों को तुरंत उखाड़कर नष्ट करें",
+        "सफेद मक्खी के नियंत्रण हेतु अनुशंसित कीटनाशक या नीम-आधारित उपचार करें",
+        "सफेद मक्खी की निगरानी के लिए पीले चिपचिपे जाल (स्टिकी ट्रैप) लगाएं",
+        "नर्सरी की क्यारियों को कीट-रोधी जाली से ढकें",
+        "संक्रमित खेतों के पास नई टमाटर फसल न लगाएं"
+      ],
+      "prevention": [
+        "Plant TYLCV-resistant tomato varieties (carrying Ty genes)",
+        "Use reflective mulches to repel whiteflies",
+        "Maintain a crop-free period to break the virus cycle",
+        "Remove alternate host weeds around fields",
+        "Use insect-proof net houses for nursery production"
+      ],
+      "prevention_hi": [
+        "TYLCV प्रतिरोधी किस्में (Ty जीन युक्त) लगाएं",
+        "सफेद मक्खी को दूर रखने के लिए रिफ्लेक्टिव मल्च का प्रयोग करें",
+        "विषाणु चक्र तोड़ने के लिए खेत में कुछ समय फसल-मुक्त अंतराल रखें",
+        "खेतों के आसपास के खरपतवार हटा दें",
+        "नर्सरी उत्पादन के लिए कीट-रोधी नेट हाउस का उपयोग करें"
+      ]
+    },
+    "Tomato___Tomato_mosaic_virus": {
+      "disease_name": "Tomato Mosaic Virus (ToMV)",
+      "disease_name_hi": "टमाटर मोज़ेक विषाणु (ToMV)",
+      "crop": "Tomato",
+      "crop_hi": "टमाटर",
+      "is_healthy": false,
+      "description": "Tomato mosaic virus is a highly stable tobamovirus that causes mottled light and dark green mosaic patterns on leaves and may reduce fruit quality.",
+      "description_hi": "टमाटर मोज़ेक विषाणु एक अत्यंत स्थिर टोबैमोवायरस है जो पत्तियों पर हल्के व गहरे हरे चितकबरे धब्बे (मोज़ेक) बनाता है और फल गुणवत्ता घटाता है।",
+      "symptoms": [
+        "Light and dark green mosaic pattern on leaves",
+        "Leaf curling and distortion",
+        "Fernleaf (narrowing of leaf blades) in some strains",
+        "Stunted plant growth",
+        "Uneven ripening and internal browning of fruits"
+      ],
+      "symptoms_hi": [
+        "पत्तियों पर हल्के और गहरे हरे रंग का चितकबरा (मोज़ेक) पैटर्न",
+        "पत्तियों का मुड़ना और विकृत होना",
+        "कुछ किस्मों में पत्तियों का अत्यधिक संकरा (फर्नलीफ) होना",
+        "पौधे की वृद्धि रुक जाना",
+        "फलों का असमान पकना और अंदरूनी भूरापन"
+      ],
+      "causes": "Caused by Tomato mosaic virus (ToMV). Extremely stable virus. Transmitted mechanically through contaminated hands, tools, clothing. Can persist on surfaces and in soil debris for years. Also seed-transmissible.",
+      "causes_hi": "ToMV विषाणु के कारण होता है। दूषित हाथों, औजारों, कपड़ों और बीजों के माध्यम से यांत्रिक रूप से फैलता है तथा अवशेषों में वर्षों तक जीवित रह सकता है।",
+      "management": [
+        "Remove and destroy infected plants",
+        "Wash hands thoroughly with soap before handling plants",
+        "Disinfect tools and equipment with 10% bleach or trisodium phosphate solution",
+        "Do not use tobacco products near tomato plants (TMV cross-reacts)",
+        "Avoid handling healthy plants after touching infected ones"
+      ],
+      "management_hi": [
+        "संक्रमित पौधों को उखाड़कर नष्ट करें",
+        "पौधों को छूने से पहले साबुन से अच्छी तरह हाथ धोएं",
+        "औजारों को 10% ब्लीच या ट्राईसोडियम फॉस्फेट घोल से कीटाणुरहित करें",
+        "टमाटर के पौधों के पास तंबाकू उत्पादों का उपयोग न करें",
+        "संक्रमित पौधों को छूने के बाद स्वस्थ पौधों को न छुएं"
+      ],
+      "prevention": [
+        "Use resistant varieties (Tm-1, Tm-2, Tm-2a genes)",
+        "Use certified virus-free seeds",
+        "Treat seeds with 10% trisodium phosphate for 15 minutes",
+        "Practice strict hygiene in greenhouses",
+        "Avoid transplanting from unknown or unreliable sources"
+      ],
+      "prevention_hi": [
+        "प्रतिरोधी किस्में (Tm-1, Tm-2, Tm-2a जीन) लगाएं",
+        "प्रमाणित विषाणु-मुक्त बीज का उपयोग करें",
+        "बुवाई पूर्व बीजों का उचित उपचार करें",
+        "ग्रीनहाउस में सख्त स्वच्छता बनाए रखें",
+        "अज्ञात या अविश्वसनीय स्रोतों से पौध न लें"
+      ]
+    },
+    "Tomato___healthy": {
+      "disease_name": "Healthy",
+      "disease_name_hi": "स्वस्थ पत्ता (कोई रोग नहीं)",
+      "crop": "Tomato",
+      "crop_hi": "टमाटर",
+      "is_healthy": true,
+      "description": "The tomato leaf appears healthy with no visible signs of disease, pest damage, or nutritional deficiency.",
+      "description_hi": "टमाटर का यह पत्ता स्वस्थ प्रतीत होता है और इसमें किसी रोग, कीट क्षति या पोषक तत्व की कमी के दृश्य लक्षण नहीं हैं।",
+      "symptoms": [],
+      "symptoms_hi": [],
+      "causes": "No disease detected.",
+      "causes_hi": "कोई रोग नहीं पाया गया।",
+      "management": [
+        "Continue current crop management practices",
+        "Monitor regularly for early signs of pests or diseases",
+        "Maintain balanced nutrition and irrigation",
+        "Practice preventive integrated pest management (IPM)"
+      ],
+      "management_hi": [
+        "वर्तमान फसल प्रबंधन पद्धतियों को जारी रखें",
+        "कीटों या रोगों के शुरुआती लक्षणों की नियमित निगरानी करें",
+        "संतुलित पोषण और सिंचाई बनाए रखें",
+        "निवारक एकीकृत कीट प्रबंधन (IPM) अपनाएं"
+      ],
+      "prevention": [
+        "Rotate crops to break disease cycles",
+        "Use mulch to maintain soil moisture and suppress weeds",
+        "Scout fields regularly for early detection of problems",
+        "Maintain proper plant spacing for good air circulation"
+      ],
+      "prevention_hi": [
+        "रोग चक्र तोड़ने के लिए फसल चक्र अपनाएं",
+        "नमी बनाए रखने व खरपतवार रोकने के लिए मल्च का प्रयोग करें",
+        "समस्याओं की शीघ्र पहचान हेतु नियमित खेत निरीक्षण करें",
+        "उचित वायु संचार के लिए पौधों के बीच सही दूरी रखें"
+      ]
+    },
+    "Potato___Early_blight": {
+      "disease_name": "Early Blight",
+      "disease_name_hi": "आलू का अगेती झुलसा (अर्ली ब्लाइट)",
+      "crop": "Potato",
+      "crop_hi": "आलू",
+      "is_healthy": false,
+      "description": "Early blight of potato is caused by Alternaria solani. It produces dark, concentric ring lesions (target spots) on leaves and can significantly reduce tuber yield.",
+      "description_hi": "आलू का अगेती झुलसा Alternaria solani फफूंद के कारण होता है। यह पत्तियों पर गहरे संकेंद्रित छल्लों वाले धब्बे बनाता है और कंदों की उपज को काफी कम कर सकता है।",
+      "symptoms": [
+        "Dark brown spots with concentric rings on older lower leaves",
+        "Lesions may coalesce, causing large areas of dead tissue",
+        "Yellowing and premature leaf drop",
+        "Dark, slightly sunken lesions on tubers at harvest",
+        "Disease progresses from lower to upper canopy"
+      ],
+      "symptoms_hi": [
+        "निचली पुरानी पत्तियों पर संकेंद्रित छल्लों वाले गहरे भूरे धब्बे",
+        "धब्बों के आपस में मिलने से पत्तियों का बड़ा हिस्सा सूख जाना",
+        "पत्तियों का पीला पड़ना और समय से पहले झड़ना",
+        "खुदाई के समय कंदों पर गहरे, हल्के धंसे हुए धब्बे",
+        "रोग का नीचे से ऊपर की पत्तियों की ओर बढ़ना"
+      ],
+      "causes": "Caused by Alternaria solani. Favored by warm temperatures (20-30°C) and alternating wet-dry periods. The fungus overwinters in soil and crop debris.",
+      "causes_hi": "Alternaria solani फफूंद के कारण होता है। गर्म तापमान (20-30°C) और बारी-बारी गीली-सूखी अवधि इसे बढ़ावा देती है। यह मिट्टी और फसल अवशेषों में जीवित रहता है।",
+      "management": [
+        "Apply protectant fungicides (mancozeb, chlorothalonil) starting before disease appears",
+        "Ensure adequate fertilization, especially nitrogen and potassium",
+        "Remove and destroy infected debris after harvest",
+        "Practice 2-3 year crop rotation with non-solanaceous crops",
+        "Irrigate to avoid plant stress but minimize leaf wetness duration"
+      ],
+      "management_hi": [
+        "रोग दिखने से पहले या शुरुआती अवस्था में सुरक्षात्मक फफूंदनाशी (मैन्कोज़ेब, क्लोरोथालोनिल) का छिड़काव करें",
+        "पर्याप्त पोषण, विशेष रूप से नाइट्रोजन और पोटैशियम सुनिश्चित करें",
+        "कटाई के बाद संक्रमित अवशेष हटाकर नष्ट करें",
+        "गैर-सोलेनेशियस फसलों के साथ 2-3 साल का फसल चक्र अपनाएं",
+        "पौधों में तनाव न होने दें पर पत्तियों को अधिक समय तक गीला रखने वाली सिंचाई से बचें"
+      ],
+      "prevention": [
+        "Plant certified disease-free seed tubers",
+        "Choose resistant or tolerant potato varieties",
+        "Maintain good soil fertility",
+        "Avoid injuring tubers during harvest"
+      ],
+      "prevention_hi": [
+        "प्रमाणित रोग-मुक्त बीज कंद ही बोएं",
+        "प्रतिरोधी या सहनशील आलू की किस्में चुनें",
+        "मिट्टी की अच्छी उर्वरता बनाए रखें",
+        "खुदाई के दौरान कंदों को चोट लगने से बचाएं"
+      ]
+    },
+    "Potato___Late_blight": {
+      "disease_name": "Late Blight",
+      "disease_name_hi": "आलू का पछेती झुलसा (लेट ब्लाइट)",
+      "crop": "Potato",
+      "crop_hi": "आलू",
+      "is_healthy": false,
+      "description": "Late blight of potato, caused by Phytophthora infestans, is one of the most destructive plant diseases in history (the Irish Potato Famine). It can destroy an entire crop in days.",
+      "description_hi": "आलू का पछेती झुलसा (Phytophthora infestans) इतिहास के सबसे विनाशकारी पौध रोगों में से एक है। अनुकूल ठंडे-नम मौसम में यह कुछ ही दिनों में पूरी फसल को नष्ट कर सकता है।",
+      "symptoms": [
+        "Water-soaked dark spots on leaf edges and tips",
+        "White cottony mildew growth on underside of leaves in humid conditions",
+        "Dark brown to black lesions spreading rapidly on stems",
+        "Brown, firm rot on tubers, often starting from the skin surface",
+        "Rapid wilting and 'death' of entire plant foliage"
+      ],
+      "symptoms_hi": [
+        "पत्ती के किनारों और सिरों पर पानी-भीगे गहरे धब्बे",
+        "नमी में पत्तियों की निचली सतह पर सफेद रुई जैसी फफूंद",
+        "तनों पर तेज़ी से फैलने वाले गहरे भूरे-काले धब्बे",
+        "कंदों की सतह से अंदर की ओर भूरा, सख्त सड़न",
+        "पूरे पौधे की पत्तियों का तेज़ी से मुरझाना और सूखना"
+      ],
+      "causes": "Caused by Phytophthora infestans (an oomycete, not a true fungus). Favored by cool (10-20°C), wet, humid conditions. Spreads rapidly through windborne sporangia. Can survive in infected tubers in storage.",
+      "causes_hi": "Phytophthora infestans (ओओमाइसीट) के कारण होता है। ठंडे (10-20°C), गीले और नम मौसम में हवा से तेज़ी से फैलता है और भंडारित कंदों में जीवित रह सकता है।",
+      "management": [
+        "Apply systemic fungicides immediately (metalaxyl-M + mancozeb, or dimethomorph + mancozeb)",
+        "Destroy all infected plants and tubers — do not compost",
+        "Hill up potatoes well to protect tubers from infection via rain splash",
+        "Destroy cull piles and volunteer potato plants",
+        "Harvest as soon as possible if disease is widespread"
+      ],
+      "management_hi": [
+        "तुरंत सिस्टमिक फफूंदनाशी (मेटालैक्सिल-एम + मैन्कोज़ेब या डाइमेथोमॉर्फ + मैन्कोज़ेब) का छिड़काव करें",
+        "सभी संक्रमित पौधों और कंदों को नष्ट करें — खाद में न डालें",
+        "बारिश के छींटों से कंदों को बचाने के लिए मेड़ों पर अच्छी तरह मिट्टी चढ़ाएं",
+        "छंटे हुए सड़े कंदों के ढेर और स्व-उगे आलू के पौधे नष्ट करें",
+        "रोग अधिक फैलने पर समय से पहले पत्तियां काटकर खुदाई की तैयारी करें"
+      ],
+      "prevention": [
+        "Plant certified disease-free seed tubers",
+        "Use resistant varieties",
+        "Apply preventive fungicides when weather conditions favor disease",
+        "Avoid overhead irrigation",
+        "Destroy any volunteer potatoes from previous years"
+      ],
+      "prevention_hi": [
+        "प्रमाणित रोग-मुक्त बीज कंद बोएं",
+        "रोग-प्रतिरोधी किस्मों का प्रयोग करें",
+        "रोग के अनुकूल मौसम में निवारक फफूंदनाशी छिड़कें",
+        "ऊपर से सिंचाई करने से बचें",
+        "पिछले वर्ष के स्व-उगे आलू के पौधों को नष्ट करें"
+      ]
+    },
+    "Potato___healthy": {
+      "disease_name": "Healthy",
+      "disease_name_hi": "स्वस्थ पत्ता (कोई रोग नहीं)",
+      "crop": "Potato",
+      "crop_hi": "आलू",
+      "is_healthy": true,
+      "description": "The potato leaf appears healthy with no visible signs of disease, pest damage, or nutritional deficiency.",
+      "description_hi": "आलू का यह पत्ता स्वस्थ प्रतीत होता है और इसमें किसी रोग, कीट क्षति या पोषक तत्व की कमी के दृश्य लक्षण नहीं हैं।",
+      "symptoms": [],
+      "symptoms_hi": [],
+      "causes": "No disease detected.",
+      "causes_hi": "कोई रोग नहीं पाया गया।",
+      "management": [
+        "Continue regular monitoring and crop management",
+        "Maintain balanced fertilization (especially N, P, K)",
+        "Ensure adequate but not excessive irrigation",
+        "Practice integrated pest management"
+      ],
+      "management_hi": [
+        "नियमित निगरानी और फसल प्रबंधन जारी रखें",
+        "संतुलित उर्वरक प्रबंधन (विशेषकर N, P, K) बनाए रखें",
+        "पर्याप्त लेकिन अत्यधिक न होने वाली सिंचाई सुनिश्चित करें",
+        "एकीकृत कीट प्रबंधन (IPM) अपनाएं"
+      ],
+      "prevention": [
+        "Use certified seed tubers for next season",
+        "Practice crop rotation (avoid planting potatoes in the same field for at least 2-3 years)",
+        "Scout fields regularly for early detection of problems",
+        "Destroy volunteer potatoes and cull piles"
+      ],
+      "prevention_hi": [
+        "अगले मौसम के लिए प्रमाणित बीज कंद उपयोग करें",
+        "कम से कम 2-3 साल के अंतराल का फसल चक्र अपनाएं",
+        "समस्याओं की शीघ्र पहचान हेतु खेतों का नियमित निरीक्षण करें",
+        "स्व-उगे आलू के पौधे और बेकार कंदों के ढेर नष्ट करें"
+      ]
+    }
+  },
+  "disclaimer": "This disease information is provided for general educational purposes based on established agricultural pathology references. It is NOT a substitute for professional plant pathological diagnosis. Always consult a qualified agronomist or plant pathologist for field-level diagnosis and treatment decisions.",
+  "disclaimer_hi": "यह रोग जानकारी स्थापित कृषि रोग विज्ञान संदर्भों के आधार पर केवल सामान्य शैक्षिक उद्देश्यों के लिए है। यह पेशेवर पादप रोग निदान का विकल्प नहीं है। खेत स्तर पर सटीक निदान और उपचार के लिए हमेशा किसी योग्य कृषि वैज्ञानिक या पादप रोग विशेषज्ञ से परामर्श लें।",
+  "source_references": [
+    "Indian Council of Agricultural Research (ICAR) crop protection guidelines",
+    "University of Agricultural Sciences plant pathology resources",
+    "PlantVillage disease database (Penn State University)",
+    "CABI Compendium of Plant Diseases"
+  ]
+}

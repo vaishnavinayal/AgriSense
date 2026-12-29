@@ -1,0 +1,57 @@
+# Tomato and Potato Disease Identification and Management Reference Guide
+Source Classification: AgriSense Curated Technical Reference (Synthesized from AgriSense Disease Knowledge Base and Integrated Pest Management Principles)
+Crops Covered: Tomato (Solanum lycopersicum), Potato (Solanum tuberosum)
+Category: Disease Management
+
+## Page 1: Overview of Common Diseases Affecting Tomato Plants
+
+Tomato cultivation in India faces yield losses from bacterial, fungal, oomycete, viral, and mite disorders, especially under warm-humid monsoons or poorly ventilated polyhouses. Common diseases affecting tomato plants include:
+1. Early Blight (Alternaria solani) — dark brown target-board lesions with concentric rings on older lower leaves, causing premature defoliation.
+2. Late Blight (Phytophthora infestans) — rapidly spreading water-soaked dark greenish-black patches with white cottony fungal-like growth on leaf undersides during cool, humid weather.
+3. Bacterial Spot (Xanthomonas campestris pv. vesicatoria) — small, water-soaked spots with yellow halos on leaves and raised scab-like lesions on tomato fruits.
+4. Septoria Leaf Spot (Septoria lycopersici) — numerous small circular spots with dark margins and tan-gray centers dotted with tiny black pycnidia on lower leaves.
+5. Leaf Mold (Passalora fulva / Fulvia fulva) — pale green-to-yellow patches on upper leaf surfaces accompanied by olive-green to velvety brown sporulation underneath, especially in humid greenhouses.
+6. Target Spot (Corynespora cassiicola) and Tomato Yellow Leaf Curl Virus (TYLCV, transmitted by whiteflies Bemisia tabaci) and Tomato Mosaic Virus (ToMV).
+7. Two-spotted Spider Mites (Tetranychus urticae) — fine stippling on upper leaves and delicate webbing under hot, dry stress.
+
+Note on Diagnosis: Visual or CNN leaf screening is preliminary and must be confirmed by a qualified local agronomist or Krishi Vigyan Kendra (KVK) specialist before chemical application.
+
+## Page 2: Tomato Early Blight, Late Blight, and Foliar Fungal Management
+
+### Tomato Early Blight (Alternaria solani)
+- Symptoms: Dark brown to black lesions with distinct concentric rings ("target spots") beginning on older lower leaves, often surrounded by yellow chlorotic halos. Severe infection causes leaf drop, sunscald on exposed fruit, and dark leathery stem/fruit rot near the calyx.
+- Causal Organism and Conditions: Caused by the fungus Alternaria solani. Favored by warm temperatures (24–29°C), heavy dew, and alternating wet and dry periods. Survives in infected plant debris and soil.
+- Management Practices: Prune lower heavily infected leaves carefully when foliage is dry; mulch soil around plant bases to block rain-splash of soilborne spores; avoid overhead sprinkler irrigation; maintain adequate nitrogen and potassium nutrition; use protectant fungicides such as mancozeb or chlorothalonil as advised by extension services; rotate crops out of solanaceous hosts for 2–3 years.
+
+### Tomato Late Blight (Phytophthora infestans)
+- Symptoms: Irregular water-soaked pale green to purplish-black lesions on leaves and stems that enlarge rapidly during wet, cool weather (15–22°C, high relative humidity >90%). White downy growth appears around lesion margins on the abaxial (lower) leaf surface. Infected green fruits develop firm, greasy, dark-brown blotches.
+- Prevention and Management: Use certified disease-free seedlings and late-blight tolerant cultivars; space plants and stake/prune vines to maximize airflow; monitor during cool overcast rainy spells; avoid irrigating late in the evening so leaves dry before nightfall; immediately rogue and safely destroy heavily blighted plants; follow local KVK spray advisories alternating contact and systemic modes of action to prevent pathogen resistance.
+
+## Page 3: Tomato Bacterial Spot, Leaf Mold, and Viral Disorders
+
+### Bacterial Spot (Xanthomonas species)
+- Symptoms: Small, dark, water-soaked circular spots on leaves that turn necrotic with yellow halos; raised crusty scab-like spots on developing tomato fruit.
+- Management Precautions: Hot-water seed treatment (50°C for 25 minutes) and disease-free certified seedbeds; avoid working in wet fields to limit bacterial spread via hands and tools; sanitize pruning shears between rows; avoid overhead irrigation; copper-based bactericide sprays combined with protectant sprays where resistance has been reported.
+
+### Leaf Mold (Passalora fulva) and Septoria Leaf Spot
+- Leaf Mold Management: Maintain greenhouse/polyhouse relative humidity below 85% via active cross-ventilation and proper plant spacing; irrigate at the root zone during morning hours; remove older shaded lower foliage.
+- Septoria Prevention: Promptly clear weeds in the Solanaceae family (such as black nightshade); destroy post-harvest debris deeply away from the seedbed.
+
+### Tomato Yellow Leaf Curl Virus (TYLCV) and Mosaic Virus (ToMV)
+- TYLCV Symptoms & Prevention: Severe upward leaf curling, crinkled stunted foliage, yellowing margins, flower drop. Spread by whiteflies (Bemisia tabaci). Prevent using insect-proof nursery nets (40–50 mesh), yellow sticky traps for vector monitoring, rogueing early infected seedlings immediately, and eliminating alternative weed hosts.
+- Mosaic Virus Precautions: Mechanical contact transmission; wash hands with soap or milk/trisodium phosphate before handling seedlings, avoid tobacco handling near nursery beds, and use resistant F1 hybrids.
+
+## Page 4: Potato Early Blight and Late Blight Prevention and Management
+
+### Potato Late Blight (Phytophthora infestans)
+- Symptoms: Rapidly expanding dark brown to black water-soaked leaf lesions, with a pale green ring and cottony white mold on the leaf underside in high humidity. Stems develop brittle black streaks; infected tubers show reddish-brown granular dry rot beneath the skin that can turn into secondary wet bacterial soft rot in storage.
+- Recommended Prevention Practices:
+  1. Plant only certified, disease-free whole seed tubers from reliable sources and inspect cut tubers for brown discoloration prior to sowing.
+  2. Build high, well-rounded soil ridges (earthing up) around potato stems so rainwater and sporangia do not wash directly onto developing tubers.
+  3. Destroy cull piles of discarded sprouting tubers before planting, as they act as primary inoculum sources.
+  4. Practice a 3-year crop rotation avoiding potatoes, tomatoes, and brinjal/eggplant in consecutive seasons.
+  5. Apply protective fungicides (such as mancozeb or copper oxychloride) ahead of humid rainy spells, and follow systemic resistance-management rotation schedules advised by state agriculture departments.
+  6. Perform dehaulming (cutting or killing above-ground vines) 10–14 days before digging tubers so tuber skins set firmly and spores on dying leaves cannot contaminate harvested potatoes.
+
+### Potato Early Blight (Alternaria solani)
+- Symptoms & Prevention: Concentric target-ring spots on mature lower leaves accompanied by premature senescence and slightly sunken dry corky tuber lesions. Maintain optimal balanced nitrogen and potassium fertilization because nutrient-stressed potato crops are markedly more susceptible to Alternaria infection. Ensure gentle harvesting and curing to prevent tuber skin bruising.

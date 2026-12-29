@@ -1,0 +1,1168 @@
+/* ============================================================
+   AgriSense Design System — Professional AgTech SaaS
+   ============================================================ */
+
+/* ── Design Tokens ────────────────────────────────────────── */
+:root {
+    --agri-primary: #1A6B3C;
+    --agri-primary-dark: #145530;
+    --agri-primary-light: #22C55E;
+    --agri-sidebar-bg: #0F1D15;
+    --agri-sidebar-hover: #1A2E22;
+    --agri-sidebar-active: rgba(34,197,94,0.12);
+    --agri-canvas: #F3F5F7;
+    --agri-surface: #FFFFFF;
+    --agri-surface-alt: #F9FAFB;
+    --agri-border: #E2E8E5;
+    --agri-border-strong: #CBD5CE;
+    --agri-text: #0F1D15;
+    --agri-text-secondary: #5B6B62;
+    --agri-text-muted: #8A9B91;
+    --agri-text-inverse: #FFFFFF;
+    --agri-success-bg: #D1FAE5; --agri-success: #065F46;
+    --agri-warning-bg: #FEF3C7; --agri-warning: #92400E;
+    --agri-danger-bg: #FEE2E2; --agri-danger: #991B1B;
+    --agri-info-bg: #E0F2FE; --agri-info: #0369A1;
+    --agri-shadow: 0 1px 3px rgba(15,29,21,0.04), 0 4px 12px rgba(15,29,21,0.03);
+    --agri-shadow-hover: 0 4px 12px rgba(15,29,21,0.08);
+    --agri-radius: 14px;
+    --agri-radius-sm: 8px;
+    --agri-font: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    /* Legacy token aliases for Phase 1-2 templates */
+    --white: var(--agri-surface);
+    --primary: var(--agri-primary);
+    --primary-dark: var(--agri-primary-dark);
+    --text: var(--agri-text);
+    --text-light: var(--agri-text-muted);
+    --radius: var(--agri-radius);
+    --shadow-md: var(--agri-shadow);
+    --shadow-lg: var(--agri-shadow-hover);
+    --success: var(--agri-success);
+    --info: var(--agri-info);
+    --warning: var(--agri-warning);
+    --danger: var(--agri-danger);
+}
+
+/* ── Reset & Base ─────────────────────────────────────────── */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--agri-font); font-size: 14px; color: var(--agri-text); background: var(--agri-canvas); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--agri-primary); text-decoration: none; transition: color 0.2s; }
+a:hover { color: var(--agri-primary-dark); }
+img { max-width: 100%; display: block; }
+h1, h2, h3, h4, h5, h6 { font-weight: 600; line-height: 1.3; color: var(--agri-text); }
+ul, ol { list-style: none; }
+input, select, textarea, button { font-family: inherit; }
+
+/* ── Layout ───────────────────────────────────────────────── */
+.app-layout { display: flex; min-height: 100vh; }
+.app-sidebar {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 260px; background: var(--agri-sidebar-bg);
+    display: flex; flex-direction: column; z-index: 1000; overflow-y: auto;
+    scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.1) transparent;
+}
+.app-sidebar::-webkit-scrollbar { width: 4px; }
+.app-sidebar::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 4px; }
+.sidebar-brand {
+    padding: 20px 24px; display: flex; align-items: center; gap: 12px;
+    font-size: 18px; font-weight: 700; color: var(--agri-text-inverse);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.sidebar-brand i { color: var(--agri-primary-light); font-size: 22px; }
+.sidebar-nav { padding: 12px 14px; flex: 1; }
+.nav-section { margin-bottom: 8px; }
+.nav-section-title {
+    font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;
+    color: rgba(255,255,255,0.35); padding: 12px 12px 6px; display: block;
+}
+.nav-item {
+    display: flex; align-items: center; gap: 12px; padding: 9px 12px;
+    border-radius: var(--agri-radius-sm); color: rgba(255,255,255,0.65);
+    font-size: 13px; font-weight: 500; transition: all 0.15s;
+}
+.nav-item:hover { background: var(--agri-sidebar-hover); color: rgba(255,255,255,0.9); }
+.nav-item.active { background: var(--agri-sidebar-active); color: var(--agri-primary-light); font-weight: 600; }
+.nav-icon { width: 18px; text-align: center; opacity: 0.7; font-size: 14px; }
+.nav-item.active .nav-icon { opacity: 1; }
+.nav-badge { background: var(--agri-danger-bg); color: var(--agri-danger); font-size: 10px; padding: 1px 7px; border-radius: 9999px; font-weight: 600; margin-left: auto; }
+.main-content { margin-left: 260px; padding: 28px 32px; min-height: 100vh; flex: 1; background: var(--agri-canvas); }
+
+/* ── Grid ─────────────────────────────────────────────────── */
+.grid { display: grid; gap: 20px; }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+
+/* ── Typography ───────────────────────────────────────────── */
+.page-header { margin-bottom: 24px; }
+.page-title { font-size: 24px; font-weight: 700; }
+.page-subtitle { font-size: 14px; color: var(--agri-text-secondary); }
+.section-title { font-size: 18px; font-weight: 600; margin-bottom: 12px; }
+.container { max-width: 1400px; margin: 0 auto; }
+.section-padding { padding: 0; }
+
+/* ── Cards ─────────────────────────────────────────────────── */
+.card {
+    background: var(--agri-surface); border: 1px solid var(--agri-border); border-radius: var(--agri-radius);
+    padding: 24px; box-shadow: var(--agri-shadow); transition: box-shadow 0.2s;
+}
+.card:hover { box-shadow: var(--agri-shadow-hover); }
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.card-title { font-size: 15px; font-weight: 600; }
+.stat-card { display: flex; flex-direction: column; }
+.stat-icon { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 18px; margin-bottom: 12px; }
+.stat-value { font-size: 28px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; margin-bottom: 4px; }
+.stat-label { font-size: 12px; color: var(--agri-text-muted); text-transform: uppercase; letter-spacing: 0.5px; font-weight: 500; }
+
+/* ── Field Cards ──────────────────────────────────────────── */
+.field-card { border-top: 3px solid var(--agri-primary); }
+.field-card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+.field-card-title { font-size: 16px; font-weight: 600; }
+.field-card-meta { font-size: 12px; color: var(--agri-text-muted); }
+.field-card-body { margin-bottom: 12px; }
+.field-card-footer { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--agri-border); padding-top: 12px; }
+
+/* ── Buttons ──────────────────────────────────────────────── */
+.btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    border-radius: var(--agri-radius-sm); font-size: 14px; font-weight: 500;
+    padding: 10px 18px; border: 1px solid transparent; cursor: pointer;
+    transition: all 0.15s; line-height: 1; position: relative;
+}
+.btn-primary { background: var(--agri-primary); color: var(--agri-text-inverse); }
+.btn-primary:hover { background: var(--agri-primary-dark); color: var(--agri-text-inverse); }
+.btn-secondary { background: var(--agri-surface); border-color: var(--agri-border); color: var(--agri-text); }
+.btn-secondary:hover { background: var(--agri-surface-alt); }
+.btn-outline { background: transparent; border-color: var(--agri-primary); color: var(--agri-primary); }
+.btn-outline:hover { background: var(--agri-primary); color: var(--agri-text-inverse); }
+.btn-danger { background: var(--agri-danger-bg); border-color: transparent; color: var(--agri-danger); }
+.btn-danger:hover { background: #FCA5A5; }
+.btn-sm { font-size: 12px; padding: 6px 12px; }
+.btn-icon { width: 36px; height: 36px; padding: 0; }
+.btn-block { width: 100%; }
+.btn .spinner { display: none; width: 16px; height: 16px; border: 2px solid rgba(255,255,255,0.3); border-top-color: #fff; border-radius: 50%; animation: spin 0.6s linear infinite; }
+.btn.loading .btn-text { opacity: 0; }
+.btn.loading .spinner { display: inline-block; }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* ── Forms ─────────────────────────────────────────────────── */
+.form-group { margin-bottom: 16px; }
+.form-label, .form-group label { display: block; font-size: 13px; font-weight: 500; margin-bottom: 6px; color: var(--agri-text); }
+.form-input, .form-select, .form-textarea,
+.form-group input:not([type="range"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+.form-group select,
+.form-group textarea,
+.filter-bar input,
+.filter-bar select {
+    width: 100%; padding: 10px 14px; border: 1px solid var(--agri-border); border-radius: var(--agri-radius-sm);
+    font-size: 14px; background: var(--agri-surface); color: var(--agri-text); transition: border-color 0.15s, box-shadow 0.15s;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus,
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none; border-color: var(--agri-primary); box-shadow: 0 0 0 3px rgba(26,107,60,0.12);
+}
+.form-textarea { resize: vertical; min-height: 60px; }
+.form-help { font-size: 11px; color: var(--agri-text-muted); margin-top: 4px; }
+.form-row { display: flex; gap: 12px; }
+.form-card { background: var(--agri-surface); border: 1px solid var(--agri-border); border-radius: var(--agri-radius); padding: 24px; }
+.unit { font-size: 11px; color: var(--agri-text-muted); font-weight: 400; }
+
+/* ── Badges ────────────────────────────────────────────────── */
+.badge {
+    display: inline-flex; align-items: center; gap: 4px; border-radius: 9999px;
+    padding: 3px 10px; font-size: 11px; font-weight: 600; line-height: 1.4;
+}
+.badge-success { background: var(--agri-success-bg); color: var(--agri-success); }
+.badge-warning { background: var(--agri-warning-bg); color: var(--agri-warning); }
+.badge-danger { background: var(--agri-danger-bg); color: var(--agri-danger); }
+.badge-info { background: var(--agri-info-bg); color: var(--agri-info); }
+.badge-neutral { background: #F3F4F6; color: #374151; }
+.badge-sm { padding: 2px 8px; font-size: 10px; }
+.badge-secondary { background: #F3F4F6; color: #374151; }
+
+/* ── Tables ────────────────────────────────────────────────── */
+.table-responsive { overflow-x: auto; border-radius: var(--agri-radius); border: 1px solid var(--agri-border); }
+.data-table { width: 100%; border-collapse: collapse; text-align: left; }
+.data-table th {
+    font-size: 12px; text-transform: uppercase; font-weight: 600; letter-spacing: 0.5px;
+    color: var(--agri-text-muted); background: var(--agri-surface-alt); padding: 12px 16px;
+    border-bottom: 1px solid var(--agri-border);
+}
+.data-table td { font-size: 13px; padding: 12px 16px; border-bottom: 1px solid var(--agri-border); }
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tr:hover td { background: var(--agri-surface-alt); }
+
+/* ── Modals ────────────────────────────────────────────────── */
+.modal-overlay {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 2000;
+    display: flex; align-items: center; justify-content: center; padding: 24px;
+}
+.modal {
+    background: var(--agri-surface); border-radius: 16px; max-width: 560px; width: 100%;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15); max-height: 90vh; overflow-y: auto;
+}
+.modal-header { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; border-bottom: 1px solid var(--agri-border); }
+.modal-title { font-size: 18px; font-weight: 600; }
+.modal-close { background: none; border: none; font-size: 24px; cursor: pointer; color: var(--agri-text-muted); padding: 0; line-height: 1; }
+.modal-close:hover { color: var(--agri-text); }
+.modal-body { padding: 24px; }
+.modal-footer { display: flex; justify-content: flex-end; gap: 12px; padding: 16px 24px; border-top: 1px solid var(--agri-border); }
+
+/* ── Kanban Board ──────────────────────────────────────────── */
+.kanban-board { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 16px; }
+.kanban-column { flex: 0 0 280px; background: var(--agri-surface-alt); border-radius: 12px; padding: 12px; min-height: 200px; }
+.kanban-column-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+.kanban-column-count { font-size: 11px; }
+.kanban-cards { display: flex; flex-direction: column; gap: 10px; }
+.operation-card { background: var(--agri-surface); padding: 14px; border-radius: 10px; border: 1px solid var(--agri-border); cursor: pointer; transition: box-shadow 0.15s, transform 0.15s; }
+.operation-card:hover { box-shadow: var(--agri-shadow-hover); transform: translateY(-1px); }
+.operation-card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.operation-card-type { font-size: 11px; font-weight: 600; color: var(--agri-primary); text-transform: uppercase; letter-spacing: 0.5px; }
+.operation-card-title { font-size: 14px; font-weight: 500; margin-bottom: 6px; }
+.operation-card-meta { font-size: 12px; color: var(--agri-text-muted); display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* ── Calendar ──────────────────────────────────────────────── */
+.calendar-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.calendar-nav { display: flex; gap: 8px; }
+.calendar-title { font-size: 18px; font-weight: 600; }
+.calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); background: var(--agri-border); gap: 1px; border-radius: var(--agri-radius); overflow: hidden; }
+.calendar-day-header { text-align: center; font-size: 12px; font-weight: 600; text-transform: uppercase; padding: 10px; background: var(--agri-surface-alt); color: var(--agri-text-muted); }
+.calendar-day { min-height: 100px; background: var(--agri-surface); padding: 8px; display: flex; flex-direction: column; }
+.calendar-day.today { border: 2px solid var(--agri-primary); }
+.calendar-day.other-month { opacity: 0.4; }
+.calendar-date { font-size: 12px; font-weight: 600; margin-bottom: 4px; }
+.calendar-event { font-size: 11px; padding: 2px 6px; border-radius: 4px; margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; }
+
+/* ── Timeline ──────────────────────────────────────────────── */
+.activity-timeline { position: relative; padding-left: 28px; }
+.activity-timeline::before { content: ''; position: absolute; left: 10px; top: 4px; bottom: 4px; width: 2px; background: var(--agri-border); }
+.activity-item { position: relative; margin-bottom: 20px; padding-left: 20px; }
+.activity-dot {
+    position: absolute; left: -28px; top: 4px; width: 12px; height: 12px; border-radius: 50%;
+    background: var(--agri-primary); border: 3px solid var(--agri-canvas);
+}
+.activity-dot.recommendation { background: #1A6B3C; }
+.activity-dot.operation { background: #F59E0B; }
+.activity-dot.completed { background: #10B981; }
+.activity-dot.field-update { background: #6366F1; }
+.activity-content { font-size: 14px; }
+.activity-time { font-size: 12px; color: var(--agri-text-muted); margin-top: 2px; }
+
+/* ── Tabs ──────────────────────────────────────────────────── */
+.tabs { display: flex; border-bottom: 2px solid var(--agri-border); gap: 0; }
+.tab-item { padding: 12px 20px; font-size: 14px; font-weight: 500; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -2px; color: var(--agri-text-secondary); transition: all 0.15s; }
+.tab-item:hover { color: var(--agri-text); }
+.tab-item.active { border-bottom-color: var(--agri-primary); color: var(--agri-primary); font-weight: 600; }
+.tab-pane { display: none; }
+.tab-pane.active { display: block; }
+
+/* ── Empty States ──────────────────────────────────────────── */
+.empty-state { text-align: center; padding: 48px 24px; }
+.empty-state-icon { font-size: 48px; color: var(--agri-text-muted); margin-bottom: 16px; }
+.empty-state-title { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+.empty-state-text { font-size: 14px; color: var(--agri-text-muted); margin-bottom: 20px; }
+
+/* ── Status Dots ──────────────────────────────────────────── */
+.status-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+.status-dot.planned { background: #9CA3AF; }
+.status-dot.in-progress { background: #F59E0B; }
+.status-dot.completed { background: #10B981; }
+.status-dot.overdue { background: #EF4444; }
+
+/* ── Confidence Circle ────────────────────────────────────── */
+.confidence-circle {
+    width: 80px; height: 80px; border-radius: 50%; position: relative;
+    background: conic-gradient(var(--agri-primary) var(--percentage, 0%), #E5E7EB var(--percentage, 0%));
+    display: flex; align-items: center; justify-content: center;
+}
+.confidence-circle::before { content: ''; position: absolute; width: 60px; height: 60px; border-radius: 50%; background: var(--agri-surface); }
+.confidence-value { position: relative; z-index: 1; font-size: 14px; font-weight: 700; }
+.confidence-wrapper { display: flex; justify-content: center; }
+.confidence-label { font-size: 12px; color: var(--agri-text-muted); text-align: center; }
+
+/* ── Feature Bars ──────────────────────────────────────────── */
+.feature-bar-wrapper { margin-bottom: 8px; }
+.feature-bar-label { font-size: 13px; font-weight: 500; }
+.feature-bar-bg { height: 8px; background: var(--agri-surface-alt); border-radius: 4px; overflow: hidden; }
+.feature-bar-fill { height: 100%; background: var(--agri-primary); border-radius: 4px; transition: width 0.6s ease; }
+
+/* ── Soil / Fertilizer ────────────────────────────────────── */
+.soil-badges { display: flex; flex-direction: column; gap: 6px; }
+.soil-badge-item { padding: 8px 12px; border-radius: 4px; }
+.soil-badge-item.status-low { border-left: 3px solid var(--agri-danger); background: var(--agri-danger-bg); }
+.soil-badge-item.status-medium { border-left: 3px solid var(--agri-primary); background: var(--agri-success-bg); }
+.soil-badge-item.status-high { border-left: 3px solid var(--agri-warning); background: var(--agri-warning-bg); }
+.nutrient-status-card { padding: 16px; border-radius: var(--agri-radius-sm); background: var(--agri-surface); border: 1px solid var(--agri-border); }
+.nutrient-status-card.status-low { border-top: 3px solid #EF4444; }
+.nutrient-status-card.status-medium { border-top: 3px solid #10B981; }
+.nutrient-status-card.status-high { border-top: 3px solid #F59E0B; }
+.status-indicator { font-weight: 600; font-size: 14px; }
+.status-indicator.low { color: var(--agri-danger); }
+.status-indicator.medium, .status-indicator.optimal { color: var(--agri-success); }
+.status-indicator.high { color: var(--agri-warning); }
+.display-health { font-size: 24px; font-weight: 700; text-align: center; padding: 16px; }
+.display-health.good { color: var(--agri-success); }
+.display-health.fair { color: var(--agri-warning); }
+.display-health.poor { color: var(--agri-danger); }
+.recommendation-list { list-style: none; padding: 0; }
+.recommendation-list li { padding: 8px 0; border-bottom: 1px solid var(--agri-border); font-size: 13px; }
+.fertilizer-card { background: var(--agri-surface); border: 1px solid var(--agri-border); border-radius: var(--agri-radius); padding: 24px; }
+.fertilizer-rec-item { padding: 12px; background: var(--agri-surface-alt); border-radius: var(--agri-radius-sm); margin-bottom: 8px; }
+
+/* ── Prediction Results (crop recommendation) ─────────────── */
+.results-container { }
+.primary-result-card { text-align: center; }
+.result-title { font-size: 13px; color: var(--agri-text-muted); }
+.predicted-crop-display { margin: 8px 0; }
+.crop-name { font-size: 28px; font-weight: 700; color: var(--agri-primary); }
+.model-info { font-size: 12px; color: var(--agri-text-muted); }
+.top-predictions-list { list-style: none; padding: 0; }
+.feature-importance-container { }
+.sample-data-actions { }
+.sample-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
+.sample-btn { font-size: 12px !important; padding: 4px 10px !important; }
+
+/* ── Layout: Sidebar-Main (Sticky Balanced Split) ───────────── */
+.layout-sidebar-main {
+    grid-template-columns: 360px minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+}
+.layout-sidebar-main > .sidebar {
+    min-width: 0;
+}
+.layout-sidebar-main > .main-content-area {
+    min-width: 0;
+}
+@media (min-width: 1025px) {
+    .layout-sidebar-main > .sidebar {
+        position: sticky;
+        top: 24px;
+        max-height: calc(100vh - 48px);
+        overflow-y: auto;
+        scrollbar-width: thin;
+        scrollbar-color: var(--agri-border-strong) transparent;
+    }
+}
+@media (max-width: 1024px) {
+    .layout-sidebar-main {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ── Filters ──────────────────────────────────────────────── */
+.filter-bar { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+.filter-select { padding: 8px 12px; border: 1px solid var(--agri-border); border-radius: var(--agri-radius-sm); font-size: 13px; background: var(--agri-surface); }
+
+/* ── Reports ──────────────────────────────────────────────── */
+.report-container { max-width: 900px; margin: 0 auto; }
+.report-header { text-align: center; margin-bottom: 32px; padding-bottom: 16px; border-bottom: 2px solid var(--agri-border); }
+.report-section { margin-bottom: 24px; }
+.report-section-title { font-size: 16px; font-weight: 600; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--agri-border); }
+
+/* ── Alerts ────────────────────────────────────────────────── */
+.alert { display: flex; align-items: flex-start; gap: 10px; padding: 14px 18px; border-radius: 10px; font-size: 13px; margin-bottom: 12px; border-left: 4px solid; }
+.alert-danger { background: var(--agri-danger-bg); border-color: var(--agri-danger); color: var(--agri-danger); }
+.alert-warning { background: var(--agri-warning-bg); border-color: var(--agri-warning); color: var(--agri-warning); }
+.alert-success { background: var(--agri-success-bg); border-color: var(--agri-success); color: var(--agri-success); }
+.alert-info { background: var(--agri-info-bg); border-color: var(--agri-info); color: var(--agri-info); }
+
+/* ── Toast Notifications ──────────────────────────────────── */
+.toast-container { position: fixed; top: 24px; right: 24px; z-index: 3000; display: flex; flex-direction: column; gap: 8px; }
+.toast {
+    padding: 14px 20px; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    font-size: 13px; font-weight: 500; min-width: 260px; animation: slideIn 0.3s ease;
+    color: var(--agri-text-inverse);
+}
+.toast-success { background: #059669; }
+.toast-error, .toast-danger { background: #DC2626; }
+.toast-warning { background: #D97706; }
+.toast-info { background: #2563EB; }
+
+/* ── Priority Indicators ──────────────────────────────────── */
+.priority-low { border-left: 3px solid #10B981; }
+.priority-medium { border-left: 3px solid #F59E0B; }
+.priority-high { border-left: 3px solid #EF4444; }
+
+/* ── Hero / Banner ────────────────────────────────────────── */
+.hero-banner { padding: 32px; border-radius: 16px; background: linear-gradient(135deg, var(--agri-primary) 0%, var(--agri-primary-dark) 100%); color: var(--agri-text-inverse); }
+
+/* ── Utility ──────────────────────────────────────────────── */
+.text-primary { color: var(--agri-primary) !important; }
+.text-secondary { color: var(--agri-text-secondary) !important; }
+.text-muted { color: var(--agri-text-muted) !important; }
+.text-success { color: var(--agri-success) !important; }
+.text-warning { color: var(--agri-warning) !important; }
+.text-danger { color: var(--agri-danger) !important; }
+.font-bold { font-weight: 700 !important; }
+.font-semibold { font-weight: 600 !important; }
+.text-center { text-align: center !important; }
+.text-right { text-align: right !important; }
+.mb-1 { margin-bottom: 4px !important; } .mb-2 { margin-bottom: 8px !important; } .mb-3 { margin-bottom: 16px !important; } .mb-4 { margin-bottom: 24px !important; } .mb-5 { margin-bottom: 32px !important; }
+.mt-1 { margin-top: 4px !important; } .mt-2 { margin-top: 8px !important; } .mt-3 { margin-top: 16px !important; } .mt-4 { margin-top: 24px !important; } .mt-5 { margin-top: 32px !important; }
+.hidden { display: none !important; }
+.flex { display: flex; } .flex-between { justify-content: space-between; } .flex-center { justify-content: center; } .items-center { align-items: center; }
+.gap-1 { gap: 4px; } .gap-2 { gap: 8px; } .gap-3 { gap: 16px; } .gap-4 { gap: 24px; }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.small { font-size: 12px; }
+
+/* ── Loading ──────────────────────────────────────────────── */
+.spinner { width: 16px; height: 16px; border: 2px solid rgba(255,255,255,0.3); border-top-color: #fff; border-radius: 50%; animation: spin 0.6s linear infinite; display: inline-block; }
+.loading-overlay { position: absolute; inset: 0; background: rgba(255,255,255,0.8); display: flex; align-items: center; justify-content: center; border-radius: var(--agri-radius); }
+
+/* ── Mobile Toggle ────────────────────────────────────────── */
+.mobile-toggle {
+    display: none; position: fixed; top: 14px; left: 14px; z-index: 1001;
+    width: 40px; height: 40px; border-radius: var(--agri-radius-sm);
+    background: var(--agri-primary); color: var(--agri-text-inverse);
+    border: none; font-size: 18px; cursor: pointer; align-items: center; justify-content: center;
+}
+
+/* ── Animations ───────────────────────────────────────────── */
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes slideIn { from { opacity: 0; transform: translateX(60px); } to { opacity: 1; transform: translateX(0); } }
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 1024px) {
+    .kanban-column { flex: 0 0 240px; }
+    .grid-4 { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+}
+
+@media (max-width: 768px) {
+    .app-sidebar { transform: translateX(-100%); transition: transform 0.3s ease; }
+    .app-sidebar.open { transform: translateX(0); }
+    .mobile-toggle { display: flex; }
+    .main-content { margin-left: 0; padding: 20px 16px; padding-top: 64px; }
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    .layout-sidebar-main { grid-template-columns: 1fr; }
+    .kanban-board { flex-direction: column; }
+    .kanban-column { flex: auto; width: 100%; }
+    .form-row { flex-direction: column; gap: 0; }
+    .calendar-day { min-height: 60px; padding: 4px; }
+    .calendar-event { font-size: 10px; }
+    .page-title { font-size: 20px; }
+}
+
+/* ── Print ─────────────────────────────────────────────────── */
+@media print {
+    .app-sidebar, .mobile-toggle, .btn, .toast-container, .filter-bar, .modal-overlay { display: none !important; }
+    .main-content { margin-left: 0; padding: 0; background: white; }
+    .card { box-shadow: none; border: 1px solid #ddd; break-inside: avoid; }
+    body { font-size: 12px; }
+}
+
+/* ============================================================
+   Phase 3 & 4 Additions — Badges, Themes, Upload, Weather, Mandi
+   ============================================================ */
+
+/* ── Dark Theme ───────────────────────────────────────────── */
+[data-theme="dark"] {
+    --agri-canvas: #0B140F;
+    --agri-surface: #132119;
+    --agri-surface-alt: #182A20;
+    --agri-border: #233A2C;
+    --agri-border-strong: #2F4D3B;
+    --agri-text: #EDF5F0;
+    --agri-text-secondary: #A6BBAE;
+    --agri-text-muted: #7B9485;
+    --agri-success-bg: #064E3B; --agri-success: #6EE7B7;
+    --agri-warning-bg: #78350F; --agri-warning: #FDE68A;
+    --agri-danger-bg: #7F1D1D; --agri-danger: #FCA5A5;
+    --agri-info-bg: #0C4A6E; --agri-info: #7DD3FC;
+    --agri-shadow: 0 2px 8px rgba(0,0,0,0.35);
+    --agri-shadow-hover: 0 6px 16px rgba(0,0,0,0.45);
+}
+[data-theme="dark"] input,
+[data-theme="dark"] select,
+[data-theme="dark"] textarea {
+    background: var(--agri-surface-alt);
+    color: var(--agri-text);
+    border-color: var(--agri-border);
+}
+[data-theme="dark"] .data-table th {
+    background: var(--agri-surface-alt);
+    color: var(--agri-text-secondary);
+}
+
+/* ── Sidebar Footer Controls ──────────────────────────────── */
+.sidebar-controls {
+    padding: 12px 14px 16px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+.control-row {
+    display: flex;
+    gap: 8px;
+}
+.sidebar-ctrl-btn {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 10px;
+    background: rgba(255,255,255,0.06);
+    color: rgba(255,255,255,0.8);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: var(--agri-radius-sm);
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+.sidebar-ctrl-btn:hover {
+    background: rgba(34,197,94,0.16);
+    color: #fff;
+    border-color: rgba(34,197,94,0.35);
+}
+
+/* ── Source Attribution Badges ────────────────────────────── */
+.source-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+.source-ml { background: #DBEAFE; color: #1E40AF; }
+.source-dl { background: #EDE9FE; color: #5B21B6; }
+.source-rule { background: var(--agri-success-bg); color: var(--agri-success); }
+.source-external { background: var(--agri-info-bg); color: var(--agri-info); }
+.source-sample { background: var(--agri-warning-bg); color: var(--agri-warning); }
+
+/* ── Upload Zone (Disease Detection) ──────────────────────── */
+.upload-zone {
+    border: 2px dashed var(--agri-border-strong);
+    border-radius: var(--agri-radius);
+    padding: 28px 16px;
+    text-align: center;
+    cursor: pointer;
+    background: var(--agri-surface-alt);
+    transition: border-color 0.2s, background 0.2s;
+}
+.upload-zone:hover, .upload-zone.drag-over {
+    border-color: var(--agri-primary);
+    background: rgba(26,107,60,0.05);
+}
+.upload-icon {
+    font-size: 36px;
+    color: var(--agri-primary);
+    margin-bottom: 10px;
+}
+.leaf-preview-img {
+    max-height: 220px;
+    margin: 0 auto;
+    border-radius: var(--agri-radius-sm);
+    object-fit: contain;
+}
+.disease-result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.confidence-pill {
+    text-align: center;
+    padding: 12px 20px;
+    background: var(--agri-surface-alt);
+    border: 1px solid var(--agri-border);
+    border-radius: var(--agri-radius);
+}
+.confidence-big {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--agri-primary);
+    line-height: 1.1;
+}
+.bullet-list li {
+    padding: 5px 0 5px 14px;
+    position: relative;
+    color: var(--agri-text-secondary);
+}
+.bullet-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--agri-primary);
+    font-weight: 700;
+}
+
+/* ── Weather & Forecast ───────────────────────────────────── */
+.weather-filter-bar {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+}
+.forecast-day-card {
+    background: var(--agri-surface-alt);
+    border: 1px solid var(--agri-border);
+    border-radius: var(--agri-radius-sm);
+    padding: 14px 12px;
+    text-align: center;
+}
+.advisory-card {
+    border-left: 4px solid var(--agri-info);
+    background: var(--agri-surface-alt);
+    padding: 14px;
+    border-radius: var(--agri-radius-sm);
+}
+.advisory-card.severity-high { border-left-color: var(--agri-danger); }
+.advisory-card.severity-medium { border-left-color: var(--agri-warning); }
+.advisory-card.severity-low { border-left-color: var(--agri-info); }
+
+/* ── Mandi Trend Bars ─────────────────────────────────────── */
+.trend-bars-container {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    height: 160px;
+    padding: 12px 4px 4px;
+    overflow-x: auto;
+    border-bottom: 1px solid var(--agri-border);
+}
+.trend-bar-col {
+    flex: 1;
+    min-width: 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    justify-content: flex-end;
+}
+.trend-bar-fill {
+    width: 100%;
+    max-width: 34px;
+    background: var(--agri-primary);
+    border-radius: 4px 4px 0 0;
+    transition: height 0.3s;
+}
+.trend-bar-label {
+    font-size: 10px;
+    color: var(--agri-text-muted);
+    margin-top: 4px;
+    white-space: nowrap;
+}
+
+/* ── Scheme Cards ─────────────────────────────────────────── */
+.scheme-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.elig-item {
+    padding: 10px 12px;
+    border-radius: var(--agri-radius-sm);
+    border: 1px solid var(--agri-border);
+    margin-bottom: 8px;
+    background: var(--agri-surface-alt);
+}
+.elig-item.eligible { border-left: 4px solid var(--agri-success); }
+.elig-item.not-eligible { border-left: 4px solid var(--agri-danger); }
+
+/* ── Grad-CAM Interactive Viewer & What-If Simulator ──────── */
+.gradcam-viewer-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gradcam-stage {
+    position: relative;
+    width: 100%;
+    max-width: 340px;
+    aspect-ratio: 1 / 1;
+    border-radius: var(--agri-radius-sm);
+    overflow: hidden;
+    border: 1px solid var(--agri-border);
+    background: #0f1d15;
+}
+.gradcam-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.gradcam-overlay {
+    transition: opacity 0.12s ease;
+    mix-blend-mode: screen;
+}
+.gradcam-controls {
+    width: 100%;
+    max-width: 480px;
+}
+.sim-live-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    background: var(--agri-surface-alt);
+    border: 1px solid var(--agri-border);
+    border-left: 4px solid var(--agri-primary);
+    border-radius: var(--agri-radius-sm);
+}
+.sim-slider-group input[type="range"] {
+    width: 100%;
+    accent-color: var(--agri-primary);
+    cursor: pointer;
+}
+
+/* ── Modern UX: Global Progress Bar, Analysis Stepper & Animations ── */
+.global-progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 0%;
+    z-index: 9999;
+    background: linear-gradient(90deg, var(--agri-primary), var(--agri-primary-light), #38BDF8);
+    box-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
+    opacity: 0;
+    transition: width 0.25s ease, opacity 0.25s ease;
+    pointer-events: none;
+}
+.global-progress-bar.active {
+    opacity: 1;
+}
+
+.analysis-loader-card {
+    background: var(--agri-surface);
+    border: 1px solid var(--agri-border);
+    border-radius: var(--agri-radius);
+    padding: 36px 28px;
+    box-shadow: var(--agri-shadow);
+    text-align: center;
+    animation: fadeSlideUp 0.22s ease;
+}
+.loader-bar-track {
+    width: 100%;
+    max-width: 440px;
+    height: 8px;
+    background: var(--agri-surface-alt);
+    border: 1px solid var(--agri-border);
+    border-radius: 9999px;
+    margin: 18px auto 16px;
+    overflow: hidden;
+}
+.loader-bar-fill {
+    height: 100%;
+    width: 15%;
+    border-radius: 9999px;
+    background: linear-gradient(90deg, var(--agri-primary), var(--agri-primary-light));
+    transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.loader-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 380px;
+    margin: 16px auto 0;
+    text-align: left;
+}
+.loader-step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--agri-text-muted);
+    padding: 6px 10px;
+    border-radius: var(--agri-radius-sm);
+    transition: all 0.2s ease;
+}
+.loader-step.active {
+    color: var(--agri-text);
+    font-weight: 600;
+    background: var(--agri-surface-alt);
+}
+.loader-step.done {
+    color: var(--agri-success);
+}
+
+.results-container, .tab-pane.active, #weatherResultsSection, #integratedResultsSection {
+    animation: fadeSlideUp 0.28s ease;
+}
+
+@keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+[data-theme="dark"] .badge-neutral,
+[data-theme="dark"] .badge-secondary {
+    background: #233A2C;
+    color: #D1E7DA;
+}
+[data-theme="dark"] .card {
+    border-color: var(--agri-border);
+}
+[data-theme="dark"] .field-card-footer,
+[data-theme="dark"] .modal-header,
+[data-theme="dark"] .modal-footer {
+    border-color: var(--agri-border) !important;
+}
+[data-theme="dark"] [style*="background:#f8faf9"] {
+    background: var(--agri-surface-alt) !important;
+}
+[data-theme="dark"] [style*="border-bottom:1px solid #eee"],
+[data-theme="dark"] [style*="border-bottom:1px solid #f0f0f0"] {
+    border-bottom-color: var(--agri-border) !important;
+}
+
+/* ============================================================
+   Visual Elevation Layer — Flagship AgTech SaaS Aesthetics
+   ============================================================ */
+
+/* Subtle ambient canvas glow */
+.main-content {
+    background:
+        radial-gradient(ellipse 80% 50% at 85% -10%, rgba(34, 197, 94, 0.08), transparent 60%),
+        radial-gradient(ellipse 50% 40% at 10% 100%, rgba(26, 107, 60, 0.04), transparent 55%),
+        var(--agri-canvas);
+}
+[data-theme="dark"] .main-content {
+    background:
+        radial-gradient(ellipse 80% 50% at 85% -10%, rgba(34, 197, 94, 0.09), transparent 60%),
+        radial-gradient(ellipse 50% 40% at 10% 100%, rgba(16, 185, 129, 0.05), transparent 55%),
+        var(--agri-canvas);
+}
+
+/* Bespoke Sidebar & Brand Emblem */
+.app-sidebar {
+    background: linear-gradient(180deg, #09140E 0%, #0E1F16 55%, #0B1911 100%);
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.14);
+}
+.sidebar-brand {
+    padding: 18px 20px;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.02);
+}
+.brand-emblem {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #22C55E 0%, #15803D 100%);
+    box-shadow: 0 4px 14px rgba(34, 197, 94, 0.35), inset 0 1px 0 rgba(255,255,255,0.25);
+    flex-shrink: 0;
+}
+.brand-emblem i {
+    color: #fff !important;
+    font-size: 17px !important;
+}
+.brand-copy {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+.brand-name {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #fff;
+}
+.brand-tag {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    color: rgba(167, 243, 208, 0.65);
+    margin-top: 2px;
+}
+
+.nav-item {
+    position: relative;
+    padding: 9px 12px;
+    margin-bottom: 2px;
+    border: 1px solid transparent;
+}
+.nav-item:hover {
+    transform: translateX(2px);
+    background: rgba(255, 255, 255, 0.06);
+}
+.nav-item.active {
+    background: linear-gradient(90deg, rgba(34, 197, 94, 0.22) 0%, rgba(34, 197, 94, 0.06) 100%);
+    border-color: rgba(34, 197, 94, 0.22);
+    box-shadow: inset 3px 0 0 #22C55E;
+    color: #86EFAC;
+}
+
+/* Crisp Header Typography */
+.page-header {
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--agri-border);
+    margin-bottom: 24px;
+}
+.page-title {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+.page-subtitle {
+    margin-top: 4px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Elevated Cards & Tactile Hover */
+.card {
+    border-radius: 16px;
+    box-shadow: 0 1px 2px rgba(15, 29, 21, 0.04), 0 6px 20px rgba(15, 29, 21, 0.035);
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.card:hover {
+    box-shadow: 0 4px 12px rgba(15, 29, 21, 0.06), 0 12px 28px rgba(15, 29, 21, 0.05);
+}
+
+/* Vibrant Dashboard Stat Cards */
+.stat-card {
+    position: relative;
+    overflow: hidden;
+    gap: 2px;
+}
+.stat-card::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--agri-primary), var(--agri-primary-light));
+    opacity: 0.85;
+}
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+.stat-card .stat-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, rgba(26, 107, 60, 0.14), rgba(34, 197, 94, 0.08));
+    color: var(--agri-primary);
+    box-shadow: inset 0 0 0 1px rgba(26, 107, 60, 0.12);
+}
+.grid-4 .stat-card:nth-child(2)::after { background: linear-gradient(90deg, #0284C7, #38BDF8); }
+.grid-4 .stat-card:nth-child(2) .stat-icon {
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.15), rgba(56, 189, 248, 0.08));
+    color: #0284C7;
+    box-shadow: inset 0 0 0 1px rgba(2, 132, 199, 0.15);
+}
+.grid-4 .stat-card:nth-child(3)::after { background: linear-gradient(90deg, #D97706, #FBBF24); }
+.grid-4 .stat-card:nth-child(3) .stat-icon {
+    background: linear-gradient(135deg, rgba(217, 119, 6, 0.15), rgba(251, 191, 36, 0.08));
+    color: #D97706;
+    box-shadow: inset 0 0 0 1px rgba(217, 119, 6, 0.15);
+}
+.grid-4 .stat-card:nth-child(4)::after { background: linear-gradient(90deg, #7C3AED, #A78BFA); }
+.grid-4 .stat-card:nth-child(4) .stat-icon {
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.15), rgba(167, 139, 250, 0.08));
+    color: #7C3AED;
+    box-shadow: inset 0 0 0 1px rgba(124, 58, 237, 0.15);
+}
+[data-theme="dark"] .stat-card .stat-icon { color: #6EE7B7; }
+[data-theme="dark"] .grid-4 .stat-card:nth-child(2) .stat-icon { color: #7DD3FC; }
+[data-theme="dark"] .grid-4 .stat-card:nth-child(3) .stat-icon { color: #FCD34D; }
+[data-theme="dark"] .grid-4 .stat-card:nth-child(4) .stat-icon { color: #C4B5FD; }
+
+/* Dashboard Quick Intelligence Launchpad */
+.launchpad-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px;
+}
+.launchpad-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 18px;
+    background: var(--agri-surface);
+    border: 1px solid var(--agri-border);
+    border-radius: 14px;
+    box-shadow: var(--agri-shadow);
+    color: var(--agri-text);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.launchpad-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--agri-shadow-hover);
+    border-color: rgba(34, 197, 94, 0.45);
+    color: var(--agri-text);
+}
+.launchpad-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    color: #fff;
+    flex-shrink: 0;
+}
+.lp-green { background: linear-gradient(135deg, #16A34A, #15803D); box-shadow: 0 4px 12px rgba(22, 163, 74, 0.28); }
+.lp-teal { background: linear-gradient(135deg, #0D9488, #0F766E); box-shadow: 0 4px 12px rgba(13, 148, 136, 0.28); }
+.lp-purple { background: linear-gradient(135deg, #7C3AED, #5B21B6); box-shadow: 0 4px 12px rgba(124, 58, 237, 0.28); }
+.lp-amber { background: linear-gradient(135deg, #D97706, #B45309); box-shadow: 0 4px 12px rgba(217, 119, 6, 0.28); }
+.launchpad-body { flex: 1; min-width: 0; }
+.launchpad-title { font-size: 14px; font-weight: 600; color: var(--agri-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.launchpad-sub { font-size: 12px; color: var(--agri-text-muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.launchpad-arrow { font-size: 13px; color: var(--agri-text-muted); transition: transform 0.2s ease, color 0.2s ease; }
+.launchpad-card:hover .launchpad-arrow { transform: translateX(4px); color: var(--agri-primary); }
+
+/* Tactile Buttons & Micro-Interactions */
+.btn {
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+.btn:active:not(:disabled) { transform: scale(0.98); }
+.btn-primary {
+    background: linear-gradient(135deg, #1A6B3C 0%, #15803D 100%);
+    box-shadow: 0 3px 10px rgba(26, 107, 60, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+.btn-primary:hover {
+    background: linear-gradient(135deg, #15803D 0%, #14532D 100%);
+    box-shadow: 0 6px 16px rgba(26, 107, 60, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transform: translateY(-1px);
+}
+.btn-outline:hover {
+    box-shadow: 0 4px 12px rgba(26, 107, 60, 0.2);
+    transform: translateY(-1px);
+}
+
+/* Modern Segmented Pill Tabs */
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 6px;
+    background: var(--agri-surface-alt);
+    border: 1px solid var(--agri-border);
+    border-radius: 14px;
+    border-bottom: 1px solid var(--agri-border);
+}
+.tab-item {
+    padding: 9px 16px;
+    border-radius: 10px;
+    border-bottom: none;
+    margin-bottom: 0;
+    font-size: 13px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: all 0.18s ease;
+}
+.tab-item:hover {
+    background: rgba(26, 107, 60, 0.06);
+}
+.tab-item.active {
+    background: var(--agri-surface);
+    color: var(--agri-primary);
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(15, 29, 21, 0.08), 0 0 0 1px var(--agri-border);
+}
+[data-theme="dark"] .tab-item.active {
+    color: #6EE7B7;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--agri-border-strong);
+}
+
+/* Polished Empty States */
+.empty-state {
+    background:
+        radial-gradient(circle at center, rgba(34, 197, 94, 0.04) 0%, transparent 70%),
+        var(--agri-surface);
+    border: 1.5px dashed var(--agri-border-strong);
+    padding: 56px 28px;
+}
+.empty-state-icon,
+.empty-state > i {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 16px !important;
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(26, 107, 60, 0.12), rgba(34, 197, 94, 0.06));
+    color: var(--agri-primary) !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px !important;
+    box-shadow: inset 0 0 0 1px rgba(26, 107, 60, 0.12);
+}
+
+/* Hero Prediction Cards & Badges */
+.primary-result-card {
+    background:
+        radial-gradient(ellipse at top right, rgba(34, 197, 94, 0.09), transparent 55%),
+        var(--agri-surface);
+    border-color: rgba(26, 107, 60, 0.22);
+}
+.crop-name {
+    font-size: 32px;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, var(--agri-primary) 0%, #22C55E 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+[data-theme="dark"] .crop-name {
+    background: linear-gradient(135deg, #6EE7B7 0%, #34D399 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.confidence-pill {
+    background: linear-gradient(135deg, var(--agri-surface-alt), rgba(34, 197, 94, 0.06));
+    border-color: rgba(26, 107, 60, 0.2);
+}
+
+/* Upload Zone & Loader Shimmer */
+.upload-zone {
+    border-radius: 14px;
+    background:
+        radial-gradient(circle at top, rgba(34, 197, 94, 0.05), transparent 70%),
+        var(--agri-surface-alt);
+}
+.upload-zone:hover, .upload-zone.drag-over {
+    box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.12);
+}
+.loader-bar-fill {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(90deg, var(--agri-primary), #22C55E, #38BDF8);
+    background-size: 200% 100%;
+    animation: progressShimmer 1.6s linear infinite;
+}
+@keyframes progressShimmer {
+    0%   { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+.sim-live-banner {
+    background: linear-gradient(135deg, rgba(26, 107, 60, 0.08) 0%, rgba(34, 197, 94, 0.04) 100%);
+    border-radius: 12px;
+}
+
+/* Refined Table Rows */
+.table-responsive {
+    border-radius: 14px;
+    box-shadow: var(--agri-shadow);
+    background: var(--agri-surface);
+}
+.data-table th {
+    padding: 13px 16px;
+    font-size: 11px;
+    letter-spacing: 0.7px;
+}
+.data-table tr {
+    transition: background-color 0.12s ease;
+}
+.tabs + .tab-pane, .tabs ~ .tab-pane {
+    margin-top: 16px;
+}

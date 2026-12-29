@@ -1,0 +1,53 @@
+# Soil Health, pH Correction, and Integrated Nutrient Management Reference
+Source Classification: AgriSense Curated Technical Reference (Aligned with ICAR Nutrient Threshold Principles and FAO Integrated Nutrient Management Concepts)
+Category: Soil Health & Fertilizer Nutrition
+
+## Page 1: Interpreting Soil NPK Status and Soil Health Card Testing
+
+Soil health determines nutrient availability, root vigor, microbial activity, and long-term crop yield stability. Under standard Indian soil testing frameworks (such as Soil Health Card protocols), laboratory testing measures available Nitrogen (N), Phosphorus (P), Potassium (K), Soil pH, Electrical Conductivity (EC), Organic Carbon (OC), and secondary/micronutrients (Sulphur, Zinc, Boron, Iron).
+
+### General Nutrient Interpretation Thresholds (Reference Scale in AgriSense)
+- Available Nitrogen (N): Low (< 40 kg/ha on normalized agronomic test scale / < 280 kg/ha alkaline KMnO4 lab scale), Medium (moderate availability requiring maintenance), High (reduce excessive urea application). Note: Farmers must rely on certified soil testing laboratories for exact field-specific fertilizer dosage prescriptions rather than generic estimates.
+- Available Phosphorus (P): Essential for root establishment, seedling vigor, ATP energy transfer, flowering, and grain maturity. Low soil P limits early root growth even when nitrogen is adequate.
+- Available Potassium (K): Regulates stomatal opening, water balance, enzyme activation, stalk strength, and disease/drought resilience.
+
+### Representative Soil Sampling Precautions
+Before sowing seasonal crops, collect composite soil samples in a clean bucket from 8–10 zigzag points per uniform field plot at 15–20 cm plough depth (30–45 cm for orchards), avoiding freshly fertilized bands, compost heaps, waterlogged channels, and field bunds. Mix thoroughly, shade-dry, and submit ~500 g to an accredited Soil Testing Laboratory or Village Level Soil Testing Lab (VLSTL).
+
+## Page 2: Managing Nitrogen Deficiency in Wheat and Other Cereal Crops
+
+Nitrogen is the primary driver of vegetative canopy growth, chlorophyll synthesis, tiller initiation, and protein grain filling in cereals like wheat, rice, and maize.
+
+### Recognizing Nitrogen Deficiency in Wheat
+- Pale yellowish-green chlorosis beginning uniformly on older, lower leaves first because nitrogen is mobile within the plant and translocates toward younger developing shoots.
+- Stunted plant height, reduced tillering, thin weak stems, and premature leaf senescence leading to lower earhead size and reduced grain count.
+
+### Practical Nitrogen Management Practices in Wheat
+1. Split Application Strategy: Avoid applying the entire seasonal nitrogen dose at sowing, as basal-only nitrogen is easily lost via nitrate leaching, ammonia volatilization, or denitrification during early irrigation. Apply approximately one-third to one-half at basal sowing (along with required P and K), and top-dress remaining splits around critical physiological stages — Crown Root Initiation (CRI, ~20–25 days after sowing) and active tillering / jointing (~40–45 days after sowing).
+2. Timing with Irrigation: Broadcast top-dressed nitrogen fertilizer (such as urea) slightly before or immediately after light irrigation on moist soil, never onto flooded standing water or bone-dry parched soil under strong midday heat.
+3. Integrated Nutrient Management (INM): Supplement chemical fertilizers with well-decomposed Farmyard Manure (FYM), vermicompost, green manuring (dhaincha/sunhemp), or Azotobacter/Azospirillum biofertilizers to increase soil organic carbon and slow-release nitrogen retention.
+4. Leaf Color Chart (LCC) / Optical Monitoring: Monitor leaf greenness mid-season to adjust supplemental top-dressing only when needed, avoiding excessive vegetative lodging and aphid attraction.
+5. Safety Precaution: AgriSense does not prescribe custom kg/acre dosages without certified lab soil test reports; always verify exact dose recommendations from your Soil Health Card or district agriculture officer.
+
+## Page 3: Managing Acidic Agricultural Soils (pH < 6.5) and Alkaline Soils (pH > 7.5)
+
+Soil pH directly governs nutrient solubility and microbial nitrogen fixation. Most field crops perform best in a near-neutral pH window between 6.0 and 7.5 (while tea and coffee prefer slightly acidic soils around pH 5.0–6.2).
+
+### Managing Acidic Agricultural Soils (Low pH < 6.0–6.5)
+- Agronomic Problems in Acidic Soils: Excess solubility of Aluminum (Al3+), Iron (Fe), and Manganese (Mn) can cause root toxicity, while Phosphorus becomes locked up ("fixed") as insoluble iron/aluminum phosphates. Calcium, Magnesium, Molybdenum, and beneficial Rhizobium nitrogen-fixing bacteria decline sharply. Acidic soils are especially widespread in high-rainfall regions and Himalayan hill tracts (such as Uttarakhand hills, Northeast India, and coastal laterites).
+- Recommended Soil Acidity Management Practices:
+  1. Agricultural Liming: Apply finely ground agricultural limestone (calcium carbonate, CaCO3), dolomitic limestone (CaCO3·MgCO3 — also supplies magnesium), or slaked lime uniformly into the root-zone plough layer 2–4 weeks prior to sowing so moisture activates neutralization. Never exceed recommended lime rates calculated via soil buffer-pH testing, as over-liming can induce micronutrient (Zinc/Boron/Iron) deficiencies.
+  2. Organic Matter Buffering: Incorporate well-rotted FYM, compost, or green leaf manure regularly; humic substances chelate toxic free aluminum ions and buffer rapid pH swings.
+  3. Rock Phosphate & Banded Phosphorus: Apply phosphorus fertilizers in localized bands or combine with organic manure to minimize fixation, and select acid-tolerant crop cultivars (finger millet/mandua, buckwheat, potato, upland rice, tea) on moderately acidic terraces.
+
+### Managing Alkaline and Sodic Soils (High pH > 7.8–8.5)
+- Agronomic Problems: High pH reduces availability of Phosphorus, Iron, Zinc, Manganese, and Boron, frequently causing interveinal iron chlorosis on young leaves. High exchangeable sodium disperses clay aggregates, forming hard surface crusts and poor water infiltration.
+- Management Practices: Apply agricultural gypsum (calcium sulphate) where lab tests indicate sodicity (high ESP) followed by controlled leaching with good-quality drainage water; incorporate abundant organic compost, pressmud, or green manure (Sesbania aculeata) which releases organic acids during decomposition; prefer ammonium-based nitrogen sources and foliar micronutrient sprays (Zinc Sulphate / Ferrous Sulphate) as advised by soil specialists.
+
+## Page 4: Balanced Crop-Specific Nutrient Considerations
+
+- Rice (Oryza sativa): Benefits from split nitrogen application (basal, active tillering, panicle initiation) and zinc sulphate supplementation where khaira deficiency appears in submerged soils; potassium improves grain filling and lodging resistance.
+- Wheat (Triticum aestivum): Requires phosphorus placement near the seed at sowing for deep seminal root vigor and split nitrogen synchronized with CRI irrigation.
+- Tomato & Potato (Horticultural High-Demand Crops): Require elevated Potassium for fruit firmness, lycopene/starch accumulation, and disease resilience, alongside Calcium to reduce blossom-end rot in tomato and balanced nitrogen to avoid excessive hollow heart or blight-prone lush canopy in potato.
+- Pulses (Chickpea, Lentil, Blackgram, Mungbean, Pigeonpea): Fix atmospheric nitrogen symbiotically via Rhizobium nodules; therefore heavy nitrogen fertilization suppresses nodulation. Focus instead on seed inoculation with crop-specific Rhizobium + PSB culture, adequate Phosphorus, and Sulphur.
+- Sustainable Fertility Rule: Combine chemical fertilizers with organic carbon sources (FYM/compost/crop residue retention) so long-term soil structure, water-holding capacity, and earthworm biodiversity remain intact.

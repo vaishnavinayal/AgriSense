@@ -1,0 +1,219 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container section-padding">
+    <div class="page-header" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+        <h1 class="page-title" data-i18n="calendar.title">Calendar</h1>
+        <div style="display:flex;gap:8px;align-items:center">
+            <button class="btn btn-secondary btn-sm" onclick="navigateMonth(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+            <span id="calendarTitle" style="font-size:16px;font-weight:600;min-width:160px;text-align:center"></span>
+            <button class="btn btn-secondary btn-sm" onclick="navigateMonth(1)"><i class="fa-solid fa-chevron-right"></i></button>
+            <button class="btn btn-outline btn-sm" onclick="goToToday()" style="margin-left:8px" data-i18n="calendar.today">Today</button>
+        </div>
+    </div>
+
+    <!-- Filters -->
+    <div class="filter-bar" style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px">
+        <select class="form-select" id="calFilterField" onchange="renderCalendar()" style="width:auto;min-width:160px">
+            <option value="" data-i18n="calendar.all_fields">All Fields</option>
+            {% for f in fields %}
+            <option value="{{ f.id }}">{{ f.name }}</option>
+            {% endfor %}
+        </select>
+        <select class="form-select" id="calFilterType" onchange="renderCalendar()" style="width:auto;min-width:160px">
+            <option value="" data-i18n="calendar.all_types">All Types</option>
+            <option>Planting</option><option>Irrigation</option><option>Fertilization</option>
+            <option>Spraying</option><option>Soil Sampling</option><option>Field Scouting</option>
+            <option>Harvest</option><option>Maintenance</option><option>Other</option>
+        </select>
+        <select class="form-select" id="calFilterStatus" onchange="renderCalendar()" style="width:auto;min-width:140px">
+            <option value="" data-i18n="calendar.all_statuses">All Statuses</option>
+            <option>Planned</option><option>In Progress</option><option>Completed</option><option>Overdue</option>
+        </select>
+    </div>
+
+    <!-- Calendar Grid -->
+    <div class="card" style="padding:0;overflow:hidden">
+        <div class="calendar-grid" id="calendarGrid">
+            <div class="calendar-day-header" data-i18n="calendar.mon">Mon</div>
+            <div class="calendar-day-header" data-i18n="calendar.tue">Tue</div>
+            <div class="calendar-day-header" data-i18n="calendar.wed">Wed</div>
+            <div class="calendar-day-header" data-i18n="calendar.thu">Thu</div>
+            <div class="calendar-day-header" data-i18n="calendar.fri">Fri</div>
+            <div class="calendar-day-header" data-i18n="calendar.sat">Sat</div>
+            <div class="calendar-day-header" data-i18n="calendar.sun">Sun</div>
+        </div>
+    </div>
+
+    <!-- Upcoming Operations List -->
+    <div class="card" style="margin-top:24px">
+        <div class="card-header"><h3 class="card-title" data-i18n="calendar.ops_this_month">Operations This Month</h3></div>
+        <div id="monthOpsList">
+            <p class="text-muted">Loading...</p>
+        </div>
+    </div>
+</div>
+
+<!-- Operation Detail Modal -->
+<div class="modal-overlay" id="opDetailModal" style="display:none">
+    <div class="modal" style="max-width:480px">
+        <div class="modal-header">
+            <h3 class="modal-title" id="opDetailTitle">Operation</h3>
+            <button class="modal-close" onclick="document.getElementById('opDetailModal').style.display='none'">&times;</button>
+        </div>
+        <div class="modal-body" id="opDetailBody"></div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let calMonth, calYear, calOps = [];
+const MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+document.addEventListener('DOMContentLoaded', function() {
+    const now = new Date();
+    calMonth = now.getMonth();
+    calYear = now.getFullYear();
+    renderCalendar();
+});
+
+function goToToday() {
+    const now = new Date();
+    calMonth = now.getMonth();
+    calYear = now.getFullYear();
+    renderCalendar();
+}
+
+function navigateMonth(delta) {
+    calMonth += delta;
+    if (calMonth < 0) { calMonth = 11; calYear--; }
+    if (calMonth > 11) { calMonth = 0; calYear++; }
+    renderCalendar();
+}
+
+function getEventColor(type) {
+    const colors = {
+        'Planting': '#D1FAE5', 'Irrigation': '#DBEAFE', 'Fertilization': '#FEF3C7',
+        'Spraying': '#FCE7F3', 'Harvest': '#FDE68A', 'Soil Sampling': '#E0E7FF',
+        'Field Scouting': '#D5F5F6', 'Maintenance': '#F3F4F6', 'Other': '#F3F4F6'
+    };
+    return colors[type] || '#F3F4F6';
+}
+
+function getEventTextColor(type) {
+    const colors = {
+        'Planting': '#065F46', 'Irrigation': '#1E40AF', 'Fertilization': '#92400E',
+        'Spraying': '#9D174D', 'Harvest': '#78350F', 'Soil Sampling': '#3730A3',
+        'Field Scouting': '#0E7490', 'Maintenance': '#374151', 'Other': '#374151'
+    };
+    return colors[type] || '#374151';
+}
+
+async function renderCalendar() {
+    document.getElementById('calendarTitle').textContent = MONTH_NAMES[calMonth] + ' ' + calYear;
+
+    // Fetch operations
+    let url = '/api/operations?limit=500';
+    const ff = document.getElementById('calFilterField').value;
+    const ft = document.getElementById('calFilterType').value;
+    const fs = document.getElementById('calFilterStatus').value;
+    if (ff) url += '&field_id=' + ff;
+    if (ft) url += '&type=' + ft;
+    if (fs) url += '&status=' + fs;
+
+    try {
+        const res = await fetch(url);
+        const data = await res.json();
+        calOps = data.operations || [];
+    } catch(e) { calOps = []; }
+
+    // Build calendar days
+    const grid = document.getElementById('calendarGrid');
+    // Remove old day cells (keep headers)
+    while (grid.children.length > 7) grid.removeChild(grid.lastChild);
+
+    const firstDay = new Date(calYear, calMonth, 1);
+    const lastDay = new Date(calYear, calMonth + 1, 0);
+    let startDow = firstDay.getDay(); // 0=Sun
+    startDow = startDow === 0 ? 6 : startDow - 1; // Convert to Mon=0
+
+    const today = new Date();
+    const todayStr = today.toISOString().slice(0,10);
+
+    // Previous month fill
+    const prevLast = new Date(calYear, calMonth, 0).getDate();
+    for (let i = startDow - 1; i >= 0; i--) {
+        const cell = document.createElement('div');
+        cell.className = 'calendar-day other-month';
+        cell.innerHTML = '<div class="calendar-date">' + (prevLast - i) + '</div>';
+        grid.appendChild(cell);
+    }
+
+    // Current month days
+    for (let d = 1; d <= lastDay.getDate(); d++) {
+        const dateStr = calYear + '-' + String(calMonth+1).padStart(2,'0') + '-' + String(d).padStart(2,'0');
+        const cell = document.createElement('div');
+        cell.className = 'calendar-day' + (dateStr === todayStr ? ' today' : '');
+        let html = '<div class="calendar-date">' + d + '</div>';
+
+        const dayOps = calOps.filter(op => op.planned_date && op.planned_date.startsWith(dateStr));
+        dayOps.slice(0,3).forEach(op => {
+            html += '<div class="calendar-event" style="background:'+getEventColor(op.operation_type)+';color:'+getEventTextColor(op.operation_type)+'" onclick="showOpDetail('+op.id+')" title="'+op.title+'">' + op.title.substring(0,18) + '</div>';
+        });
+        if (dayOps.length > 3) html += '<div style="font-size:10px;color:var(--agri-text-muted)">+' + (dayOps.length-3) + ' more</div>';
+
+        cell.innerHTML = html;
+        grid.appendChild(cell);
+    }
+
+    // Next month fill
+    const totalCells = grid.children.length - 7;
+    const remaining = totalCells % 7 === 0 ? 0 : 7 - (totalCells % 7);
+    for (let i = 1; i <= remaining; i++) {
+        const cell = document.createElement('div');
+        cell.className = 'calendar-day other-month';
+        cell.innerHTML = '<div class="calendar-date">' + i + '</div>';
+        grid.appendChild(cell);
+    }
+
+    // Month operations list
+    const monthOps = calOps.filter(op => {
+        if (!op.planned_date) return false;
+        const d = new Date(op.planned_date);
+        return d.getMonth() === calMonth && d.getFullYear() === calYear;
+    });
+    const listEl = document.getElementById('monthOpsList');
+    if (monthOps.length === 0) {
+        listEl.innerHTML = '<p class="text-muted" style="padding:8px 0">No operations scheduled this month.</p>';
+    } else {
+        listEl.innerHTML = monthOps.map(op => `
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--agri-border,#E2E8E5)">
+                <span class="status-dot ${op.status.toLowerCase().replace(' ','-')}"></span>
+                <div style="flex:1">
+                    <div class="font-semibold" style="font-size:13px">${op.title}</div>
+                    <div class="text-muted" style="font-size:12px">${op.operation_type} · ${op.field_name || 'No field'} · ${op.planned_date}</div>
+                </div>
+                <span class="badge ${op.status==='Completed'?'badge-success':op.status==='Overdue'?'badge-danger':op.status==='In Progress'?'badge-warning':'badge-neutral'}">${op.status}</span>
+            </div>
+        `).join('');
+    }
+}
+
+function showOpDetail(opId) {
+    const op = calOps.find(o => o.id === opId);
+    if (!op) return;
+    document.getElementById('opDetailTitle').textContent = op.title;
+    document.getElementById('opDetailBody').innerHTML = `
+        <p><strong>Type:</strong> ${op.operation_type}</p>
+        <p><strong>Field:</strong> ${op.field_name || 'None'}</p>
+        <p><strong>Status:</strong> <span class="badge ${op.status==='Completed'?'badge-success':op.status==='Overdue'?'badge-danger':op.status==='In Progress'?'badge-warning':'badge-neutral'}">${op.status}</span></p>
+        <p><strong>Priority:</strong> ${op.priority}</p>
+        <p><strong>Planned Date:</strong> ${op.planned_date || 'Not set'}</p>
+        ${op.notes ? '<p><strong>Notes:</strong> '+op.notes+'</p>' : ''}
+        ${op.completed_at ? '<p><strong>Completed:</strong> '+op.completed_at.substring(0,16)+'</p>' : ''}
+    `;
+    document.getElementById('opDetailModal').style.display = 'flex';
+}
+</script>
+{% endblock %}

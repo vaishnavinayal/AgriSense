@@ -1,0 +1,348 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container section-padding">
+    <div class="page-header flex flex-between items-center" style="flex-wrap:wrap; gap:12px;">
+        <div>
+            <h1 class="page-title" data-i18n="rag.title">AgriSense Knowledge Assistant</h1>
+            <p class="page-subtitle" data-i18n="rag.subtitle">Your agricultural knowledge companion. Explore crop cultivation, soil health, plant diseases, nutrient management, irrigation and government agricultural resources.</p>
+        </div>
+        <div class="flex items-center gap-2" style="flex-wrap:wrap;">
+            <span class="source-badge source-rule"><i class="fa-solid fa-book-open"></i> <span data-i18n="rag.badge">Curated Agricultural Library</span></span>
+            <span class="badge badge-info" id="kbStatPill">{{ kb_stats.total_documents|default(0) }} Publications · {{ kb_stats.total_passages|default(0) }} Reference Sections</span>
+        </div>
+    </div>
+
+    <!-- Segmented Navigation Tabs -->
+    <div class="tabs mb-4" id="knowledgeTabs">
+        <div class="tab-item active" data-tab="ask" onclick="switchTab('knowledgeTabs', 'ask')">
+            <i class="fa-solid fa-magnifying-glass"></i> <span data-i18n="rag.tab_ask">Ask Assistant</span>
+        </div>
+        <div class="tab-item" data-tab="manage" onclick="switchTab('knowledgeTabs', 'manage'); loadKnowledgeDocsUI();">
+            <i class="fa-solid fa-folder-plus"></i> <span data-i18n="rag.tab_manage">Knowledge Library</span>
+        </div>
+        <div class="tab-item" data-tab="eval" onclick="switchTab('knowledgeTabs', 'eval'); loadKnowledgeEvalUI();">
+            <i class="fa-solid fa-chart-column"></i> <span data-i18n="rag.tab_eval">Search Quality</span>
+        </div>
+    </div>
+
+    <!-- TAB 1: ASK KNOWLEDGE ENGINE -->
+    <div class="tab-pane active" data-tab="ask" data-group="knowledgeTabs">
+        <div class="grid layout-sidebar-main">
+            <!-- Left Sticky Filters & Suggested Questions -->
+            <div class="sidebar">
+                <div class="card mb-3">
+                    <h3 class="mb-3"><i class="fa-solid fa-sliders text-primary"></i> <span data-i18n="rag.filters_title">Retrieval Filters &amp; Mode</span></h3>
+
+                    <div class="form-group">
+                        <label for="ragCategory" data-i18n="rag.category_label">Category</label>
+                        <select id="ragCategory">
+                            <option value="all" data-i18n="rag.all_categories">All Categories</option>
+                            <option value="crop_cultivation">Crop Cultivation</option>
+                            <option value="disease_management">Disease Management</option>
+                            <option value="soil_health">Soil Health &amp; pH</option>
+                            <option value="fertilizer_nutrition">Fertilizer &amp; Nutrition</option>
+                            <option value="irrigation_water">Irrigation &amp; Water</option>
+                            <option value="weather_advisory">Weather Precautions</option>
+                            <option value="government_schemes">Government Schemes</option>
+                            <option value="sustainable_farming">Sustainable Farming (FAO)</option>
+                            <option value="regional_uttarakhand">Uttarakhand Regional</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ragCrop" data-i18n="rag.crop_label">Crop Filter (Optional)</label>
+                        <input type="text" id="ragCrop" placeholder="e.g. wheat, rice, tomato, potato">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ragRegion" data-i18n="rag.region_label">Region / State (Optional)</label>
+                        <input type="text" id="ragRegion" placeholder="e.g. uttarakhand, nainital, india">
+                    </div>
+
+                    <div class="form-group mb-0">
+                        <label for="ragMode" data-i18n="rag.mode_label">Search Mode</label>
+                        <select id="ragMode">
+                            <option value="hybrid">Smart Search (Recommended)</option>
+                            <option value="semantic">Topic &amp; Meaning Search</option>
+                            <option value="keyword">Exact Term &amp; Code Search</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4 class="mb-2"><i class="fa-solid fa-circle-question text-primary"></i> <span data-i18n="rag.suggested_questions">Suggested Agricultural Questions</span></h4>
+                    <div class="flex" style="flex-direction:column; gap:8px;">
+                        <button type="button" class="btn btn-secondary btn-sm rag-sample-btn" style="justify-content:flex-start; text-align:left; line-height:1.35;" data-q="What are the common diseases affecting tomato plants?">
+                            1. What are the common diseases affecting tomato plants?
+                        </button>
+                        <button type="button" class="btn btn-secondary btn-sm rag-sample-btn" style="justify-content:flex-start; text-align:left; line-height:1.35;" data-q="How can nitrogen deficiency be managed in wheat?">
+                            2. How can nitrogen deficiency be managed in wheat?
+                        </button>
+                        <button type="button" class="btn btn-secondary btn-sm rag-sample-btn" style="justify-content:flex-start; text-align:left; line-height:1.35;" data-q="What precautions should farmers take during heavy rainfall?">
+                            3. What precautions should farmers take during heavy rainfall?
+                        </button>
+                        <button type="button" class="btn btn-secondary btn-sm rag-sample-btn" style="justify-content:flex-start; text-align:left; line-height:1.35;" data-q="What soil conditions are suitable for rice cultivation?">
+                            4. What soil conditions are suitable for rice cultivation?
+                        </button>
+                        <button type="button" class="btn btn-secondary btn-sm rag-sample-btn" style="justify-content:flex-start; text-align:left; line-height:1.35;" data-q="How should acidic agricultural soil be managed?">
+                            5. How should acidic agricultural soil be managed?
+                        </button>
+                        <button type="button" class="btn btn-secondary btn-sm rag-sample-btn" style="justify-content:flex-start; text-align:left; line-height:1.35;" data-q="What are the recommended practices for preventing potato blight?">
+                            6. What are the recommended practices for preventing potato blight?
+                        </button>
+                        <button type="button" class="btn btn-secondary btn-sm rag-sample-btn" style="justify-content:flex-start; text-align:left; line-height:1.35;" data-q="Which government scheme provides crop insurance?">
+                            7. Which government scheme provides crop insurance?
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Search Input + Results -->
+            <div class="main-content-area">
+                <div class="card mb-4">
+                    <form id="ragAskForm">
+                        <div class="flex gap-2" style="flex-wrap:wrap;">
+                            <input type="text" id="ragQueryInput" class="form-input" style="flex:1; min-width:240px;" required
+                                data-i18n-placeholder="rag.ask_placeholder"
+                                placeholder="Ask about crops, soil, diseases, fertilizers or farming practices...">
+                            <button type="submit" class="btn btn-primary" id="ragAskBtn">
+                                <span class="btn-text"><i class="fa-solid fa-magnifying-glass"></i> <span data-i18n="rag.ask_btn">Search &amp; Answer</span></span>
+                                <span class="spinner"></span>
+                            </button>
+                        </div>
+                        <div id="ragErrorBox" class="alert alert-danger mt-3 hidden"></div>
+                    </form>
+                </div>
+
+                <!-- Multi-step Analysis Loader -->
+                <div id="ragLoadingState" class="analysis-loader-card hidden"></div>
+
+                <!-- Empty Initial State -->
+                <div id="ragInitialState" class="card empty-state text-center">
+                    <i class="fa-solid fa-book-open-reader empty-state-icon"></i>
+                    <h3 data-i18n="rag.empty_title">AgriSense Knowledge Assistant</h3>
+                    <p class="text-muted mb-3" data-i18n="rag.empty_desc">Explore reliable agricultural knowledge and research-backed farming guidance.</p>
+                    <p class="small text-muted">Find relevant agricultural information from curated handbooks, government scheme guidelines, and extension publications.</p>
+                </div>
+
+                <!-- Results Container -->
+                <div id="ragResultsContainer" class="results-container hidden">
+                    <div id="ragInsufficientAlert" class="alert alert-warning hidden mb-3">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <div>
+                            <strong id="ragInsufficientText"></strong>
+                            <div class="small mt-1" id="ragInsufficientNote"></div>
+                        </div>
+                    </div>
+
+                    <div id="ragAnswerCard" class="card mb-4">
+                        <div class="card-header" style="flex-wrap:wrap; gap:8px;">
+                            <h3 class="mb-0"><i class="fa-solid fa-file-shield text-primary"></i> <span data-i18n="rag.direct_answer">Agricultural Insights</span></h3>
+                            <div class="flex gap-2" id="ragMetaBadges" style="flex-wrap:wrap;"></div>
+                        </div>
+                        <p id="ragAnswerText" style="font-size:15px; line-height:1.7;"></p>
+
+                        <div class="grid grid-2 mt-4">
+                            <div style="background:var(--agri-surface-alt); padding:14px 16px; border-radius:10px; border:1px solid var(--agri-border);">
+                                <h4 class="mb-2 text-primary"><i class="fa-solid fa-list-check"></i> <span data-i18n="rag.practices">Recommended Practices</span></h4>
+                                <ul id="ragPracticesList" class="bullet-list small"></ul>
+                            </div>
+                            <div style="background:var(--agri-surface-alt); padding:14px 16px; border-radius:10px; border:1px solid var(--agri-border);">
+                                <h4 class="mb-2 text-warning"><i class="fa-solid fa-triangle-exclamation"></i> <span data-i18n="rag.precautions">Important Precautions</span></h4>
+                                <ul id="ragPrecautionsList" class="bullet-list small"></ul>
+                            </div>
+                        </div>
+
+                        <p class="small text-muted mt-3 mb-0" id="ragSystemNote"></p>
+                    </div>
+
+                    <!-- Source Citations -->
+                    <div id="ragSourcesCard" class="card mb-4">
+                        <div class="card-header">
+                            <h3 class="mb-0"><i class="fa-solid fa-quote-left text-primary"></i> <span data-i18n="rag.sources_heading">Sources and References</span></h3>
+                            <span id="ragSourceDistinction" class="small text-muted"></span>
+                        </div>
+                        <div id="ragSourcesList" class="grid grid-2"></div>
+                    </div>
+
+                    <!-- Expandable Retrieved Passages -->
+                    <div id="ragPassagesCard" class="card">
+                        <h3 class="mb-3"><i class="fa-solid fa-layer-group text-primary"></i> <span data-i18n="rag.passages_heading">Supporting Excerpts</span></h3>
+                        <div id="ragPassagesList" class="flex" style="flex-direction:column; gap:10px;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 2: KNOWLEDGE BASE MANAGEMENT (ADMIN) -->
+    <div class="tab-pane" data-tab="manage" data-group="knowledgeTabs">
+        <div class="grid layout-sidebar-main">
+            <div class="sidebar">
+                <div class="card">
+                    <h3 class="mb-3"><i class="fa-solid fa-file-arrow-up text-primary"></i> <span data-i18n="rag.upload_title">Add Agricultural Document (PDF / TXT)</span></h3>
+                    <form id="kbUploadForm" enctype="multipart/form-data">
+                        <div class="form-group">
+                            <label for="kbFile">Document File (.pdf, .txt, .md) *</label>
+                            <input type="file" id="kbFile" name="document" accept=".pdf,.txt,.md" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="kbTitle">Document Title *</label>
+                            <input type="text" id="kbTitle" name="title" required placeholder="e.g. ICAR Paddy Cultivation Manual">
+                        </div>
+                        <div class="form-group">
+                            <label for="kbOrg">Publishing Organization</label>
+                            <input type="text" id="kbOrg" name="organization" placeholder="e.g. ICAR / KVK / FAO / State Dept">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group" style="flex:1;">
+                                <label for="kbCategory">Category</label>
+                                <select id="kbCategory" name="category">
+                                    <option value="crop_cultivation">Crop Cultivation</option>
+                                    <option value="disease_management">Disease Management</option>
+                                    <option value="soil_health">Soil Health</option>
+                                    <option value="fertilizer_nutrition">Fertilizer &amp; Nutrition</option>
+                                    <option value="irrigation_water">Irrigation &amp; Water</option>
+                                    <option value="weather_advisory">Weather Advisory</option>
+                                    <option value="government_schemes">Government Schemes</option>
+                                    <option value="sustainable_farming">Sustainable Farming</option>
+                                    <option value="regional_uttarakhand">Regional / Uttarakhand</option>
+                                </select>
+                            </div>
+                            <div class="form-group" style="flex:1;">
+                                <label for="kbPubDate">Year / Date</label>
+                                <input type="text" id="kbPubDate" name="publication_date" placeholder="e.g. 2025">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="kbSourceType">Source Classification</label>
+                            <select id="kbSourceType" name="source_type">
+                                <option value="official_government">Official Government Manual</option>
+                                <option value="research_extension">ICAR / University Extension</option>
+                                <option value="international_guideline">International Publication (FAO)</option>
+                                <option value="user_uploaded" selected>Uploaded Administrator Reference</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="kbCrops">Crop Tags (comma-separated)</label>
+                            <input type="text" id="kbCrops" name="crops" placeholder="e.g. rice, wheat, tomato">
+                        </div>
+                        <div class="form-group">
+                            <label for="kbUrl">Source URL (Optional)</label>
+                            <input type="text" id="kbUrl" name="source_url" placeholder="https://...">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" id="kbUploadBtn">
+                            <span class="btn-text"><i class="fa-solid fa-upload"></i> <span data-i18n="rag.upload_btn">Add to Library</span></span>
+                            <span class="spinner"></span>
+                        </button>
+                    </form>
+                    <div id="kbUploadAlert" class="alert mt-3 hidden"></div>
+                </div>
+            </div>
+
+            <div class="main-content-area">
+                <div class="card mb-4">
+                    <div class="card-header" style="flex-wrap:wrap; gap:8px;">
+                        <h3 class="mb-0"><i class="fa-solid fa-database text-primary"></i> <span data-i18n="rag.indexed_docs">Indexed Knowledge Documents</span></h3>
+                        <div class="flex gap-2">
+                            <button type="button" class="btn btn-secondary btn-sm" onclick="reindexKnowledgeUI(false)">
+                                <i class="fa-solid fa-rotate"></i> <span data-i18n="rag.reindex_btn">Refresh Library</span>
+                            </button>
+                            <button type="button" class="btn btn-outline btn-sm" onclick="reindexKnowledgeUI(true)">
+                                Rebuild All
+                            </button>
+                        </div>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Document Title</th>
+                                    <th>Category</th>
+                                    <th>Source Type</th>
+                                    <th>Pages</th>
+                                    <th>Sections</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="kbDocsTableBody">
+                                <tr><td colspan="7" class="text-center text-muted">Loading documents...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4 class="mb-3"><i class="fa-solid fa-clipboard-list text-primary"></i> Document Processing Activity</h4>
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Timestamp</th>
+                                    <th>Document</th>
+                                    <th>Status</th>
+                                    <th>Sections</th>
+                                    <th>Details</th>
+                                </tr>
+                            </thead>
+                            <tbody id="kbLogsTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 3: SEARCH QUALITY METRICS -->
+    <div class="tab-pane" data-tab="eval" data-group="knowledgeTabs">
+        <div class="card mb-4">
+            <div class="card-header">
+                <h3 class="mb-0"><i class="fa-solid fa-bullseye text-primary"></i> Knowledge Search Quality Benchmarks</h3>
+                <span class="badge badge-success">Verified Agricultural Query Suite</span>
+            </div>
+            <p class="text-muted small mb-3">
+                Relevance comparison across topic-based search, exact term search, and combined smart search on verified agricultural questions.
+            </p>
+            <div class="table-responsive mb-4">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Search Mode</th>
+                            <th>Precision@1</th>
+                            <th>Precision@3</th>
+                            <th>Recall@3</th>
+                            <th>Recall@5</th>
+                            <th>MRR</th>
+                            <th>Out-of-Scope Rejection</th>
+                        </tr>
+                    </thead>
+                    <tbody id="ragEvalTableBody">
+                        <tr><td colspan="7" class="text-center text-muted">Loading search benchmarks...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-2">
+                <div class="card" style="padding:14px;">
+                    <h4 class="mb-2 small">Search Mode Relevance Comparison</h4>
+                    <img src="{{ url_for('static', filename='images/plots/rag_evaluation_comparison.png') }}" alt="Search Relevance Comparison Plot" onerror="this.style.display='none'">
+                </div>
+                <div class="card" style="padding:14px;">
+                    <h4 class="mb-2 small">Smart Search Accuracy by Topic</h4>
+                    <img src="{{ url_for('static', filename='images/plots/rag_query_modes.png') }}" alt="Search Accuracy by Topic Plot" onerror="this.style.display='none'">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    if (typeof initKnowledgeAssistantPage === 'function') initKnowledgeAssistantPage();
+});
+</script>
+{% endblock %}

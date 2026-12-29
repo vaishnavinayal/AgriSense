@@ -1,0 +1,133 @@
+{
+  "description": "Manually verified evaluation benchmark for AgriSense Hybrid RAG Engine covering semantic, keyword, integrated, and out-of-domain refusal cases.",
+  "queries": [
+    {
+      "id": "q01",
+      "query": "What are the common diseases affecting tomato plants?",
+      "category": "disease_management",
+      "query_type": "hybrid",
+      "relevant_doc_ids": ["agrisense_tomato_potato_diseases"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q02",
+      "query": "How can nitrogen deficiency be managed in wheat?",
+      "category": "fertilizer_nutrition",
+      "query_type": "hybrid",
+      "relevant_doc_ids": ["agrisense_soil_nutrient_management", "fao_save_grow_cereals"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q03",
+      "query": "What precautions should farmers take during heavy rainfall?",
+      "category": "weather_advisory",
+      "query_type": "hybrid",
+      "relevant_doc_ids": ["agrisense_irrigation_weather_precautions"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q04",
+      "query": "What soil conditions are suitable for rice cultivation?",
+      "category": "crop_cultivation",
+      "query_type": "hybrid",
+      "relevant_doc_ids": ["agrisense_crop_cultivation_guide", "fao_save_grow_cereals"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q05",
+      "query": "How should acidic agricultural soil be managed?",
+      "category": "soil_health",
+      "query_type": "hybrid",
+      "relevant_doc_ids": ["agrisense_soil_nutrient_management", "agrisense_uttarakhand_sustainable_farming"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q06",
+      "query": "What are the recommended practices for preventing potato blight?",
+      "category": "disease_management",
+      "query_type": "hybrid",
+      "relevant_doc_ids": ["agrisense_tomato_potato_diseases"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q07",
+      "query": "Which government scheme provides crop insurance?",
+      "category": "government_schemes",
+      "query_type": "hybrid",
+      "relevant_doc_ids": ["agrisense_indian_gov_schemes"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q08",
+      "query": "PMFBY premium ceiling percentage for Kharif and Rabi crops",
+      "category": "government_schemes",
+      "query_type": "keyword_exact",
+      "relevant_doc_ids": ["agrisense_indian_gov_schemes"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q09",
+      "query": "Alternaria solani target spot fungicide rotation mancozeb",
+      "category": "disease_management",
+      "query_type": "keyword_exact",
+      "relevant_doc_ids": ["agrisense_tomato_potato_diseases"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q10",
+      "query": "How do farmers avoid washing away fertilizer during storms?",
+      "category": "weather_advisory",
+      "query_type": "semantic_paraphrase",
+      "relevant_doc_ids": ["agrisense_irrigation_weather_precautions"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q11",
+      "query": "How can small hillside farms in the Himalayas conserve water and cultivate off-season vegetables?",
+      "category": "regional_uttarakhand",
+      "query_type": "semantic_paraphrase",
+      "relevant_doc_ids": ["agrisense_uttarakhand_sustainable_farming"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q12",
+      "query": "Save and Grow sustainable conservation agriculture practices for maize rice and wheat",
+      "category": "sustainable_farming",
+      "query_type": "hybrid",
+      "relevant_doc_ids": ["fao_save_grow_cereals"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q13",
+      "query": "Why is zero tillage beneficial for wheat after rice harvest?",
+      "category": "crop_cultivation",
+      "query_type": "hybrid",
+      "relevant_doc_ids": ["fao_save_grow_cereals", "agrisense_crop_cultivation_guide"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q14",
+      "query": "What is the critical irrigation stage in wheat after sowing?",
+      "category": "irrigation_water",
+      "query_type": "hybrid",
+      "relevant_doc_ids": ["agrisense_irrigation_weather_precautions", "agrisense_soil_nutrient_management"],
+      "expected_answerable": true
+    },
+    {
+      "id": "q15",
+      "query": "How do I replace a cracked OLED screen on an iPhone 15 smartphone?",
+      "category": "out_of_domain",
+      "query_type": "insufficient_knowledge",
+      "relevant_doc_ids": [],
+      "expected_answerable": false
+    },
+    {
+      "id": "q16",
+      "query": "What is the escape velocity of Jupiter and Bitcoin futures margin formula?",
+      "category": "out_of_domain",
+      "query_type": "insufficient_knowledge",
+      "relevant_doc_ids": [],
+      "expected_answerable": false
+    }
+  ]
+}

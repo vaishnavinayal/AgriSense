@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container section-padding">
+    <div class="page-header flex flex-between items-center" style="flex-wrap:wrap;gap:12px;">
+        <div>
+            <h1 class="page-title" data-i18n="history.title">Analysis History</h1>
+            <p class="page-subtitle" data-i18n="history.subtitle">Recorded crop, soil, disease, and weather analyses with downloadable PDF reports.</p>
+        </div>
+        <a href="{{ url_for('main.integrated_analysis') }}" class="btn btn-primary">
+            <i class="fa-solid fa-plus"></i> <span data-i18n="history.new_integrated">New Integrated Analysis</span>
+        </a>
+    </div>
+
+    <div class="card">
+        {% if analyses and analyses|length > 0 %}
+        <div class="table-responsive">
+            <table class="data-table history-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th data-i18n="history.timestamp">Date &amp; Time</th>
+                        <th data-i18n="history.npk">N / P / K</th>
+                        <th data-i18n="history.climate_soil">Temp / Hum / pH / Rain</th>
+                        <th data-i18n="history.predicted_crop">Predicted Crop (ML)</th>
+                        <th data-i18n="history.confidence">Confidence</th>
+                        <th data-i18n="history.soil_health">Soil Health</th>
+                        <th data-i18n="history.extra_context">Extra Context</th>
+                        <th data-i18n="history.pdf_report">PDF Report</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for analysis in analyses %}
+                    <tr>
+                        <td>{{ loop.index }}</td>
+                        <td>{{ analysis.timestamp[:16].replace('T', ' ') }}</td>
+                        <td>{{ analysis.nitrogen|int }} / {{ analysis.phosphorus|int }} / {{ analysis.potassium|int }}</td>
+                        <td>{{ analysis.temperature }}°C · {{ analysis.humidity }}% · pH {{ analysis.ph }} · {{ analysis.rainfall }}mm</td>
+                        <td class="font-bold text-primary">{{ analysis.predicted_crop|title }}</td>
+                        <td>
+                            <span class="badge {% if analysis.confidence > 85 %}badge-success{% elif analysis.confidence > 70 %}badge-warning{% else %}badge-danger{% endif %}">
+                                {{ analysis.confidence }}%
+                            </span>
+                        </td>
+                        <td>{{ analysis.soil_health or 'N/A' }}</td>
+                        <td class="small text-muted">
+                            {% if analysis.location_state %}{{ analysis.location_district or '' }}{{ ', ' if analysis.location_district else '' }}{{ analysis.location_state }}<br>{% endif %}
+                            {% if analysis.disease_result %}Disease: {{ analysis.disease_result.get('disease_name', 'Checked') }}{% endif %}
+                            {% if not analysis.location_state and not analysis.disease_result %}—{% endif %}
+                        </td>
+                        <td>
+                            <button type="button" class="btn btn-sm btn-outline" onclick="downloadHistoryPdf({{ analysis.id }})">
+                                <i class="fa-solid fa-file-pdf"></i> PDF
+                            </button>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <div class="empty-state text-center py-5">
+            <i class="fa-solid fa-folder-open text-muted fa-4x mb-3"></i>
+            <h3 data-i18n="history.no_history">No History Available</h3>
+            <p class="text-muted" data-i18n="history.no_history_desc">You haven't performed any analyses yet.</p>
+            <a href="{{ url_for('main.crop_recommendation') }}" class="btn btn-primary mt-3" data-i18n="history.start_first">Start First Prediction</a>
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

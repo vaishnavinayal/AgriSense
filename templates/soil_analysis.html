@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container section-padding">
+    <div class="page-header flex flex-between items-center" style="flex-wrap:wrap;gap:12px;">
+        <div>
+            <h1 class="page-title" data-i18n="soil.title">Soil &amp; Fertilizer Analysis</h1>
+            <p class="page-subtitle" data-i18n="soil.subtitle">Nutrient deficiency interpretation and crop-specific fertilizer guidance.</p>
+        </div>
+        <span class="source-badge source-rule">
+            <i class="fa-solid fa-book-open"></i> <span data-i18n="soil.source_label">Rule-based (ICAR Guidelines)</span>
+        </span>
+    </div>
+
+    <div class="grid layout-sidebar-main">
+        <div class="sidebar">
+            <div class="card form-card">
+                <h2 data-i18n="soil.parameters">Soil Parameters</h2>
+                <form id="soilAnalysisForm">
+                    <div class="form-group">
+                        <label for="soil_N"><span data-i18n="soil.nitrogen">Nitrogen (N)</span> <span class="unit">(kg/ha)</span></label>
+                        <input type="number" id="soil_N" name="N" min="0" max="200" required placeholder="e.g. 40">
+                    </div>
+                    <div class="form-group">
+                        <label for="soil_P"><span data-i18n="soil.phosphorus">Phosphorus (P)</span> <span class="unit">(kg/ha)</span></label>
+                        <input type="number" id="soil_P" name="P" min="0" max="200" required placeholder="e.g. 50">
+                    </div>
+                    <div class="form-group">
+                        <label for="soil_K"><span data-i18n="soil.potassium">Potassium (K)</span> <span class="unit">(kg/ha)</span></label>
+                        <input type="number" id="soil_K" name="K" min="0" max="250" required placeholder="e.g. 60">
+                    </div>
+                    <div class="form-group">
+                        <label for="soil_ph" data-i18n="soil.ph_level">pH Level</label>
+                        <input type="number" id="soil_ph" name="ph" step="0.1" min="0" max="14" required placeholder="e.g. 6.5">
+                    </div>
+                    <div class="form-group">
+                        <label for="soil_crop" data-i18n="soil.target_crop">Target Crop (Optional)</label>
+                        <select id="soil_crop" name="crop">
+                            <option value="" data-i18n="soil.general_guidance">General guidance (no specific crop)</option>
+                            <option value="rice">Rice</option>
+                            <option value="maize">Maize</option>
+                            <option value="cotton">Cotton</option>
+                            <option value="potato">Potato</option>
+                            <option value="tomato">Tomato</option>
+                            <option value="chickpea">Chickpea</option>
+                            <option value="lentil">Lentil</option>
+                            <option value="mungbean">Mungbean</option>
+                            <option value="blackgram">Blackgram</option>
+                            <option value="pigeonpeas">Pigeonpeas</option>
+                            <option value="banana">Banana</option>
+                            <option value="apple">Apple</option>
+                            <option value="coffee">Coffee</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block mt-3" id="analyzeSoilBtn">
+                        <span class="btn-text" data-i18n="soil.analyze_btn">Analyze Soil &amp; Fertilizer</span>
+                        <div class="spinner hidden"></div>
+                    </button>
+                </form>
+                <div id="soilFormError" class="alert alert-danger hidden mt-3"></div>
+            </div>
+        </div>
+
+        <div class="main-content-area">
+            <div id="soilInitialState" class="card empty-state text-center">
+                <i class="fa-solid fa-flask text-muted fa-4x mb-3"></i>
+                <h3 data-i18n="soil.awaiting_data">Awaiting Data</h3>
+                <p class="text-muted" data-i18n="soil.awaiting_desc">Enter your soil NPK, pH, and optional target crop to receive rule-based soil interpretation and fertilizer guidance.</p>
+            </div>
+
+            <div id="soilLoadingState" class="hidden"></div>
+
+            <div id="soilResultsSection" class="results-container hidden">
+                <div class="card mb-4 text-center">
+                    <span class="source-badge source-rule mb-2" data-i18n="soil.source_label">Rule-Based Soil Interpretation (ICAR)</span>
+                    <h2 class="result-title" data-i18n="soil.overall_health">Overall Soil Health</h2>
+                    <h3 id="overallHealth" class="display-health mb-2">--</h3>
+                </div>
+
+                <div class="grid grid-4 mb-4">
+                    <div class="card nutrient-status-card" id="card_N">
+                        <h4 data-i18n="soil.nitrogen_card">Nitrogen</h4>
+                        <div class="status-indicator" id="status_N">--</div>
+                    </div>
+                    <div class="card nutrient-status-card" id="card_P">
+                        <h4 data-i18n="soil.phosphorus_card">Phosphorus</h4>
+                        <div class="status-indicator" id="status_P">--</div>
+                    </div>
+                    <div class="card nutrient-status-card" id="card_K">
+                        <h4 data-i18n="soil.potassium_card">Potassium</h4>
+                        <div class="status-indicator" id="status_K">--</div>
+                    </div>
+                    <div class="card nutrient-status-card" id="card_ph">
+                        <h4 data-i18n="soil.ph_card">pH</h4>
+                        <div class="status-indicator" id="status_ph">--</div>
+                    </div>
+                </div>
+
+                <div class="card mb-4">
+                    <h3><i class="fa-solid fa-list-check"></i> <span data-i18n="soil.recommendations">Soil Recommendations</span></h3>
+                    <ul id="soilRecommendationsList" class="recommendation-list"></ul>
+                </div>
+
+                <!-- Advanced Crop-Specific Fertilizer Guidance -->
+                <div class="card mb-4" id="advancedFertilizerCard">
+                    <div class="flex flex-between items-center mb-3" style="flex-wrap:wrap;gap:8px;">
+                        <h3><i class="fa-solid fa-prescription-bottle text-primary"></i> <span data-i18n="soil.fertilizer_title">Fertilizer &amp; Crop-Specific Guidance</span></h3>
+                        <span class="source-badge source-rule" data-i18n="soil.rule_based_badge">Agronomic Nutrient Guidelines (ICAR Thresholds)</span>
+                    </div>
+                    <div id="fertilizerGuidanceBox"></div>
+                </div>
+
+                <!-- Supporting Soil & Nutrient Knowledge (RAG) -->
+                <div id="soilRagSection" class="card mb-4 hidden"></div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

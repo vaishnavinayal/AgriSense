@@ -1,0 +1,983 @@
+state,district,market,commodity,variety,min_price,max_price,modal_price,date
+Karnataka,Bellary,APMC Bellary,Wheat,Lokwan,2012,2364,2171,2024-10-27
+Madhya Pradesh,Indore,Mandi Indore,Rice,Sona Masoori,2476,2802,2600,2024-10-27
+Maharashtra,Ahmednagar,APMC Ahmednagar,Soybean,NRC-37,3746,4082,3952,2024-10-26
+Madhya Pradesh,Bhopal,Mandi Bhopal,Potato,Local,1061,1364,1205,2024-10-26
+Punjab,Patiala,Grain Market Patiala,Wheat,PBW-343,1970,2361,2130,2024-10-26
+Rajasthan,Kota,Mandi Kota,Cotton,DCH-32,4873,5884,5360,2024-10-25
+Punjab,Ferozepur,Grain Market Ferozepur,Onion,Bellary Red,1256,1540,1397,2024-10-25
+Punjab,Moga,Grain Market Moga,Soybean,JS-335,3777,4234,3974,2024-10-25
+Uttar Pradesh,Varanasi,Mandi Varanasi,Soybean,JS-9560,3756,4117,3952,2024-10-25
+Madhya Pradesh,Bhopal,Mandi Bhopal,Chana (Gram),Kabuli,4428,4843,4658,2024-10-24
+Punjab,Patiala,Grain Market Patiala,Rice,Basmati,2433,2875,2664,2024-10-24
+Karnataka,Davangere,APMC Davangere,Onion,Bellary Red,1192,1910,1587,2024-10-24
+Punjab,Amritsar,Grain Market Amritsar,Sugarcane,CoC-671,236,324,272,2024-10-23
+Punjab,Ferozepur,Grain Market Ferozepur,Chana (Gram),Kabuli,4408,4881,4605,2024-10-23
+Uttar Pradesh,Mathura,Mandi Mathura,Chana (Gram),Kabuli,4395,4621,4532,2024-10-23
+Maharashtra,Nashik,APMC Nashik,Onion,Local,1254,1604,1447,2024-10-23
+Rajasthan,Alwar,Mandi Alwar,Maize,White,1567,1874,1708,2024-10-22
+Karnataka,Raichur,APMC Raichur,Tomato,Cherry,1492,2239,1889,2024-10-22
+Punjab,Amritsar,Grain Market Amritsar,Cotton,Bunny,4853,5655,5221,2024-10-22
+Uttar Pradesh,Meerut,Mandi Meerut,Chana (Gram),Desi,4233,4883,4549,2024-10-21
+Rajasthan,Alwar,Mandi Alwar,Cotton,DCH-32,4847,5424,5182,2024-10-21
+Punjab,Jalandhar,Grain Market Jalandhar,Onion,Nasik Red,1046,1545,1247,2024-10-20
+Rajasthan,Bikaner,Mandi Bikaner,Tomato,Hybrid,1347,2015,1729,2024-10-20
+Punjab,Ferozepur,Grain Market Ferozepur,Chana (Gram),Desi,4373,4819,4628,2024-10-20
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Tomato,Hybrid,1348,1843,1620,2024-10-20
+Uttar Pradesh,Lucknow,Mandi Lucknow,Rice,Basmati,2431,2856,2688,2024-10-20
+Rajasthan,Nagaur,Mandi Nagaur,Onion,Bellary Red,1156,1606,1378,2024-10-19
+Madhya Pradesh,Rewa,Mandi Rewa,Onion,Local,1141,1669,1358,2024-10-18
+Uttar Pradesh,Lucknow,Mandi Lucknow,Soybean,NRC-37,3685,4018,3839,2024-10-18
+Madhya Pradesh,Gwalior,Mandi Gwalior,Rice,Sona Masoori,2337,2692,2513,2024-10-17
+Madhya Pradesh,Indore,Mandi Indore,Rice,IR-36,2402,2945,2657,2024-10-17
+Maharashtra,Pune,APMC Pune,Onion,Bellary Red,1178,1498,1295,2024-10-17
+Karnataka,Davangere,APMC Davangere,Soybean,JS-335,3788,4149,3932,2024-10-17
+Rajasthan,Jaipur,Mandi Jaipur,Sugarcane,Co-0238,212,319,308,2024-10-17
+Karnataka,Raichur,APMC Raichur,Maize,Sweet Corn,1587,1868,1695,2024-10-17
+Uttar Pradesh,Varanasi,Mandi Varanasi,Chana (Gram),JG-11,4184,4547,4333,2024-10-16
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Soybean,JS-9560,3612,4031,3827,2024-10-16
+Madhya Pradesh,Indore,Mandi Indore,Cotton,Bunny,4576,5649,5144,2024-10-15
+Punjab,Bathinda,Grain Market Bathinda,Onion,White Onion,1296,1841,1585,2024-10-15
+Madhya Pradesh,Ujjain,Mandi Ujjain,Maize,Baby Corn,1540,1774,1641,2024-10-15
+Rajasthan,Alwar,Mandi Alwar,Cotton,Bunny,4737,5349,5048,2024-10-15
+Rajasthan,Jaipur,Mandi Jaipur,Potato,Kufri Chandramukhi,1005,1287,1149,2024-10-14
+Maharashtra,Kolhapur,APMC Kolhapur,Maize,Yellow,1496,1843,1676,2024-10-14
+Madhya Pradesh,Gwalior,Mandi Gwalior,Sugarcane,Co-0238,235,290,235,2024-10-14
+Madhya Pradesh,Dewas,Mandi Dewas,Potato,Kufri Chandramukhi,967,1288,1175,2024-10-14
+Maharashtra,Nashik,APMC Nashik,Chana (Gram),Local,4085,4558,4368,2024-10-13
+Madhya Pradesh,Ujjain,Mandi Ujjain,Cotton,Hybrid,4695,5595,5129,2024-10-13
+Rajasthan,Kota,Mandi Kota,Potato,Local,1014,1243,1136,2024-10-13
+Madhya Pradesh,Dewas,Mandi Dewas,Soybean,JS-335,3685,3915,3803,2024-10-12
+Punjab,Patiala,Grain Market Patiala,Wheat,MP Wheat,1875,2225,2057,2024-10-11
+Maharashtra,Solapur,APMC Solapur,Soybean,JS-335,3536,3934,3719,2024-10-11
+Karnataka,Hassan,APMC Hassan,Sugarcane,Local,223,341,301,2024-10-11
+Uttar Pradesh,Lucknow,Mandi Lucknow,Cotton,DCH-32,4771,5156,4921,2024-10-10
+Punjab,Ferozepur,Grain Market Ferozepur,Onion,White Onion,998,1656,1345,2024-10-10
+Rajasthan,Bikaner,Mandi Bikaner,Chana (Gram),Local,4099,4458,4291,2024-10-10
+Punjab,Sangrur,Grain Market Sangrur,Tomato,Desi,1508,2122,1773,2024-10-09
+Rajasthan,Alwar,Mandi Alwar,Onion,Local,1237,1577,1398,2024-10-09
+Uttarakhand,Almora,APMC Almora,Maize,Yellow,1709,1950,1827,2024-10-09
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Sugarcane,Co-0238,307,364,353,2024-10-09
+Maharashtra,Nagpur,APMC Nagpur,Potato,Local,997,1243,1131,2024-10-08
+Maharashtra,Kolhapur,APMC Kolhapur,Cotton,DCH-32,4610,5556,5118,2024-10-08
+Maharashtra,Aurangabad,APMC Aurangabad,Chana (Gram),JG-11,4144,4702,4441,2024-10-08
+Maharashtra,Ahmednagar,APMC Ahmednagar,Sugarcane,CoC-671,204,302,297,2024-10-08
+Karnataka,Raichur,APMC Raichur,Cotton,Hybrid,4430,5188,4796,2024-10-08
+Karnataka,Belgaum,APMC Belgaum,Onion,White Onion,1181,1501,1361,2024-10-08
+Uttarakhand,Champawat,APMC Tanakpur,Chana (Gram),Desi,4274,4623,4611,2024-10-08
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Rice,Sona Masoori,2392,2725,2724,2024-10-08
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Sugarcane,Co-0238,297,367,307,2024-10-08
+Karnataka,Shimoga,APMC Shimoga,Maize,Baby Corn,1495,1714,1641,2024-10-07
+Punjab,Ferozepur,Grain Market Ferozepur,Soybean,JS-335,3612,4021,3787,2024-10-07
+Madhya Pradesh,Bhopal,Mandi Bhopal,Maize,Yellow,1500,1703,1602,2024-10-07
+Rajasthan,Ajmer,Mandi Ajmer,Onion,White Onion,1125,1790,1422,2024-10-07
+Uttarakhand,Bageshwar,APMC Bageshwar,Rice,Basmati,2763,3034,2926,2024-10-07
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Maize,Yellow,1764,1997,1916,2024-10-07
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Wheat,Lokwan,2198,2339,2230,2024-10-07
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Maize,Sweet Corn,1499,1800,1672,2024-10-06
+Punjab,Ferozepur,Grain Market Ferozepur,Soybean,Local,3575,4045,3839,2024-10-06
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Rice,Basmati,2696,3173,3022,2024-10-06
+Madhya Pradesh,Ujjain,Mandi Ujjain,Potato,Local,932,1244,1137,2024-10-05
+Punjab,Patiala,Grain Market Patiala,Sugarcane,CoC-671,211,299,233,2024-10-05
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Tomato,Local,1302,1685,1458,2024-10-05
+Madhya Pradesh,Sagar,Mandi Sagar,Cotton,American,4739,4948,4857,2024-10-04
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Potato,Kufri Jyoti,1147,1516,1254,2024-10-04
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Potato,Local,1003,1428,1164,2024-10-04
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Rice,Basmati,2747,3134,2900,2024-10-04
+Karnataka,Hassan,APMC Hassan,Cotton,American,4644,4943,4774,2024-10-03
+Rajasthan,Nagaur,Mandi Nagaur,Potato,Local,942,1190,1092,2024-10-02
+Rajasthan,Udaipur,Mandi Udaipur,Soybean,NRC-37,3438,3988,3739,2024-10-02
+Rajasthan,Alwar,Mandi Alwar,Wheat,Lokwan,1749,2182,1990,2024-10-02
+Punjab,Ludhiana,Grain Market Ludhiana,Wheat,Sharbati,1834,2164,1998,2024-10-02
+Maharashtra,Solapur,APMC Solapur,Cotton,American,4566,4866,4754,2024-10-01
+Rajasthan,Jodhpur,Mandi Jodhpur,Sugarcane,CO-86032,202,323,258,2024-10-01
+Punjab,Jalandhar,Grain Market Jalandhar,Sugarcane,CoC-671,205,278,275,2024-10-01
+Karnataka,Hassan,APMC Hassan,Maize,White,1474,1793,1662,2024-09-30
+Madhya Pradesh,Indore,Mandi Indore,Wheat,Lokwan,1746,2162,1908,2024-09-30
+Madhya Pradesh,Rewa,Mandi Rewa,Sugarcane,Co-0238,204,286,276,2024-09-30
+Rajasthan,Jaipur,Mandi Jaipur,Maize,White,1476,1760,1648,2024-09-30
+Uttar Pradesh,Bareilly,Mandi Bareilly,Maize,White,1468,1786,1617,2024-09-30
+Uttar Pradesh,Agra,Mandi Agra,Sugarcane,Local,203,306,237,2024-09-29
+Uttar Pradesh,Lucknow,Mandi Lucknow,Wheat,Lokwan,1785,2023,1920,2024-09-29
+Punjab,Amritsar,Grain Market Amritsar,Cotton,American,4626,4941,4830,2024-09-29
+Punjab,Jalandhar,Grain Market Jalandhar,Potato,Jyoti,918,1216,1033,2024-09-28
+Maharashtra,Solapur,APMC Solapur,Rice,Ponni,2271,2665,2441,2024-09-28
+Karnataka,Mysore,APMC Mysore,Rice,Sona Masoori,2281,2636,2483,2024-09-28
+Madhya Pradesh,Rewa,Mandi Rewa,Soybean,Local,3404,3696,3592,2024-09-28
+Rajasthan,Jodhpur,Mandi Jodhpur,Chana (Gram),JG-11,3875,4207,4047,2024-09-27
+Madhya Pradesh,Indore,Mandi Indore,Sugarcane,Local,194,337,246,2024-09-27
+Maharashtra,Jalgaon,APMC Jalgaon,Wheat,Lokwan,2345,2819,2610,2024-09-26
+Punjab,Jalandhar,Grain Market Jalandhar,Soybean,JS-9560,4555,4969,4793,2024-09-24
+Punjab,Bathinda,Grain Market Bathinda,Onion,White Onion,1505,1925,1709,2024-09-23
+Punjab,Jalandhar,Grain Market Jalandhar,Wheat,PBW-343,2326,2723,2537,2024-09-23
+Punjab,Sangrur,Grain Market Sangrur,Soybean,JS-335,4703,5011,4895,2024-09-23
+Rajasthan,Bikaner,Mandi Bikaner,Chana (Gram),Desi,5165,5554,5382,2024-09-21
+Punjab,Sangrur,Grain Market Sangrur,Sugarcane,CO-86032,280,354,289,2024-09-21
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Rice,Ponni,2969,3553,3230,2024-09-21
+Madhya Pradesh,Dewas,Mandi Dewas,Potato,Jyoti,1238,1476,1379,2024-09-21
+Rajasthan,Kota,Mandi Kota,Wheat,MP Wheat,2342,2703,2482,2024-09-20
+Rajasthan,Bikaner,Mandi Bikaner,Tomato,Cherry,1584,2570,2037,2024-09-20
+Punjab,Jalandhar,Grain Market Jalandhar,Onion,Nasik Red,1441,1896,1637,2024-09-20
+Rajasthan,Jodhpur,Mandi Jodhpur,Maize,Baby Corn,1930,2191,2067,2024-09-18
+Karnataka,Raichur,APMC Raichur,Potato,Jyoti,1286,1553,1460,2024-09-18
+Karnataka,Hassan,APMC Hassan,Maize,White,1938,2149,2051,2024-09-18
+Punjab,Sangrur,Grain Market Sangrur,Wheat,Sharbati,2361,2590,2455,2024-09-18
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Rice,Sona Masoori,2469,2815,2745,2024-09-18
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Soybean,JS-335,3842,4070,3930,2024-09-18
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Potato,Kufri Jyoti,1162,1459,1425,2024-09-18
+Karnataka,Davangere,APMC Davangere,Soybean,JS-9560,4498,4831,4621,2024-09-17
+Maharashtra,Pune,APMC Pune,Wheat,MP Wheat,2334,2688,2507,2024-09-17
+Uttarakhand,Almora,APMC Almora,Sugarcane,Co-0238,316,345,326,2024-09-17
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Potato,Kufri Jyoti,1138,1438,1215,2024-09-17
+Rajasthan,Bikaner,Mandi Bikaner,Chana (Gram),Kabuli,5093,5749,5401,2024-09-16
+Karnataka,Shimoga,APMC Shimoga,Wheat,MP Wheat,2359,2631,2485,2024-09-16
+Karnataka,Hassan,APMC Hassan,Sugarcane,Local,294,380,358,2024-09-16
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Soybean,JS-335,3862,4233,3973,2024-09-16
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Onion,Nasik Red,1365,1568,1539,2024-09-16
+Punjab,Amritsar,Grain Market Amritsar,Cotton,DCH-32,5797,6230,6034,2024-09-15
+Karnataka,Mysore,APMC Mysore,Rice,Sona Masoori,2897,3464,3217,2024-09-15
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Rice,Basmati,2697,2970,2811,2024-09-15
+Uttar Pradesh,Mathura,Mandi Mathura,Rice,Sona Masoori,2865,3298,3042,2024-09-14
+Karnataka,Davangere,APMC Davangere,Potato,Local,1187,1436,1274,2024-09-14
+Madhya Pradesh,Dewas,Mandi Dewas,Potato,Kufri Chandramukhi,1224,1524,1395,2024-09-14
+Punjab,Amritsar,Grain Market Amritsar,Chana (Gram),Desi,5197,5743,5500,2024-09-14
+Maharashtra,Aurangabad,APMC Aurangabad,Maize,Yellow,1907,2221,2092,2024-09-14
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Maize,Yellow,1805,2021,1922,2024-09-14
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Chana (Gram),Kabuli,5123,5630,5362,2024-09-13
+Uttar Pradesh,Varanasi,Mandi Varanasi,Sugarcane,Co-0238,266,412,360,2024-09-13
+Maharashtra,Aurangabad,APMC Aurangabad,Chana (Gram),Local,5077,5544,5301,2024-09-13
+Karnataka,Belgaum,APMC Belgaum,Maize,White,1924,2188,2059,2024-09-13
+Uttarakhand,Bageshwar,APMC Bageshwar,Tomato,Local,1311,1780,1712,2024-09-13
+Uttarakhand,Champawat,APMC Tanakpur,Wheat,Lokwan,2143,2398,2235,2024-09-13
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Potato,Local,1123,1425,1366,2024-09-13
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Rice,Basmati,2607,3092,2641,2024-09-13
+Karnataka,Raichur,APMC Raichur,Wheat,Sharbati,2292,2523,2409,2024-09-12
+Uttar Pradesh,Mathura,Mandi Mathura,Chana (Gram),JG-11,5037,5554,5255,2024-09-12
+Maharashtra,Jalgaon,APMC Jalgaon,Maize,White,1930,2190,2065,2024-09-12
+Karnataka,Shimoga,APMC Shimoga,Cotton,Bunny,5830,6422,6151,2024-09-12
+Punjab,Ludhiana,Grain Market Ludhiana,Potato,Local,1257,1554,1419,2024-09-12
+Madhya Pradesh,Bhopal,Mandi Bhopal,Onion,Bellary Red,1572,2059,1859,2024-09-12
+Madhya Pradesh,Indore,Mandi Indore,Maize,Baby Corn,1876,2081,2017,2024-09-12
+Karnataka,Dharwad,APMC Dharwad,Sugarcane,CoC-671,292,403,344,2024-09-11
+Punjab,Sangrur,Grain Market Sangrur,Potato,Local,1229,1536,1359,2024-09-11
+Karnataka,Bellary,APMC Bellary,Sugarcane,CO-86032,267,360,287,2024-09-11
+Punjab,Ferozepur,Grain Market Ferozepur,Cotton,DCH-32,5684,6143,5904,2024-09-11
+Karnataka,Hassan,APMC Hassan,Maize,Yellow,1909,2170,2083,2024-09-11
+Uttar Pradesh,Lucknow,Mandi Lucknow,Potato,Local,1248,1517,1337,2024-09-11
+Uttar Pradesh,Mathura,Mandi Mathura,Chana (Gram),JG-11,5004,5641,5296,2024-09-09
+Madhya Pradesh,Indore,Mandi Indore,Sugarcane,Local,285,371,285,2024-09-08
+Madhya Pradesh,Ujjain,Mandi Ujjain,Maize,Yellow,1811,2128,1920,2024-09-08
+Rajasthan,Udaipur,Mandi Udaipur,Rice,Ponni,2963,3422,3206,2024-09-07
+Punjab,Jalandhar,Grain Market Jalandhar,Chana (Gram),Kabuli,5086,5365,5260,2024-09-07
+Madhya Pradesh,Indore,Mandi Indore,Potato,Local,1235,1458,1301,2024-09-06
+Rajasthan,Alwar,Mandi Alwar,Potato,Jyoti,1238,1397,1360,2024-09-06
+Maharashtra,Solapur,APMC Solapur,Maize,Baby Corn,1827,2100,1935,2024-09-05
+Karnataka,Mysore,APMC Mysore,Cotton,DCH-32,5817,6552,6231,2024-09-05
+Rajasthan,Kota,Mandi Kota,Tomato,Hybrid,1605,2401,2007,2024-09-05
+Karnataka,Mysore,APMC Mysore,Wheat,Sharbati,2217,2582,2428,2024-09-04
+Madhya Pradesh,Ujjain,Mandi Ujjain,Potato,Kufri Pukhraj,1137,1428,1320,2024-09-03
+Madhya Pradesh,Ujjain,Mandi Ujjain,Tomato,Hybrid,1850,2668,2273,2024-09-03
+Punjab,Sangrur,Grain Market Sangrur,Cotton,American,5480,5989,5773,2024-09-03
+Punjab,Ferozepur,Grain Market Ferozepur,Sugarcane,CO-86032,259,400,343,2024-09-03
+Karnataka,Mysore,APMC Mysore,Chana (Gram),Desi,5004,5346,5215,2024-09-03
+Madhya Pradesh,Rewa,Mandi Rewa,Rice,Basmati,2776,3215,2956,2024-09-02
+Maharashtra,Nashik,APMC Nashik,Tomato,Desi,1660,2520,2122,2024-09-02
+Maharashtra,Ahmednagar,APMC Ahmednagar,Sugarcane,CoC-671,261,341,281,2024-09-02
+Maharashtra,Ahmednagar,APMC Ahmednagar,Onion,Nasik Red,1267,2048,1678,2024-09-02
+Uttar Pradesh,Varanasi,Mandi Varanasi,Cotton,Hybrid,5450,6485,5982,2024-09-02
+Maharashtra,Nagpur,APMC Nagpur,Soybean,NRC-37,4292,4793,4521,2024-09-01
+Maharashtra,Nashik,APMC Nashik,Rice,Sona Masoori,2913,3255,3086,2024-09-01
+Punjab,Ferozepur,Grain Market Ferozepur,Sugarcane,CoC-671,262,374,353,2024-08-31
+Rajasthan,Ajmer,Mandi Ajmer,Tomato,Cherry,1631,2225,1978,2024-08-30
+Karnataka,Bellary,APMC Bellary,Soybean,NRC-37,4338,4697,4511,2024-08-30
+Punjab,Amritsar,Grain Market Amritsar,Tomato,Desi,1650,2426,1997,2024-08-29
+Karnataka,Davangere,APMC Davangere,Tomato,Hybrid,1795,2164,2010,2024-08-29
+Punjab,Amritsar,Grain Market Amritsar,Rice,IR-36,2799,3142,3017,2024-08-28
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Maize,Yellow,1805,2040,1940,2024-08-28
+Punjab,Ludhiana,Grain Market Ludhiana,Cotton,Hybrid,5385,6215,5811,2024-08-27
+Uttarakhand,Bageshwar,APMC Bageshwar,Soybean,JS-335,3937,4114,4071,2024-08-27
+Uttar Pradesh,Mathura,Mandi Mathura,Wheat,Lokwan,2154,2549,2318,2024-08-26
+Madhya Pradesh,Rewa,Mandi Rewa,Tomato,Hybrid,1468,2418,1909,2024-08-26
+Madhya Pradesh,Dewas,Mandi Dewas,Chana (Gram),JG-11,4936,5451,5190,2024-08-26
+Uttar Pradesh,Meerut,Mandi Meerut,Rice,IR-36,2736,3068,2867,2024-08-26
+Uttarakhand,Champawat,APMC Tanakpur,Maize,Yellow,1733,1930,1742,2024-08-26
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Maize,Yellow,1729,1963,1901,2024-08-26
+Rajasthan,Jodhpur,Mandi Jodhpur,Potato,Local,1123,1462,1287,2024-08-25
+Uttar Pradesh,Agra,Mandi Agra,Rice,IR-36,2734,3175,2958,2024-08-25
+Madhya Pradesh,Gwalior,Mandi Gwalior,Tomato,Cherry,1620,2385,1965,2024-08-25
+Madhya Pradesh,Dewas,Mandi Dewas,Tomato,Cherry,1482,2278,1917,2024-08-25
+Maharashtra,Kolhapur,APMC Kolhapur,Chana (Gram),Kabuli,4773,5323,5026,2024-08-25
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Potato,Kufri Jyoti,1173,1523,1470,2024-08-25
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Potato,Local,1010,1305,1284,2024-08-25
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Sugarcane,Co-0238,297,361,343,2024-08-25
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Maize,Yellow,1687,1973,1747,2024-08-25
+Punjab,Amritsar,Grain Market Amritsar,Onion,Nasik Red,1211,1979,1560,2024-08-24
+Madhya Pradesh,Bhopal,Mandi Bhopal,Wheat,PBW-343,2155,2572,2387,2024-08-24
+Uttar Pradesh,Bareilly,Mandi Bareilly,Sugarcane,Co-0238,270,341,306,2024-08-24
+Punjab,Moga,Grain Market Moga,Tomato,Cherry,1749,2157,1995,2024-08-24
+Punjab,Jalandhar,Grain Market Jalandhar,Maize,Sweet Corn,1738,2028,1907,2024-08-24
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Tomato,Local,1360,1819,1735,2024-08-24
+Punjab,Ludhiana,Grain Market Ludhiana,Soybean,JS-335,4115,4699,4415,2024-08-23
+Punjab,Amritsar,Grain Market Amritsar,Potato,Jyoti,1118,1346,1189,2024-08-23
+Uttarakhand,Almora,APMC Almora,Potato,Kufri Jyoti,1179,1431,1376,2024-08-23
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Tomato,Local,1263,1731,1566,2024-08-23
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Tomato,Local,1324,1867,1773,2024-08-23
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Maize,Yellow,1701,2011,1805,2024-08-23
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Potato,Local,1004,1296,1289,2024-08-23
+Uttar Pradesh,Mathura,Mandi Mathura,Sugarcane,CoC-671,247,372,354,2024-08-22
+Madhya Pradesh,Rewa,Mandi Rewa,Potato,Kufri Chandramukhi,1119,1427,1279,2024-08-21
+Uttar Pradesh,Kanpur,Mandi Kanpur,Tomato,Local,1498,2182,1794,2024-08-21
+Rajasthan,Udaipur,Mandi Udaipur,Soybean,Local,4152,4527,4369,2024-08-20
+Madhya Pradesh,Dewas,Mandi Dewas,Rice,Sona Masoori,2752,3196,2984,2024-08-20
+Madhya Pradesh,Gwalior,Mandi Gwalior,Sugarcane,CoC-671,271,351,287,2024-08-20
+Uttar Pradesh,Varanasi,Mandi Varanasi,Sugarcane,Co-0238,255,386,331,2024-08-20
+Rajasthan,Alwar,Mandi Alwar,Sugarcane,CoC-671,258,353,301,2024-08-20
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Maize,Yellow,1746,1963,1875,2024-08-20
+Madhya Pradesh,Sagar,Mandi Sagar,Cotton,Hybrid,5238,5800,5529,2024-08-19
+Maharashtra,Nashik,APMC Nashik,Cotton,Hybrid,5366,6052,5671,2024-08-19
+Karnataka,Bellary,APMC Bellary,Chana (Gram),JG-11,4630,5084,4866,2024-08-18
+Maharashtra,Nagpur,APMC Nagpur,Cotton,DCH-32,5355,6028,5654,2024-08-18
+Maharashtra,Ahmednagar,APMC Ahmednagar,Cotton,American,5410,6120,5784,2024-08-18
+Karnataka,Davangere,APMC Davangere,Wheat,Lokwan,2148,2389,2255,2024-08-18
+Uttar Pradesh,Lucknow,Mandi Lucknow,Wheat,Sharbati,2104,2354,2250,2024-08-18
+Punjab,Patiala,Grain Market Patiala,Maize,Baby Corn,1695,1938,1789,2024-08-17
+Rajasthan,Alwar,Mandi Alwar,Cotton,American,5175,6263,5707,2024-08-17
+Rajasthan,Bikaner,Mandi Bikaner,Cotton,American,5139,5673,5359,2024-08-17
+Karnataka,Belgaum,APMC Belgaum,Tomato,Cherry,1682,2316,2018,2024-08-16
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Wheat,MP Wheat,2171,2364,2287,2024-08-16
+Maharashtra,Ahmednagar,APMC Ahmednagar,Cotton,American,5434,6221,5836,2024-08-16
+Karnataka,Davangere,APMC Davangere,Chana (Gram),Kabuli,4763,5146,4961,2024-08-16
+Madhya Pradesh,Dewas,Mandi Dewas,Cotton,American,5149,5903,5505,2024-08-16
+Madhya Pradesh,Indore,Mandi Indore,Cotton,Bunny,5309,5790,5536,2024-08-15
+Uttar Pradesh,Mathura,Mandi Mathura,Cotton,Hybrid,5181,6010,5598,2024-08-15
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Tomato,Local,1535,2184,1810,2024-08-14
+Rajasthan,Udaipur,Mandi Udaipur,Maize,Baby Corn,1688,1983,1865,2024-08-14
+Madhya Pradesh,Gwalior,Mandi Gwalior,Potato,Local,1068,1317,1153,2024-08-14
+Maharashtra,Solapur,APMC Solapur,Potato,Kufri Pukhraj,1092,1370,1273,2024-08-14
+Punjab,Patiala,Grain Market Patiala,Sugarcane,CO-86032,259,379,276,2024-08-14
+Karnataka,Shimoga,APMC Shimoga,Cotton,Bunny,5423,5887,5635,2024-08-13
+Maharashtra,Solapur,APMC Solapur,Tomato,Local,1453,2045,1714,2024-08-12
+Uttar Pradesh,Bareilly,Mandi Bareilly,Chana (Gram),Local,4573,4891,4720,2024-08-12
+Maharashtra,Kolhapur,APMC Kolhapur,Maize,Yellow,1670,1915,1762,2024-08-12
+Uttar Pradesh,Bareilly,Mandi Bareilly,Chana (Gram),Kabuli,4680,5088,4847,2024-08-12
+Karnataka,Raichur,APMC Raichur,Cotton,DCH-32,5076,5721,5407,2024-08-11
+Maharashtra,Nagpur,APMC Nagpur,Wheat,PBW-343,2044,2344,2242,2024-08-10
+Uttar Pradesh,Mathura,Mandi Mathura,Wheat,Lokwan,2046,2359,2249,2024-08-10
+Rajasthan,Udaipur,Mandi Udaipur,Tomato,Local,1631,2283,1996,2024-08-10
+Punjab,Ferozepur,Grain Market Ferozepur,Wheat,Sharbati,2025,2391,2161,2024-08-09
+Punjab,Patiala,Grain Market Patiala,Wheat,Sharbati,2067,2346,2243,2024-08-08
+Maharashtra,Ahmednagar,APMC Ahmednagar,Onion,White Onion,1369,1640,1475,2024-08-07
+Uttar Pradesh,Mathura,Mandi Mathura,Maize,Yellow,1694,1967,1794,2024-08-07
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Rice,Sona Masoori,2429,2816,2589,2024-08-07
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Tomato,Local,1469,1718,1713,2024-08-07
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Rice,Sona Masoori,2370,2697,2430,2024-08-07
+Rajasthan,Bikaner,Mandi Bikaner,Tomato,Desi,1641,2147,1889,2024-08-06
+Madhya Pradesh,Indore,Mandi Indore,Chana (Gram),Kabuli,4516,4804,4644,2024-08-06
+Maharashtra,Solapur,APMC Solapur,Cotton,Hybrid,5026,5533,5305,2024-08-06
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Onion,Bellary Red,1114,2020,1550,2024-08-06
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Rice,Sona Masoori,2515,2698,2633,2024-08-06
+Maharashtra,Ahmednagar,APMC Ahmednagar,Tomato,Local,1656,1998,1792,2024-08-05
+Punjab,Sangrur,Grain Market Sangrur,Sugarcane,Local,249,345,277,2024-08-05
+Madhya Pradesh,Indore,Mandi Indore,Maize,White,1692,1977,1860,2024-08-05
+Punjab,Moga,Grain Market Moga,Cotton,DCH-32,5250,5763,5480,2024-08-05
+Maharashtra,Pune,APMC Pune,Maize,Yellow,1649,1924,1816,2024-08-05
+Uttarakhand,Almora,APMC Almora,Rice,Sona Masoori,2402,2660,2517,2024-08-05
+Uttarakhand,Champawat,APMC Tanakpur,Rice,Basmati,2685,3158,2907,2024-08-05
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Rice,Basmati,2598,3161,2870,2024-08-05
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Maize,Yellow,1680,1959,1958,2024-08-05
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Soybean,JS-335,3883,4126,3969,2024-08-05
+Rajasthan,Kota,Mandi Kota,Potato,Kufri Pukhraj,1047,1346,1231,2024-08-03
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Sugarcane,Co-0238,312,352,338,2024-08-03
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Potato,Kufri Jyoti,1232,1442,1350,2024-08-03
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Sugarcane,Co-0238,312,355,346,2024-08-03
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Chana (Gram),JG-11,4443,4925,4676,2024-08-02
+Rajasthan,Udaipur,Mandi Udaipur,Chana (Gram),JG-11,4359,5045,4728,2024-08-02
+Uttarakhand,Bageshwar,APMC Bageshwar,Potato,Kufri Jyoti,1127,1421,1196,2024-08-02
+Rajasthan,Alwar,Mandi Alwar,Chana (Gram),Local,4468,4813,4609,2024-08-01
+Rajasthan,Bikaner,Mandi Bikaner,Chana (Gram),Local,4358,5035,4671,2024-07-31
+Uttar Pradesh,Lucknow,Mandi Lucknow,Tomato,Cherry,1602,1908,1759,2024-07-31
+Karnataka,Dharwad,APMC Dharwad,Sugarcane,CoC-671,244,314,291,2024-07-31
+Karnataka,Raichur,APMC Raichur,Soybean,NRC-37,3833,4251,4009,2024-07-31
+Punjab,Patiala,Grain Market Patiala,Cotton,DCH-32,5193,5773,5500,2024-07-31
+Karnataka,Mysore,APMC Mysore,Chana (Gram),JG-11,4514,4857,4698,2024-07-30
+Madhya Pradesh,Gwalior,Mandi Gwalior,Cotton,Hybrid,5175,5905,5564,2024-07-30
+Madhya Pradesh,Gwalior,Mandi Gwalior,Cotton,Bunny,4831,5897,5328,2024-07-30
+Madhya Pradesh,Ujjain,Mandi Ujjain,Soybean,JS-9560,3849,4271,4028,2024-07-30
+Punjab,Ludhiana,Grain Market Ludhiana,Potato,Kufri Pukhraj,1010,1370,1221,2024-07-29
+Karnataka,Davangere,APMC Davangere,Maize,Yellow,1624,1918,1818,2024-07-29
+Uttar Pradesh,Mathura,Mandi Mathura,Tomato,Hybrid,1385,1894,1620,2024-07-28
+Uttar Pradesh,Varanasi,Mandi Varanasi,Potato,Jyoti,1084,1317,1214,2024-07-28
+Uttar Pradesh,Varanasi,Mandi Varanasi,Onion,Nasik Red,1133,1528,1307,2024-07-28
+Maharashtra,Jalgaon,APMC Jalgaon,Tomato,Local,1368,2392,1919,2024-07-26
+Madhya Pradesh,Sagar,Mandi Sagar,Wheat,MP Wheat,1958,2217,2107,2024-07-26
+Madhya Pradesh,Bhopal,Mandi Bhopal,Rice,Basmati,2510,2898,2660,2024-07-26
+Madhya Pradesh,Sagar,Mandi Sagar,Cotton,American,4886,5607,5270,2024-07-26
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Chana (Gram),Desi,4282,4891,4569,2024-07-26
+Rajasthan,Alwar,Mandi Alwar,Cotton,American,4967,5624,5312,2024-07-26
+Madhya Pradesh,Rewa,Mandi Rewa,Wheat,Sharbati,1939,2269,2123,2024-07-24
+Karnataka,Mysore,APMC Mysore,Onion,Nasik Red,1214,1770,1517,2024-07-24
+Rajasthan,Jodhpur,Mandi Jodhpur,Tomato,Desi,1394,1935,1639,2024-07-24
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Potato,Jyoti,983,1240,1136,2024-07-22
+Punjab,Patiala,Grain Market Patiala,Wheat,MP Wheat,1863,2204,2047,2024-07-22
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Maize,Yellow,1582,1770,1650,2024-07-22
+Rajasthan,Bikaner,Mandi Bikaner,Rice,Sona Masoori,2348,2702,2495,2024-07-21
+Maharashtra,Jalgaon,APMC Jalgaon,Tomato,Hybrid,1510,1764,1609,2024-07-21
+Karnataka,Shimoga,APMC Shimoga,Wheat,MP Wheat,1905,2199,2034,2024-07-21
+Maharashtra,Nashik,APMC Nashik,Cotton,Hybrid,4739,5579,5112,2024-07-21
+Karnataka,Bellary,APMC Bellary,Maize,Sweet Corn,1554,1852,1722,2024-07-19
+Karnataka,Raichur,APMC Raichur,Potato,Kufri Pukhraj,1028,1316,1195,2024-07-19
+Rajasthan,Ajmer,Mandi Ajmer,Maize,Baby Corn,1594,1776,1663,2024-07-18
+Punjab,Moga,Grain Market Moga,Onion,Bellary Red,1063,1580,1279,2024-07-18
+Maharashtra,Ahmednagar,APMC Ahmednagar,Chana (Gram),Kabuli,4218,4703,4485,2024-07-17
+Maharashtra,Aurangabad,APMC Aurangabad,Soybean,JS-9560,3726,3983,3869,2024-07-17
+Punjab,Ludhiana,Grain Market Ludhiana,Tomato,Desi,1276,2209,1748,2024-07-17
+Madhya Pradesh,Rewa,Mandi Rewa,Chana (Gram),Local,4184,4673,4413,2024-07-17
+Punjab,Sangrur,Grain Market Sangrur,Sugarcane,Local,218,358,298,2024-07-17
+Uttar Pradesh,Meerut,Mandi Meerut,Rice,Ponni,2419,2884,2670,2024-07-17
+Uttar Pradesh,Agra,Mandi Agra,Onion,White Onion,1169,1692,1385,2024-07-17
+Madhya Pradesh,Sagar,Mandi Sagar,Sugarcane,CO-86032,237,345,245,2024-07-16
+Maharashtra,Kolhapur,APMC Kolhapur,Maize,Baby Corn,1483,1851,1682,2024-07-16
+Madhya Pradesh,Indore,Mandi Indore,Onion,Local,1275,1710,1502,2024-07-16
+Punjab,Patiala,Grain Market Patiala,Maize,Sweet Corn,1567,1856,1751,2024-07-16
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Soybean,JS-335,3908,4237,4015,2024-07-16
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Wheat,PBW-343,2054,2378,2296,2024-07-16
+Maharashtra,Jalgaon,APMC Jalgaon,Soybean,JS-9560,3650,3967,3824,2024-07-15
+Uttar Pradesh,Kanpur,Mandi Kanpur,Chana (Gram),Desi,4141,4541,4330,2024-07-15
+Karnataka,Shimoga,APMC Shimoga,Rice,Basmati,2410,2815,2599,2024-07-15
+Uttarakhand,Almora,APMC Almora,Tomato,Hybrid,1462,2130,1681,2024-07-15
+Uttarakhand,Bageshwar,APMC Bageshwar,Soybean,JS-335,3856,4101,4071,2024-07-15
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Onion,Nasik Red,1307,1568,1550,2024-07-15
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Tomato,Local,1431,1793,1453,2024-07-15
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Maize,Yellow,1712,1899,1885,2024-07-15
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Soybean,JS-335,3790,4148,3982,2024-07-15
+Punjab,Ferozepur,Grain Market Ferozepur,Wheat,Lokwan,1856,2195,2075,2024-07-14
+Rajasthan,Ajmer,Mandi Ajmer,Chana (Gram),Desi,4098,4546,4326,2024-07-14
+Karnataka,Dharwad,APMC Dharwad,Potato,Kufri Pukhraj,993,1247,1096,2024-07-14
+Maharashtra,Solapur,APMC Solapur,Onion,Local,1239,1850,1568,2024-07-14
+Punjab,Jalandhar,Grain Market Jalandhar,Onion,White Onion,1043,1511,1304,2024-07-14
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Potato,Local,1128,1403,1244,2024-07-14
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Soybean,JS-335,3883,4098,4087,2024-07-14
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Onion,Nasik Red,1432,1738,1476,2024-07-14
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Onion,Local,1085,1896,1502,2024-07-13
+Punjab,Amritsar,Grain Market Amritsar,Sugarcane,CO-86032,216,310,219,2024-07-13
+Uttarakhand,Champawat,APMC Tanakpur,Wheat,PBW-343,2086,2318,2150,2024-07-13
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Wheat,PBW-343,2027,2391,2098,2024-07-13
+Karnataka,Shimoga,APMC Shimoga,Onion,Bellary Red,1195,1784,1452,2024-07-12
+Uttar Pradesh,Kanpur,Mandi Kanpur,Chana (Gram),Desi,4229,4486,4334,2024-07-12
+Rajasthan,Jaipur,Mandi Jaipur,Wheat,Lokwan,1853,2126,1977,2024-07-11
+Karnataka,Mysore,APMC Mysore,Cotton,Bunny,4783,5113,4967,2024-07-11
+Rajasthan,Jaipur,Mandi Jaipur,Cotton,DCH-32,4505,5468,4947,2024-07-11
+Karnataka,Belgaum,APMC Belgaum,Chana (Gram),Desi,4078,4613,4327,2024-07-11
+Uttar Pradesh,Varanasi,Mandi Varanasi,Tomato,Desi,1371,2032,1664,2024-07-10
+Madhya Pradesh,Gwalior,Mandi Gwalior,Soybean,JS-335,3631,3920,3735,2024-07-10
+Maharashtra,Nagpur,APMC Nagpur,Wheat,PBW-343,1797,2118,2001,2024-07-10
+Punjab,Ludhiana,Grain Market Ludhiana,Rice,Sona Masoori,2252,2850,2577,2024-07-10
+Karnataka,Hassan,APMC Hassan,Potato,Kufri Pukhraj,918,1166,1079,2024-07-10
+Punjab,Jalandhar,Grain Market Jalandhar,Chana (Gram),JG-11,4166,4492,4326,2024-07-10
+Karnataka,Raichur,APMC Raichur,Potato,Local,1000,1272,1149,2024-07-10
+Rajasthan,Bikaner,Mandi Bikaner,Sugarcane,Co-0238,205,335,223,2024-07-09
+Maharashtra,Ahmednagar,APMC Ahmednagar,Chana (Gram),JG-11,4089,4602,4354,2024-07-09
+Punjab,Amritsar,Grain Market Amritsar,Maize,White,1495,1833,1636,2024-07-09
+Maharashtra,Nagpur,APMC Nagpur,Chana (Gram),Desi,4046,4376,4174,2024-07-08
+Rajasthan,Udaipur,Mandi Udaipur,Soybean,JS-9560,3548,3828,3662,2024-07-08
+Rajasthan,Alwar,Mandi Alwar,Chana (Gram),JG-11,3982,4568,4268,2024-07-08
+Rajasthan,Udaipur,Mandi Udaipur,Tomato,Hybrid,1353,1938,1639,2024-07-07
+Maharashtra,Nashik,APMC Nashik,Soybean,Local,3546,3928,3745,2024-07-07
+Maharashtra,Nagpur,APMC Nagpur,Wheat,Lokwan,1824,2211,1971,2024-07-06
+Maharashtra,Nashik,APMC Nashik,Soybean,NRC-37,3552,3864,3717,2024-07-06
+Punjab,Ludhiana,Grain Market Ludhiana,Chana (Gram),Kabuli,4031,4608,4362,2024-07-05
+Maharashtra,Aurangabad,APMC Aurangabad,Potato,Jyoti,916,1180,1070,2024-07-05
+Punjab,Amritsar,Grain Market Amritsar,Chana (Gram),Local,3983,4507,4200,2024-07-04
+Karnataka,Dharwad,APMC Dharwad,Tomato,Desi,1211,1999,1600,2024-07-04
+Rajasthan,Kota,Mandi Kota,Soybean,Local,3556,3728,3623,2024-07-03
+Karnataka,Dharwad,APMC Dharwad,Chana (Gram),Desi,3940,4528,4243,2024-07-03
+Punjab,Jalandhar,Grain Market Jalandhar,Onion,Local,985,1472,1278,2024-07-03
+Rajasthan,Ajmer,Mandi Ajmer,Chana (Gram),JG-11,3966,4524,4279,2024-07-02
+Uttar Pradesh,Meerut,Mandi Meerut,Chana (Gram),Kabuli,3923,4331,4081,2024-07-02
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Maize,White,1406,1687,1585,2024-06-30
+Punjab,Amritsar,Grain Market Amritsar,Rice,Basmati,2234,2668,2479,2024-06-30
+Uttar Pradesh,Bareilly,Mandi Bareilly,Wheat,Lokwan,1798,2152,1967,2024-06-30
+Karnataka,Dharwad,APMC Dharwad,Maize,Yellow,1450,1688,1608,2024-06-29
+Maharashtra,Jalgaon,APMC Jalgaon,Tomato,Local,1392,1754,1548,2024-06-29
+Punjab,Ludhiana,Grain Market Ludhiana,Tomato,Cherry,1439,1960,1665,2024-06-29
+Rajasthan,Udaipur,Mandi Udaipur,Potato,Jyoti,915,1242,1046,2024-06-29
+Rajasthan,Nagaur,Mandi Nagaur,Maize,White,1463,1738,1599,2024-06-29
+Uttar Pradesh,Varanasi,Mandi Varanasi,Cotton,American,4418,4781,4633,2024-06-29
+Punjab,Patiala,Grain Market Patiala,Onion,White Onion,947,1627,1279,2024-06-29
+Maharashtra,Nashik,APMC Nashik,Maize,Yellow,1966,2291,2107,2024-06-28
+Rajasthan,Jodhpur,Mandi Jodhpur,Chana (Gram),Kabuli,5361,5923,5657,2024-06-27
+Punjab,Amritsar,Grain Market Amritsar,Onion,Local,1377,2022,1689,2024-06-27
+Madhya Pradesh,Indore,Mandi Indore,Maize,Sweet Corn,1922,2171,2083,2024-06-27
+Madhya Pradesh,Ujjain,Mandi Ujjain,Soybean,NRC-37,4665,4967,4796,2024-06-27
+Karnataka,Belgaum,APMC Belgaum,Sugarcane,CO-86032,292,379,292,2024-06-26
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Wheat,Lokwan,2153,2391,2347,2024-06-26
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Soybean,JS-335,3897,4161,4133,2024-06-26
+Uttarakhand,Champawat,APMC Tanakpur,Wheat,Lokwan,2160,2307,2194,2024-06-25
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Potato,Kufri Jyoti,1058,1513,1454,2024-06-25
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Soybean,JS-335,3827,4174,3977,2024-06-25
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Onion,Nasik Red,1394,1697,1615,2024-06-25
+Rajasthan,Kota,Mandi Kota,Cotton,Hybrid,6001,6468,6233,2024-06-24
+Punjab,Sangrur,Grain Market Sangrur,Soybean,JS-9560,4521,5007,4789,2024-06-24
+Uttar Pradesh,Meerut,Mandi Meerut,Wheat,PBW-343,2433,2780,2604,2024-06-24
+Maharashtra,Solapur,APMC Solapur,Sugarcane,CO-86032,290,422,351,2024-06-24
+Punjab,Ferozepur,Grain Market Ferozepur,Soybean,JS-9560,4668,4949,4774,2024-06-24
+Uttarakhand,Almora,APMC Almora,Potato,Local,1088,1321,1171,2024-06-24
+Uttarakhand,Bageshwar,APMC Bageshwar,Maize,Yellow,1717,2013,1985,2024-06-24
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Soybean,JS-335,3811,4224,4034,2024-06-24
+Madhya Pradesh,Indore,Mandi Indore,Wheat,MP Wheat,2421,2673,2542,2024-06-23
+Punjab,Ferozepur,Grain Market Ferozepur,Maize,White,1923,2181,2074,2024-06-23
+Uttar Pradesh,Mathura,Mandi Mathura,Soybean,JS-335,4656,5054,4848,2024-06-23
+Maharashtra,Nashik,APMC Nashik,Rice,Ponni,2953,3287,3089,2024-06-22
+Uttar Pradesh,Lucknow,Mandi Lucknow,Maize,Sweet Corn,1916,2188,2010,2024-06-22
+Karnataka,Belgaum,APMC Belgaum,Soybean,Local,4640,5066,4811,2024-06-22
+Madhya Pradesh,Dewas,Mandi Dewas,Rice,Sona Masoori,3006,3461,3245,2024-06-22
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Wheat,Lokwan,2180,2394,2306,2024-06-22
+Madhya Pradesh,Gwalior,Mandi Gwalior,Maize,Sweet Corn,1896,2179,2063,2024-06-21
+Punjab,Bathinda,Grain Market Bathinda,Potato,Jyoti,1219,1533,1402,2024-06-21
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Rice,Basmati,2531,2973,2856,2024-06-21
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Soybean,JS-335,3907,4223,3963,2024-06-21
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Tomato,Hybrid,1445,1926,1796,2024-06-21
+Rajasthan,Bikaner,Mandi Bikaner,Onion,White Onion,1531,2050,1754,2024-06-20
+Madhya Pradesh,Sagar,Mandi Sagar,Cotton,American,5938,6795,6382,2024-06-20
+Rajasthan,Udaipur,Mandi Udaipur,Soybean,Local,4603,5045,4800,2024-06-20
+Uttar Pradesh,Agra,Mandi Agra,Sugarcane,CoC-671,271,400,361,2024-06-20
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Soybean,JS-335,4574,5032,4774,2024-06-19
+Punjab,Amritsar,Grain Market Amritsar,Sugarcane,Local,290,390,353,2024-06-19
+Madhya Pradesh,Rewa,Mandi Rewa,Rice,IR-36,2939,3511,3233,2024-06-18
+Uttar Pradesh,Agra,Mandi Agra,Wheat,PBW-343,2306,2569,2465,2024-06-18
+Punjab,Jalandhar,Grain Market Jalandhar,Rice,Basmati,3028,3274,3171,2024-06-18
+Rajasthan,Alwar,Mandi Alwar,Rice,Ponni,2936,3232,3082,2024-06-18
+Maharashtra,Jalgaon,APMC Jalgaon,Cotton,Bunny,5685,6256,5943,2024-06-18
+Madhya Pradesh,Bhopal,Mandi Bhopal,Onion,Local,1397,2011,1702,2024-06-18
+Uttar Pradesh,Agra,Mandi Agra,Sugarcane,Local,297,414,347,2024-06-18
+Madhya Pradesh,Dewas,Mandi Dewas,Soybean,JS-9560,4476,5041,4754,2024-06-18
+Maharashtra,Pune,APMC Pune,Potato,Kufri Chandramukhi,1246,1498,1384,2024-06-17
+Punjab,Jalandhar,Grain Market Jalandhar,Wheat,MP Wheat,2323,2647,2505,2024-06-17
+Rajasthan,Alwar,Mandi Alwar,Tomato,Local,1586,2472,2031,2024-06-17
+Uttar Pradesh,Kanpur,Mandi Kanpur,Tomato,Cherry,1894,2415,2148,2024-06-16
+Karnataka,Dharwad,APMC Dharwad,Onion,Bellary Red,1321,2121,1690,2024-06-16
+Punjab,Ferozepur,Grain Market Ferozepur,Potato,Kufri Chandramukhi,1185,1476,1320,2024-06-16
+Madhya Pradesh,Ujjain,Mandi Ujjain,Cotton,American,5909,6363,6093,2024-06-16
+Karnataka,Mysore,APMC Mysore,Cotton,Bunny,5836,6330,6038,2024-06-16
+Uttar Pradesh,Bareilly,Mandi Bareilly,Soybean,Local,4506,4948,4730,2024-06-16
+Uttar Pradesh,Meerut,Mandi Meerut,Rice,Basmati,2888,3277,3070,2024-06-15
+Madhya Pradesh,Ujjain,Mandi Ujjain,Maize,White,1898,2208,2042,2024-06-15
+Uttar Pradesh,Agra,Mandi Agra,Rice,IR-36,2875,3329,3139,2024-06-15
+Uttar Pradesh,Lucknow,Mandi Lucknow,Onion,Local,1600,2152,1884,2024-06-15
+Karnataka,Raichur,APMC Raichur,Wheat,PBW-343,2305,2692,2466,2024-06-15
+Uttar Pradesh,Meerut,Mandi Meerut,Potato,Kufri Chandramukhi,1177,1454,1360,2024-06-14
+Rajasthan,Kota,Mandi Kota,Soybean,NRC-37,4484,4774,4638,2024-06-14
+Rajasthan,Nagaur,Mandi Nagaur,Wheat,Sharbati,2284,2526,2383,2024-06-13
+Maharashtra,Jalgaon,APMC Jalgaon,Sugarcane,CoC-671,282,377,375,2024-06-13
+Punjab,Amritsar,Grain Market Amritsar,Maize,Baby Corn,1911,2075,2014,2024-06-12
+Rajasthan,Kota,Mandi Kota,Sugarcane,Local,291,348,291,2024-06-12
+Madhya Pradesh,Ujjain,Mandi Ujjain,Onion,Local,1436,2015,1769,2024-06-11
+Karnataka,Raichur,APMC Raichur,Onion,Bellary Red,1492,2132,1830,2024-06-11
+Maharashtra,Aurangabad,APMC Aurangabad,Cotton,American,5610,6238,5938,2024-06-10
+Punjab,Amritsar,Grain Market Amritsar,Chana (Gram),JG-11,5014,5320,5138,2024-06-10
+Karnataka,Shimoga,APMC Shimoga,Tomato,Local,1805,2307,2073,2024-06-09
+Rajasthan,Jodhpur,Mandi Jodhpur,Cotton,American,5642,6302,5937,2024-06-09
+Punjab,Amritsar,Grain Market Amritsar,Maize,Sweet Corn,1861,2127,1945,2024-06-08
+Punjab,Patiala,Grain Market Patiala,Cotton,American,5576,6364,5957,2024-06-08
+Rajasthan,Ajmer,Mandi Ajmer,Maize,Baby Corn,1800,2068,1957,2024-06-08
+Madhya Pradesh,Gwalior,Mandi Gwalior,Potato,Jyoti,1185,1447,1310,2024-06-08
+Rajasthan,Nagaur,Mandi Nagaur,Sugarcane,Local,268,394,357,2024-06-08
+Rajasthan,Kota,Mandi Kota,Wheat,Sharbati,2216,2475,2332,2024-06-07
+Madhya Pradesh,Indore,Mandi Indore,Cotton,DCH-32,5687,6046,5853,2024-06-07
+Rajasthan,Alwar,Mandi Alwar,Potato,Jyoti,1186,1489,1320,2024-06-07
+Rajasthan,Kota,Mandi Kota,Tomato,Hybrid,1856,2637,2294,2024-06-07
+Uttar Pradesh,Bareilly,Mandi Bareilly,Soybean,JS-335,4339,4841,4625,2024-06-07
+Maharashtra,Kolhapur,APMC Kolhapur,Onion,Local,1416,2136,1735,2024-06-06
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Potato,Jyoti,1167,1435,1254,2024-06-06
+Rajasthan,Kota,Mandi Kota,Rice,Ponni,2808,3323,3058,2024-06-05
+Uttarakhand,Almora,APMC Almora,Chana (Gram),Desi,4285,4805,4619,2024-06-05
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Potato,Local,1000,1301,1143,2024-06-05
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Soybean,JS-335,3919,4130,4086,2024-06-05
+Madhya Pradesh,Sagar,Mandi Sagar,Chana (Gram),Desi,5007,5370,5196,2024-06-04
+Madhya Pradesh,Rewa,Mandi Rewa,Wheat,PBW-343,2206,2635,2421,2024-06-04
+Madhya Pradesh,Dewas,Mandi Dewas,Rice,IR-36,2878,3340,3145,2024-06-04
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Potato,Local,1048,1289,1242,2024-06-04
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Tomato,Hybrid,1621,2066,1724,2024-06-04
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Potato,Kufri Jyoti,1109,1406,1399,2024-06-04
+Madhya Pradesh,Indore,Mandi Indore,Chana (Gram),Kabuli,5053,5549,5272,2024-06-03
+Maharashtra,Kolhapur,APMC Kolhapur,Cotton,Hybrid,5704,6584,6144,2024-06-03
+Karnataka,Raichur,APMC Raichur,Onion,Bellary Red,1274,1762,1514,2024-06-02
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Tomato,Desi,1664,2058,1836,2024-06-02
+Uttar Pradesh,Bareilly,Mandi Bareilly,Soybean,JS-335,4353,4849,4554,2024-06-02
+Rajasthan,Jodhpur,Mandi Jodhpur,Onion,Bellary Red,1238,1912,1608,2024-06-02
+Madhya Pradesh,Gwalior,Mandi Gwalior,Onion,White Onion,1512,1890,1743,2024-06-02
+Uttarakhand,Champawat,APMC Tanakpur,Soybean,JS-335,3937,4090,3994,2024-06-02
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Potato,Kufri Jyoti,1201,1441,1316,2024-06-02
+Madhya Pradesh,Rewa,Mandi Rewa,Onion,Local,1394,2029,1677,2024-06-01
+Rajasthan,Jodhpur,Mandi Jodhpur,Tomato,Desi,1773,2579,2212,2024-06-01
+Uttarakhand,Bageshwar,APMC Bageshwar,Sugarcane,Co-0238,308,353,352,2024-06-01
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Soybean,JS-335,3927,4109,3991,2024-06-01
+Karnataka,Hassan,APMC Hassan,Wheat,Lokwan,2238,2453,2297,2024-05-31
+Maharashtra,Solapur,APMC Solapur,Chana (Gram),JG-11,4972,5271,5109,2024-05-31
+Karnataka,Raichur,APMC Raichur,Maize,Yellow,1756,2025,1892,2024-05-31
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Potato,Local,1064,1273,1270,2024-05-31
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Chana (Gram),Desi,4435,4642,4505,2024-05-31
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Onion,Nasik Red,1386,1753,1408,2024-05-31
+Punjab,Sangrur,Grain Market Sangrur,Soybean,Local,4305,4521,4455,2024-05-30
+Uttar Pradesh,Varanasi,Mandi Varanasi,Chana (Gram),Desi,4898,5379,5182,2024-05-30
+Rajasthan,Udaipur,Mandi Udaipur,Wheat,Sharbati,2140,2533,2310,2024-05-29
+Maharashtra,Jalgaon,APMC Jalgaon,Chana (Gram),Desi,4810,5196,4973,2024-05-28
+Uttar Pradesh,Lucknow,Mandi Lucknow,Potato,Kufri Chandramukhi,1191,1420,1301,2024-05-28
+Uttar Pradesh,Bareilly,Mandi Bareilly,Soybean,NRC-37,4192,4588,4416,2024-05-27
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Tomato,Hybrid,1440,2023,1774,2024-05-27
+Madhya Pradesh,Gwalior,Mandi Gwalior,Maize,Sweet Corn,1745,1979,1847,2024-05-27
+Maharashtra,Nashik,APMC Nashik,Sugarcane,CO-86032,273,334,334,2024-05-26
+Rajasthan,Bikaner,Mandi Bikaner,Sugarcane,CO-86032,261,387,282,2024-05-26
+Uttar Pradesh,Mathura,Mandi Mathura,Tomato,Cherry,1675,2336,2012,2024-05-25
+Punjab,Bathinda,Grain Market Bathinda,Onion,Bellary Red,1363,1713,1541,2024-05-25
+Rajasthan,Ajmer,Mandi Ajmer,Chana (Gram),Local,4767,5246,4983,2024-05-25
+Punjab,Jalandhar,Grain Market Jalandhar,Cotton,Hybrid,5460,6268,5882,2024-05-24
+Punjab,Patiala,Grain Market Patiala,Chana (Gram),Local,4810,5231,5006,2024-05-24
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Wheat,Sharbati,2201,2387,2264,2024-05-24
+Rajasthan,Bikaner,Mandi Bikaner,Sugarcane,CO-86032,268,363,305,2024-05-24
+Punjab,Moga,Grain Market Moga,Chana (Gram),Local,4732,5317,4976,2024-05-21
+Rajasthan,Udaipur,Mandi Udaipur,Sugarcane,Co-0238,260,334,260,2024-05-20
+Rajasthan,Jaipur,Mandi Jaipur,Rice,Ponni,2757,3179,2976,2024-05-20
+Punjab,Moga,Grain Market Moga,Tomato,Desi,1719,2052,1849,2024-05-20
+Madhya Pradesh,Ujjain,Mandi Ujjain,Potato,Kufri Pukhraj,1084,1322,1164,2024-05-20
+Punjab,Patiala,Grain Market Patiala,Maize,White,1730,1928,1813,2024-05-19
+Punjab,Ferozepur,Grain Market Ferozepur,Potato,Local,1147,1333,1206,2024-05-19
+Maharashtra,Pune,APMC Pune,Cotton,American,5314,5844,5627,2024-05-19
+Karnataka,Shimoga,APMC Shimoga,Cotton,American,5382,5805,5616,2024-05-18
+Karnataka,Raichur,APMC Raichur,Maize,Baby Corn,1730,1949,1883,2024-05-17
+Uttar Pradesh,Bareilly,Mandi Bareilly,Cotton,Bunny,5188,6063,5583,2024-05-16
+Punjab,Ferozepur,Grain Market Ferozepur,Rice,Sona Masoori,2655,3188,2915,2024-05-16
+Uttar Pradesh,Lucknow,Mandi Lucknow,Onion,Bellary Red,1290,2001,1669,2024-05-16
+Karnataka,Bellary,APMC Bellary,Onion,Nasik Red,1214,1767,1533,2024-05-16
+Punjab,Amritsar,Grain Market Amritsar,Cotton,Hybrid,5127,6074,5604,2024-05-15
+Rajasthan,Jaipur,Mandi Jaipur,Sugarcane,Co-0238,266,330,326,2024-05-15
+Rajasthan,Ajmer,Mandi Ajmer,Maize,Sweet Corn,1704,1915,1777,2024-05-15
+Punjab,Patiala,Grain Market Patiala,Onion,Bellary Red,1386,1701,1518,2024-05-15
+Uttarakhand,Bageshwar,APMC Bageshwar,Rice,Sona Masoori,2439,2708,2480,2024-05-15
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Chana (Gram),Kabuli,4573,5103,4861,2024-05-14
+Rajasthan,Udaipur,Mandi Udaipur,Wheat,MP Wheat,2067,2407,2225,2024-05-14
+Karnataka,Dharwad,APMC Dharwad,Wheat,Sharbati,2114,2309,2165,2024-05-14
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Wheat,Lokwan,2193,2336,2332,2024-05-14
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Sugarcane,Co-0238,301,353,336,2024-05-14
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Onion,Nasik Red,1372,1751,1491,2024-05-14
+Punjab,Sangrur,Grain Market Sangrur,Onion,Nasik Red,1321,1813,1544,2024-05-13
+Madhya Pradesh,Ujjain,Mandi Ujjain,Sugarcane,CO-86032,254,335,254,2024-05-13
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Chana (Gram),Desi,4388,4658,4452,2024-05-13
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Potato,Local,1001,1442,1305,2024-05-13
+Karnataka,Belgaum,APMC Belgaum,Cotton,Hybrid,5320,5716,5495,2024-05-12
+Rajasthan,Bikaner,Mandi Bikaner,Soybean,Local,4008,4557,4268,2024-05-12
+Punjab,Moga,Grain Market Moga,Cotton,DCH-32,5013,5717,5359,2024-05-12
+Uttarakhand,Almora,APMC Almora,Soybean,JS-335,3856,4169,3919,2024-05-12
+Uttarakhand,Champawat,APMC Tanakpur,Wheat,PBW-343,2130,2327,2271,2024-05-12
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Chana (Gram),Desi,4300,4649,4545,2024-05-12
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Chana (Gram),Desi,4291,4786,4758,2024-05-12
+Uttar Pradesh,Varanasi,Mandi Varanasi,Wheat,Lokwan,2095,2391,2269,2024-05-11
+Uttar Pradesh,Mathura,Mandi Mathura,Chana (Gram),Local,4518,5007,4785,2024-05-11
+Maharashtra,Solapur,APMC Solapur,Sugarcane,Co-0238,237,332,313,2024-05-11
+Punjab,Bathinda,Grain Market Bathinda,Soybean,Local,4063,4266,4192,2024-05-11
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Tomato,Local,1323,1879,1784,2024-05-11
+Rajasthan,Kota,Mandi Kota,Rice,Sona Masoori,2613,3042,2822,2024-05-10
+Rajasthan,Jaipur,Mandi Jaipur,Soybean,JS-335,4048,4315,4210,2024-05-10
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Sugarcane,Co-0238,298,344,325,2024-05-10
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Onion,Nasik Red,1294,1703,1381,2024-05-10
+Maharashtra,Jalgaon,APMC Jalgaon,Wheat,MP Wheat,2064,2450,2247,2024-05-09
+Rajasthan,Kota,Mandi Kota,Wheat,Lokwan,2068,2388,2186,2024-05-09
+Punjab,Jalandhar,Grain Market Jalandhar,Onion,Bellary Red,1399,1805,1589,2024-05-08
+Karnataka,Shimoga,APMC Shimoga,Maize,Sweet Corn,1652,1943,1787,2024-05-08
+Rajasthan,Ajmer,Mandi Ajmer,Maize,Yellow,1676,1955,1837,2024-05-08
+Maharashtra,Aurangabad,APMC Aurangabad,Onion,White Onion,1281,1920,1578,2024-05-07
+Karnataka,Bellary,APMC Bellary,Rice,Basmati,2632,3088,2841,2024-05-07
+Punjab,Jalandhar,Grain Market Jalandhar,Tomato,Local,1398,2196,1822,2024-05-06
+Uttar Pradesh,Lucknow,Mandi Lucknow,Rice,Basmati,2628,2822,2690,2024-05-06
+Rajasthan,Alwar,Mandi Alwar,Wheat,MP Wheat,1991,2250,2086,2024-05-06
+Karnataka,Raichur,APMC Raichur,Cotton,American,5114,5940,5538,2024-05-06
+Rajasthan,Jodhpur,Mandi Jodhpur,Rice,IR-36,2614,3028,2839,2024-05-05
+Punjab,Amritsar,Grain Market Amritsar,Chana (Gram),Desi,4486,5000,4789,2024-05-05
+Punjab,Moga,Grain Market Moga,Onion,Nasik Red,1363,1931,1682,2024-05-04
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Wheat,Lokwan,2063,2400,2204,2024-05-04
+Maharashtra,Kolhapur,APMC Kolhapur,Wheat,Lokwan,2002,2330,2149,2024-05-04
+Uttar Pradesh,Meerut,Mandi Meerut,Sugarcane,Local,239,333,285,2024-05-04
+Rajasthan,Udaipur,Mandi Udaipur,Maize,White,1588,1936,1744,2024-05-04
+Uttar Pradesh,Kanpur,Mandi Kanpur,Soybean,JS-335,3988,4318,4119,2024-05-04
+Punjab,Ludhiana,Grain Market Ludhiana,Maize,Yellow,1614,1854,1701,2024-05-04
+Maharashtra,Kolhapur,APMC Kolhapur,Wheat,MP Wheat,1967,2338,2180,2024-05-03
+Maharashtra,Pune,APMC Pune,Soybean,JS-335,3943,4162,4006,2024-05-03
+Uttar Pradesh,Lucknow,Mandi Lucknow,Wheat,Lokwan,2037,2317,2209,2024-05-03
+Rajasthan,Nagaur,Mandi Nagaur,Wheat,Sharbati,1962,2267,2066,2024-05-02
+Punjab,Ferozepur,Grain Market Ferozepur,Cotton,Bunny,4983,5513,5276,2024-05-02
+Uttar Pradesh,Kanpur,Mandi Kanpur,Rice,IR-36,2504,3071,2746,2024-05-02
+Uttar Pradesh,Kanpur,Mandi Kanpur,Cotton,Hybrid,4953,5421,5185,2024-05-02
+Karnataka,Dharwad,APMC Dharwad,Sugarcane,CoC-671,249,303,303,2024-05-01
+Maharashtra,Nagpur,APMC Nagpur,Rice,IR-36,2507,2774,2617,2024-05-01
+Rajasthan,Alwar,Mandi Alwar,Wheat,MP Wheat,2008,2207,2099,2024-05-01
+Rajasthan,Bikaner,Mandi Bikaner,Tomato,Cherry,1628,2071,1854,2024-05-01
+Punjab,Patiala,Grain Market Patiala,Maize,Sweet Corn,1660,1911,1826,2024-04-30
+Uttar Pradesh,Kanpur,Mandi Kanpur,Rice,Sona Masoori,2484,3042,2783,2024-04-30
+Maharashtra,Nagpur,APMC Nagpur,Chana (Gram),Local,4315,4900,4589,2024-04-29
+Rajasthan,Nagaur,Mandi Nagaur,Tomato,Hybrid,1533,1982,1793,2024-04-28
+Maharashtra,Solapur,APMC Solapur,Sugarcane,CoC-671,226,367,254,2024-04-28
+Punjab,Bathinda,Grain Market Bathinda,Maize,Baby Corn,1553,1820,1726,2024-04-28
+Rajasthan,Ajmer,Mandi Ajmer,Cotton,DCH-32,4791,5793,5282,2024-04-27
+Maharashtra,Ahmednagar,APMC Ahmednagar,Soybean,NRC-37,3805,4282,4033,2024-04-26
+Maharashtra,Kolhapur,APMC Kolhapur,Chana (Gram),JG-11,4324,4890,4639,2024-04-26
+Maharashtra,Nashik,APMC Nashik,Potato,Kufri Pukhraj,1043,1322,1204,2024-04-26
+Madhya Pradesh,Gwalior,Mandi Gwalior,Wheat,MP Wheat,1998,2308,2190,2024-04-26
+Maharashtra,Jalgaon,APMC Jalgaon,Wheat,Lokwan,1892,2298,2143,2024-04-25
+Punjab,Sangrur,Grain Market Sangrur,Tomato,Local,1615,1900,1740,2024-04-24
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Rice,Sona Masoori,2416,2743,2603,2024-04-24
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Wheat,Lokwan,2172,2408,2225,2024-04-24
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Chana (Gram),Desi,4430,4646,4492,2024-04-24
+Madhya Pradesh,Bhopal,Mandi Bhopal,Tomato,Cherry,1530,1855,1658,2024-04-23
+Karnataka,Dharwad,APMC Dharwad,Wheat,MP Wheat,1874,2271,2056,2024-04-23
+Punjab,Bathinda,Grain Market Bathinda,Rice,IR-36,2430,2716,2616,2024-04-23
+Rajasthan,Alwar,Mandi Alwar,Maize,Yellow,1575,1886,1695,2024-04-23
+Uttarakhand,Almora,APMC Almora,Rice,Sona Masoori,2455,2664,2652,2024-04-23
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Onion,Nasik Red,1407,1714,1422,2024-04-23
+Uttarakhand,Champawat,APMC Tanakpur,Tomato,Local,1480,1705,1590,2024-04-23
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Tomato,Local,1463,1867,1485,2024-04-23
+Maharashtra,Ahmednagar,APMC Ahmednagar,Chana (Gram),JG-11,4283,4629,4493,2024-04-22
+Uttar Pradesh,Mathura,Mandi Mathura,Cotton,DCH-32,4724,5329,5003,2024-04-22
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Onion,Nasik Red,1346,1664,1574,2024-04-22
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Rice,Sona Masoori,2381,2737,2693,2024-04-22
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Wheat,PBW-343,2152,2336,2329,2024-04-21
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Rice,Sona Masoori,2490,2683,2669,2024-04-21
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Sugarcane,Co-0238,310,359,341,2024-04-21
+Rajasthan,Bikaner,Mandi Bikaner,Sugarcane,CO-86032,238,338,247,2024-04-20
+Punjab,Ludhiana,Grain Market Ludhiana,Tomato,Hybrid,1420,2395,1944,2024-04-20
+Uttarakhand,Bageshwar,APMC Bageshwar,Rice,Basmati,2502,2997,2726,2024-04-19
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Rice,Basmati,2521,3048,2888,2024-04-19
+Maharashtra,Ahmednagar,APMC Ahmednagar,Sugarcane,Local,230,332,322,2024-04-18
+Maharashtra,Pune,APMC Pune,Sugarcane,Co-0238,238,321,284,2024-04-18
+Maharashtra,Nagpur,APMC Nagpur,Tomato,Cherry,1295,1864,1593,2024-04-17
+Madhya Pradesh,Dewas,Mandi Dewas,Rice,IR-36,2359,2839,2584,2024-04-17
+Uttar Pradesh,Meerut,Mandi Meerut,Rice,IR-36,2372,2773,2597,2024-04-15
+Karnataka,Bellary,APMC Bellary,Onion,Bellary Red,1217,1655,1388,2024-04-15
+Madhya Pradesh,Sagar,Mandi Sagar,Potato,Local,985,1292,1181,2024-04-14
+Rajasthan,Bikaner,Mandi Bikaner,Maize,White,1475,1749,1618,2024-04-13
+Karnataka,Raichur,APMC Raichur,Rice,IR-36,2298,2704,2469,2024-04-13
+Karnataka,Mysore,APMC Mysore,Rice,IR-36,2333,2836,2622,2024-04-13
+Karnataka,Davangere,APMC Davangere,Tomato,Cherry,1360,1817,1578,2024-04-12
+Karnataka,Mysore,APMC Mysore,Potato,Kufri Chandramukhi,934,1205,1065,2024-04-12
+Punjab,Ludhiana,Grain Market Ludhiana,Potato,Kufri Chandramukhi,984,1316,1189,2024-04-12
+Karnataka,Hassan,APMC Hassan,Onion,White Onion,1225,1573,1381,2024-04-12
+Maharashtra,Pune,APMC Pune,Onion,Bellary Red,1025,1616,1334,2024-04-11
+Karnataka,Hassan,APMC Hassan,Wheat,MP Wheat,1811,2154,1945,2024-04-10
+Rajasthan,Alwar,Mandi Alwar,Wheat,MP Wheat,1869,2229,2038,2024-04-10
+Uttar Pradesh,Bareilly,Mandi Bareilly,Sugarcane,CoC-671,210,338,292,2024-04-09
+Uttar Pradesh,Varanasi,Mandi Varanasi,Sugarcane,Local,204,304,261,2024-04-09
+Punjab,Ludhiana,Grain Market Ludhiana,Onion,White Onion,1260,1720,1492,2024-04-09
+Karnataka,Dharwad,APMC Dharwad,Maize,White,1482,1786,1683,2024-04-09
+Madhya Pradesh,Bhopal,Mandi Bhopal,Chana (Gram),Kabuli,4110,4477,4316,2024-04-08
+Rajasthan,Bikaner,Mandi Bikaner,Sugarcane,Co-0238,230,330,260,2024-04-08
+Madhya Pradesh,Gwalior,Mandi Gwalior,Tomato,Cherry,1514,2081,1753,2024-04-08
+Karnataka,Raichur,APMC Raichur,Tomato,Hybrid,1408,2232,1775,2024-04-07
+Maharashtra,Jalgaon,APMC Jalgaon,Chana (Gram),Kabuli,4067,4461,4301,2024-04-07
+Madhya Pradesh,Sagar,Mandi Sagar,Sugarcane,CO-86032,212,284,239,2024-04-06
+Uttar Pradesh,Agra,Mandi Agra,Chana (Gram),Desi,4095,4284,4226,2024-04-05
+Punjab,Ferozepur,Grain Market Ferozepur,Onion,Local,1187,1724,1445,2024-04-04
+Rajasthan,Udaipur,Mandi Udaipur,Chana (Gram),Kabuli,3979,4519,4215,2024-04-04
+Karnataka,Raichur,APMC Raichur,Potato,Local,954,1169,1104,2024-04-03
+Rajasthan,Jodhpur,Mandi Jodhpur,Cotton,Hybrid,4634,5090,4858,2024-04-03
+Madhya Pradesh,Gwalior,Mandi Gwalior,Sugarcane,Local,225,297,297,2024-04-03
+Uttarakhand,Almora,APMC Almora,Sugarcane,Co-0238,303,367,321,2024-04-03
+Uttarakhand,Champawat,APMC Tanakpur,Wheat,PBW-343,2054,2395,2291,2024-04-03
+Maharashtra,Aurangabad,APMC Aurangabad,Wheat,PBW-343,1764,2049,1865,2024-04-02
+Punjab,Ludhiana,Grain Market Ludhiana,Tomato,Desi,1184,2140,1710,2024-04-02
+Madhya Pradesh,Sagar,Mandi Sagar,Tomato,Desi,1263,2279,1790,2024-04-02
+Rajasthan,Alwar,Mandi Alwar,Wheat,Lokwan,1763,2086,1940,2024-04-02
+Punjab,Patiala,Grain Market Patiala,Potato,Jyoti,906,1220,1022,2024-04-02
+Rajasthan,Kota,Mandi Kota,Cotton,DCH-32,4246,5049,4610,2024-04-01
+Maharashtra,Kolhapur,APMC Kolhapur,Wheat,Sharbati,1798,2080,1894,2024-04-01
+Rajasthan,Kota,Mandi Kota,Potato,Kufri Chandramukhi,897,1132,995,2024-04-01
+Punjab,Patiala,Grain Market Patiala,Sugarcane,Co-0238,214,336,279,2024-04-01
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Chana (Gram),Desi,4322,4657,4567,2024-04-01
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Onion,Nasik Red,1268,1770,1688,2024-04-01
+Maharashtra,Nashik,APMC Nashik,Soybean,JS-9560,3367,3879,3619,2024-03-31
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Cotton,Bunny,4530,4982,4780,2024-03-31
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Potato,Jyoti,922,1212,1021,2024-03-31
+Uttarakhand,Bageshwar,APMC Bageshwar,Rice,Sona Masoori,2498,2825,2531,2024-03-31
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Wheat,PBW-343,2115,2332,2307,2024-03-31
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Tomato,Hybrid,1377,2114,1705,2024-03-31
+Uttar Pradesh,Agra,Mandi Agra,Tomato,Hybrid,1826,2587,2248,2024-03-30
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Maize,Sweet Corn,1943,2248,2134,2024-03-30
+Uttar Pradesh,Kanpur,Mandi Kanpur,Maize,Sweet Corn,1988,2269,2127,2024-03-30
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Wheat,Lokwan,2082,2448,2135,2024-03-30
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Wheat,PBW-343,2131,2271,2181,2024-03-30
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Maize,Yellow,1718,1933,1847,2024-03-30
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Rice,Sona Masoori,2410,2782,2550,2024-03-30
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Rice,Basmati,2613,3131,2640,2024-03-30
+Rajasthan,Jodhpur,Mandi Jodhpur,Potato,Kufri Chandramukhi,1267,1495,1372,2024-03-29
+Maharashtra,Nagpur,APMC Nagpur,Wheat,PBW-343,2342,2649,2467,2024-03-29
+Rajasthan,Jaipur,Mandi Jaipur,Maize,White,1948,2159,2029,2024-03-29
+Rajasthan,Jodhpur,Mandi Jodhpur,Cotton,American,6043,6973,6528,2024-03-29
+Punjab,Sangrur,Grain Market Sangrur,Chana (Gram),Kabuli,5292,5615,5497,2024-03-29
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Potato,Kufri Jyoti,1243,1518,1284,2024-03-29
+Karnataka,Bellary,APMC Bellary,Rice,Ponni,3042,3508,3302,2024-03-28
+Madhya Pradesh,Bhopal,Mandi Bhopal,Wheat,MP Wheat,2343,2640,2449,2024-03-28
+Maharashtra,Solapur,APMC Solapur,Wheat,PBW-343,2349,2621,2517,2024-03-28
+Uttar Pradesh,Bareilly,Mandi Bareilly,Cotton,American,6200,6512,6328,2024-03-27
+Maharashtra,Nashik,APMC Nashik,Onion,White Onion,1449,1822,1684,2024-03-26
+Maharashtra,Aurangabad,APMC Aurangabad,Chana (Gram),Local,5376,5556,5511,2024-03-26
+Punjab,Moga,Grain Market Moga,Onion,Local,1585,2167,1861,2024-03-26
+Rajasthan,Bikaner,Mandi Bikaner,Wheat,Sharbati,2383,2689,2534,2024-03-26
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Wheat,Sharbati,2333,2705,2551,2024-03-25
+Maharashtra,Ahmednagar,APMC Ahmednagar,Sugarcane,CoC-671,283,386,296,2024-03-25
+Rajasthan,Kota,Mandi Kota,Chana (Gram),Kabuli,5256,5602,5472,2024-03-24
+Rajasthan,Alwar,Mandi Alwar,Wheat,MP Wheat,2355,2692,2558,2024-03-24
+Rajasthan,Ajmer,Mandi Ajmer,Potato,Kufri Pukhraj,1244,1565,1408,2024-03-23
+Maharashtra,Nashik,APMC Nashik,Tomato,Hybrid,1863,2710,2251,2024-03-23
+Rajasthan,Jodhpur,Mandi Jodhpur,Onion,Local,1604,2039,1850,2024-03-23
+Punjab,Amritsar,Grain Market Amritsar,Tomato,Local,1851,2120,1998,2024-03-21
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Cotton,Hybrid,5987,6720,6314,2024-03-20
+Punjab,Bathinda,Grain Market Bathinda,Soybean,NRC-37,4590,4841,4671,2024-03-20
+Punjab,Patiala,Grain Market Patiala,Onion,Bellary Red,1596,2192,1854,2024-03-20
+Uttar Pradesh,Varanasi,Mandi Varanasi,Maize,Sweet Corn,1926,2245,2108,2024-03-20
+Uttar Pradesh,Kanpur,Mandi Kanpur,Sugarcane,CO-86032,271,386,310,2024-03-20
+Rajasthan,Jaipur,Mandi Jaipur,Rice,IR-36,2925,3445,3148,2024-03-19
+Punjab,Jalandhar,Grain Market Jalandhar,Onion,Nasik Red,1607,2013,1797,2024-03-18
+Uttar Pradesh,Meerut,Mandi Meerut,Tomato,Desi,1922,2488,2180,2024-03-17
+Rajasthan,Alwar,Mandi Alwar,Wheat,PBW-343,2358,2645,2527,2024-03-17
+Madhya Pradesh,Ujjain,Mandi Ujjain,Tomato,Local,1729,2242,1941,2024-03-17
+Madhya Pradesh,Sagar,Mandi Sagar,Sugarcane,CoC-671,294,352,315,2024-03-17
+Uttar Pradesh,Meerut,Mandi Meerut,Onion,Bellary Red,1592,1872,1730,2024-03-16
+Uttar Pradesh,Kanpur,Mandi Kanpur,Sugarcane,CO-86032,285,382,313,2024-03-16
+Karnataka,Belgaum,APMC Belgaum,Rice,Ponni,3011,3188,3076,2024-03-15
+Rajasthan,Jaipur,Mandi Jaipur,Cotton,DCH-32,5959,6636,6255,2024-03-15
+Rajasthan,Jodhpur,Mandi Jodhpur,Potato,Kufri Pukhraj,1193,1531,1400,2024-03-15
+Karnataka,Mysore,APMC Mysore,Cotton,DCH-32,5743,6666,6238,2024-03-15
+Madhya Pradesh,Dewas,Mandi Dewas,Rice,Sona Masoori,2904,3282,3057,2024-03-14
+Karnataka,Shimoga,APMC Shimoga,Onion,White Onion,1284,2001,1634,2024-03-14
+Maharashtra,Solapur,APMC Solapur,Maize,White,1902,2106,1992,2024-03-13
+Uttarakhand,Bageshwar,APMC Bageshwar,Chana (Gram),Desi,4446,4830,4513,2024-03-13
+Uttarakhand,Champawat,APMC Tanakpur,Wheat,PBW-343,2057,2369,2271,2024-03-13
+Uttar Pradesh,Kanpur,Mandi Kanpur,Soybean,JS-9560,4463,4745,4569,2024-03-12
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Wheat,PBW-343,2036,2269,2144,2024-03-12
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Maize,Yellow,1670,1996,1940,2024-03-12
+Punjab,Moga,Grain Market Moga,Cotton,Bunny,5705,6117,5866,2024-03-11
+Rajasthan,Kota,Mandi Kota,Wheat,Sharbati,2242,2516,2424,2024-03-11
+Rajasthan,Alwar,Mandi Alwar,Potato,Jyoti,1186,1462,1320,2024-03-11
+Uttar Pradesh,Lucknow,Mandi Lucknow,Chana (Gram),Kabuli,4934,5384,5120,2024-03-11
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Rice,Sona Masoori,2524,2684,2558,2024-03-11
+Karnataka,Mysore,APMC Mysore,Wheat,PBW-343,2213,2512,2339,2024-03-10
+Rajasthan,Nagaur,Mandi Nagaur,Maize,White,1888,2160,2020,2024-03-10
+Uttarakhand,Almora,APMC Almora,Onion,Nasik Red,1380,1644,1418,2024-03-10
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Potato,Kufri Jyoti,1113,1515,1378,2024-03-10
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Maize,Yellow,1731,2047,1999,2024-03-10
+Karnataka,Bellary,APMC Bellary,Wheat,PBW-343,2214,2602,2457,2024-03-09
+Punjab,Jalandhar,Grain Market Jalandhar,Tomato,Hybrid,1763,2193,1940,2024-03-09
+Rajasthan,Alwar,Mandi Alwar,Tomato,Cherry,1616,2254,1933,2024-03-09
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Rice,Sona Masoori,2474,2799,2558,2024-03-09
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Wheat,PBW-343,2154,2311,2251,2024-03-09
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Sugarcane,Co-0238,300,348,305,2024-03-09
+Maharashtra,Ahmednagar,APMC Ahmednagar,Chana (Gram),Local,4897,5560,5266,2024-03-08
+Punjab,Ludhiana,Grain Market Ludhiana,Tomato,Local,1782,2494,2171,2024-03-08
+Karnataka,Mysore,APMC Mysore,Cotton,Hybrid,5699,6549,6116,2024-03-08
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Maize,Yellow,1718,2001,1799,2024-03-08
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Potato,Kufri Jyoti,1065,1377,1236,2024-03-08
+Uttar Pradesh,Agra,Mandi Agra,Tomato,Local,1660,2545,2063,2024-03-07
+Karnataka,Belgaum,APMC Belgaum,Wheat,PBW-343,2187,2562,2325,2024-03-07
+Rajasthan,Alwar,Mandi Alwar,Potato,Local,1132,1460,1337,2024-03-06
+Karnataka,Raichur,APMC Raichur,Cotton,Hybrid,5548,6119,5812,2024-03-06
+Karnataka,Hassan,APMC Hassan,Potato,Kufri Pukhraj,1151,1507,1352,2024-03-05
+Rajasthan,Bikaner,Mandi Bikaner,Soybean,NRC-37,4377,4758,4570,2024-03-05
+Uttar Pradesh,Agra,Mandi Agra,Sugarcane,Local,264,340,340,2024-03-03
+Rajasthan,Kota,Mandi Kota,Cotton,Bunny,5368,6427,5871,2024-03-03
+Punjab,Jalandhar,Grain Market Jalandhar,Wheat,MP Wheat,2269,2517,2360,2024-03-03
+Punjab,Ludhiana,Grain Market Ludhiana,Rice,IR-36,2712,3176,2907,2024-03-02
+Karnataka,Shimoga,APMC Shimoga,Potato,Jyoti,1122,1465,1310,2024-03-02
+Karnataka,Bellary,APMC Bellary,Sugarcane,CO-86032,253,358,293,2024-03-02
+Rajasthan,Nagaur,Mandi Nagaur,Tomato,Local,1481,2614,1998,2024-03-01
+Maharashtra,Ahmednagar,APMC Ahmednagar,Wheat,PBW-343,2194,2524,2340,2024-02-29
+Rajasthan,Kota,Mandi Kota,Potato,Kufri Chandramukhi,1202,1403,1265,2024-02-29
+Karnataka,Dharwad,APMC Dharwad,Soybean,Local,4255,4772,4481,2024-02-28
+Punjab,Sangrur,Grain Market Sangrur,Tomato,Local,1818,2099,1960,2024-02-28
+Maharashtra,Kolhapur,APMC Kolhapur,Maize,Yellow,1729,2104,1950,2024-02-27
+Punjab,Ferozepur,Grain Market Ferozepur,Soybean,JS-9560,4293,4686,4538,2024-02-27
+Karnataka,Belgaum,APMC Belgaum,Cotton,American,5538,6243,5889,2024-02-26
+Uttar Pradesh,Meerut,Mandi Meerut,Rice,IR-36,2795,3144,2953,2024-02-26
+Madhya Pradesh,Indore,Mandi Indore,Rice,IR-36,2689,3262,2949,2024-02-26
+Karnataka,Belgaum,APMC Belgaum,Potato,Kufri Pukhraj,1132,1479,1313,2024-02-25
+Rajasthan,Nagaur,Mandi Nagaur,Tomato,Hybrid,1638,2534,2109,2024-02-25
+Karnataka,Mysore,APMC Mysore,Sugarcane,CO-86032,265,393,348,2024-02-25
+Punjab,Jalandhar,Grain Market Jalandhar,Tomato,Hybrid,1744,2033,1853,2024-02-25
+Rajasthan,Alwar,Mandi Alwar,Cotton,American,5611,5933,5773,2024-02-24
+Rajasthan,Bikaner,Mandi Bikaner,Chana (Gram),Local,4884,5101,4957,2024-02-24
+Karnataka,Davangere,APMC Davangere,Chana (Gram),JG-11,4725,5246,5003,2024-02-24
+Uttar Pradesh,Agra,Mandi Agra,Maize,Yellow,1766,1967,1856,2024-02-24
+Rajasthan,Jaipur,Mandi Jaipur,Chana (Gram),Local,4671,5075,4835,2024-02-23
+Uttar Pradesh,Bareilly,Mandi Bareilly,Rice,Ponni,2769,3251,2969,2024-02-23
+Maharashtra,Pune,APMC Pune,Soybean,JS-335,4212,4459,4351,2024-02-23
+Maharashtra,Ahmednagar,APMC Ahmednagar,Soybean,JS-335,4228,4508,4348,2024-02-22
+Maharashtra,Ahmednagar,APMC Ahmednagar,Potato,Local,1168,1469,1316,2024-02-22
+Maharashtra,Kolhapur,APMC Kolhapur,Maize,Yellow,1740,2041,1872,2024-02-22
+Uttar Pradesh,Meerut,Mandi Meerut,Wheat,Lokwan,2145,2435,2323,2024-02-21
+Rajasthan,Jaipur,Mandi Jaipur,Tomato,Desi,1521,2111,1827,2024-02-21
+Uttarakhand,Almora,APMC Almora,Tomato,Local,1381,1892,1604,2024-02-21
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Rice,Sona Masoori,2409,2770,2618,2024-02-21
+Punjab,Bathinda,Grain Market Bathinda,Sugarcane,CO-86032,270,375,294,2024-02-20
+Madhya Pradesh,Gwalior,Mandi Gwalior,Wheat,PBW-343,2088,2477,2243,2024-02-20
+Punjab,Sangrur,Grain Market Sangrur,Rice,Basmati,2678,3198,2890,2024-02-20
+Uttar Pradesh,Lucknow,Mandi Lucknow,Maize,White,1777,2026,1890,2024-02-20
+Uttarakhand,Bageshwar,APMC Bageshwar,Potato,Local,1085,1389,1171,2024-02-20
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Wheat,PBW-343,2151,2367,2323,2024-02-20
+Rajasthan,Udaipur,Mandi Udaipur,Maize,Yellow,1698,1957,1812,2024-02-19
+Uttarakhand,Champawat,APMC Tanakpur,Soybean,JS-335,3753,4080,3924,2024-02-19
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Soybean,JS-335,3817,4150,3844,2024-02-19
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Chana (Gram),Desi,4362,4839,4611,2024-02-19
+Maharashtra,Kolhapur,APMC Kolhapur,Wheat,MP Wheat,2099,2399,2224,2024-02-18
+Punjab,Ferozepur,Grain Market Ferozepur,Chana (Gram),Kabuli,4696,5229,4926,2024-02-18
+Madhya Pradesh,Indore,Mandi Indore,Tomato,Local,1753,2149,1915,2024-02-18
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Soybean,JS-335,3929,4135,4069,2024-02-18
+Punjab,Amritsar,Grain Market Amritsar,Rice,Basmati,2593,3173,2850,2024-02-17
+Madhya Pradesh,Rewa,Mandi Rewa,Tomato,Hybrid,1508,2451,1934,2024-02-17
+Punjab,Amritsar,Grain Market Amritsar,Wheat,Sharbati,2109,2464,2274,2024-02-17
+Rajasthan,Bikaner,Mandi Bikaner,Potato,Kufri Pukhraj,1093,1346,1207,2024-02-17
+Karnataka,Belgaum,APMC Belgaum,Maize,White,1681,2050,1862,2024-02-17
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Soybean,JS-335,3907,4072,4036,2024-02-17
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Maize,Yellow,1799,1917,1854,2024-02-17
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Rice,Basmati,2725,3158,2892,2024-02-17
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Sugarcane,Co-0238,299,350,299,2024-02-17
+Madhya Pradesh,Dewas,Mandi Dewas,Potato,Kufri Pukhraj,1125,1362,1210,2024-02-16
+Rajasthan,Kota,Mandi Kota,Maize,Baby Corn,1684,1923,1831,2024-02-16
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Onion,Nasik Red,1256,1678,1567,2024-02-16
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Soybean,Local,4060,4315,4236,2024-02-14
+Madhya Pradesh,Ujjain,Mandi Ujjain,Wheat,Lokwan,2118,2382,2255,2024-02-14
+Rajasthan,Kota,Mandi Kota,Sugarcane,CoC-671,247,348,334,2024-02-14
+Uttar Pradesh,Kanpur,Mandi Kanpur,Sugarcane,Local,265,375,346,2024-02-13
+Uttar Pradesh,Varanasi,Mandi Varanasi,Cotton,Bunny,5368,5599,5528,2024-02-13
+Maharashtra,Jalgaon,APMC Jalgaon,Maize,White,1676,1884,1803,2024-02-12
+Punjab,Jalandhar,Grain Market Jalandhar,Cotton,Bunny,5182,5937,5527,2024-02-11
+Rajasthan,Jodhpur,Mandi Jodhpur,Cotton,Hybrid,5040,6021,5509,2024-02-11
+Madhya Pradesh,Sagar,Mandi Sagar,Tomato,Local,1478,2094,1829,2024-02-11
+Uttar Pradesh,Mathura,Mandi Mathura,Maize,Yellow,1718,1902,1775,2024-02-10
+Rajasthan,Udaipur,Mandi Udaipur,Soybean,JS-9560,3985,4522,4209,2024-02-10
+Uttar Pradesh,Kanpur,Mandi Kanpur,Rice,Ponni,2516,2984,2800,2024-02-10
+Rajasthan,Alwar,Mandi Alwar,Soybean,JS-9560,3993,4470,4226,2024-02-10
+Maharashtra,Solapur,APMC Solapur,Rice,Ponni,2555,3130,2826,2024-02-10
+Karnataka,Mysore,APMC Mysore,Chana (Gram),Desi,4430,5022,4752,2024-02-08
+Rajasthan,Jodhpur,Mandi Jodhpur,Sugarcane,Local,229,374,342,2024-02-08
+Punjab,Patiala,Grain Market Patiala,Wheat,Lokwan,2033,2421,2222,2024-02-07
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Soybean,NRC-37,3953,4367,4168,2024-02-07
+Karnataka,Bellary,APMC Bellary,Potato,Local,1038,1273,1108,2024-02-07
+Rajasthan,Jodhpur,Mandi Jodhpur,Sugarcane,CO-86032,239,342,269,2024-02-07
+Rajasthan,Kota,Mandi Kota,Potato,Jyoti,1049,1286,1206,2024-02-06
+Uttar Pradesh,Bareilly,Mandi Bareilly,Maize,Yellow,1658,1950,1807,2024-02-06
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Cotton,American,5175,5667,5382,2024-02-05
+Punjab,Ferozepur,Grain Market Ferozepur,Soybean,NRC-37,3907,4161,4079,2024-02-05
+Rajasthan,Jodhpur,Mandi Jodhpur,Chana (Gram),Local,4364,4914,4668,2024-02-04
+Madhya Pradesh,Dewas,Mandi Dewas,Cotton,American,4945,5946,5402,2024-02-04
+Rajasthan,Ajmer,Mandi Ajmer,Tomato,Cherry,1561,2163,1844,2024-02-04
+Punjab,Sangrur,Grain Market Sangrur,Rice,Sona Masoori,2579,2940,2723,2024-02-03
+Maharashtra,Nagpur,APMC Nagpur,Chana (Gram),Desi,4512,4928,4691,2024-02-03
+Punjab,Patiala,Grain Market Patiala,Onion,Bellary Red,1335,2017,1670,2024-02-03
+Rajasthan,Bikaner,Mandi Bikaner,Maize,Sweet Corn,1659,1961,1769,2024-02-03
+Maharashtra,Nagpur,APMC Nagpur,Potato,Local,1060,1337,1195,2024-02-02
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Potato,Kufri Chandramukhi,1057,1298,1174,2024-02-02
+Karnataka,Shimoga,APMC Shimoga,Sugarcane,CoC-671,243,340,312,2024-02-02
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Chana (Gram),Desi,4437,4964,4702,2024-02-02
+Maharashtra,Pune,APMC Pune,Soybean,Local,3865,4136,4040,2024-02-02
+Rajasthan,Jodhpur,Mandi Jodhpur,Maize,Sweet Corn,1592,1882,1784,2024-02-02
+Rajasthan,Ajmer,Mandi Ajmer,Maize,Baby Corn,1593,1919,1756,2024-02-02
+Maharashtra,Jalgaon,APMC Jalgaon,Sugarcane,CoC-671,248,343,327,2024-02-02
+Rajasthan,Udaipur,Mandi Udaipur,Chana (Gram),Local,4438,4742,4552,2024-02-01
+Madhya Pradesh,Rewa,Mandi Rewa,Soybean,NRC-37,3937,4219,4070,2024-02-01
+Uttar Pradesh,Meerut,Mandi Meerut,Tomato,Local,1390,2008,1724,2024-02-01
+Uttar Pradesh,Mathura,Mandi Mathura,Wheat,PBW-343,2000,2346,2212,2024-02-01
+Rajasthan,Bikaner,Mandi Bikaner,Sugarcane,Local,242,331,294,2024-02-01
+Punjab,Ferozepur,Grain Market Ferozepur,Onion,Local,1324,1526,1414,2024-01-31
+Karnataka,Bellary,APMC Bellary,Soybean,NRC-37,3755,4133,3922,2024-01-31
+Uttarakhand,Almora,APMC Almora,Sugarcane,Co-0238,306,353,346,2024-01-31
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Wheat,Lokwan,2083,2376,2294,2024-01-31
+Punjab,Moga,Grain Market Moga,Sugarcane,Local,250,312,295,2024-01-30
+Uttarakhand,Bageshwar,APMC Bageshwar,Soybean,JS-335,3786,4117,3984,2024-01-30
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Wheat,PBW-343,2040,2265,2241,2024-01-30
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Tomato,Hybrid,1538,2128,2124,2024-01-30
+Uttar Pradesh,Mathura,Mandi Mathura,Wheat,PBW-343,1966,2278,2118,2024-01-29
+Rajasthan,Jaipur,Mandi Jaipur,Sugarcane,CoC-671,224,304,266,2024-01-29
+Punjab,Ludhiana,Grain Market Ludhiana,Rice,IR-36,2527,2958,2733,2024-01-29
+Uttarakhand,Champawat,APMC Tanakpur,Rice,Sona Masoori,2542,2695,2633,2024-01-29
+Karnataka,Davangere,APMC Davangere,Tomato,Hybrid,1421,2245,1796,2024-01-28
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Onion,Nasik Red,1422,1705,1492,2024-01-28
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Potato,Kufri Jyoti,1226,1487,1294,2024-01-28
+Rajasthan,Udaipur,Mandi Udaipur,Sugarcane,CO-86032,222,314,223,2024-01-27
+Punjab,Sangrur,Grain Market Sangrur,Rice,Ponni,2464,2781,2628,2024-01-27
+Punjab,Sangrur,Grain Market Sangrur,Wheat,Lokwan,1976,2295,2146,2024-01-27
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Soybean,JS-335,3869,4103,4094,2024-01-27
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Rice,Sona Masoori,2371,2788,2693,2024-01-27
+Rajasthan,Jaipur,Mandi Jaipur,Cotton,DCH-32,4850,5560,5240,2024-01-26
+Punjab,Amritsar,Grain Market Amritsar,Onion,Nasik Red,1106,1622,1327,2024-01-26
+Uttar Pradesh,Meerut,Mandi Meerut,Sugarcane,CoC-671,222,362,277,2024-01-26
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Rice,Sona Masoori,2364,2782,2428,2024-01-26
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Onion,Nasik Red,1388,1701,1525,2024-01-26
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Rice,Sona Masoori,2484,2833,2703,2024-01-26
+Madhya Pradesh,Ujjain,Mandi Ujjain,Wheat,Sharbati,1946,2293,2166,2024-01-25
+Rajasthan,Alwar,Mandi Alwar,Wheat,Lokwan,1866,2200,2032,2024-01-24
+Maharashtra,Pune,APMC Pune,Rice,Sona Masoori,2455,2810,2598,2024-01-24
+Maharashtra,Jalgaon,APMC Jalgaon,Chana (Gram),Kabuli,4222,4850,4552,2024-01-23
+Karnataka,Mysore,APMC Mysore,Soybean,NRC-37,3707,4272,3965,2024-01-23
+Madhya Pradesh,Bhopal,Mandi Bhopal,Wheat,Sharbati,1873,2157,2052,2024-01-23
+Rajasthan,Kota,Mandi Kota,Soybean,NRC-37,3682,4252,3974,2024-01-23
+Madhya Pradesh,Gwalior,Mandi Gwalior,Rice,Sona Masoori,2466,2769,2607,2024-01-22
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Wheat,PBW-343,1848,2154,2033,2024-01-20
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Sugarcane,Local,214,330,295,2024-01-20
+Rajasthan,Udaipur,Mandi Udaipur,Potato,Kufri Chandramukhi,1017,1320,1188,2024-01-20
+Punjab,Bathinda,Grain Market Bathinda,Potato,Local,1037,1231,1106,2024-01-20
+Madhya Pradesh,Sagar,Mandi Sagar,Maize,Baby Corn,1577,1804,1702,2024-01-20
+Karnataka,Davangere,APMC Davangere,Wheat,MP Wheat,1911,2237,2101,2024-01-20
+Madhya Pradesh,Jabalpur,Mandi Jabalpur,Wheat,MP Wheat,1858,2292,2069,2024-01-20
+Uttar Pradesh,Gorakhpur,Mandi Gorakhpur,Maize,White,1562,1842,1661,2024-01-18
+Karnataka,Hassan,APMC Hassan,Soybean,Local,3572,4078,3845,2024-01-18
+Karnataka,Belgaum,APMC Belgaum,Sugarcane,Co-0238,208,342,276,2024-01-17
+Rajasthan,Jaipur,Mandi Jaipur,Onion,Nasik Red,1039,1490,1238,2024-01-17
+Karnataka,Mysore,APMC Mysore,Onion,White Onion,1220,1724,1439,2024-01-17
+Madhya Pradesh,Gwalior,Mandi Gwalior,Cotton,Bunny,4641,5107,4838,2024-01-17
+Rajasthan,Alwar,Mandi Alwar,Cotton,Bunny,4843,5445,5172,2024-01-16
+Madhya Pradesh,Gwalior,Mandi Gwalior,Sugarcane,Co-0238,222,313,246,2024-01-16
+Karnataka,Dharwad,APMC Dharwad,Soybean,NRC-37,3657,4008,3818,2024-01-16
+Maharashtra,Kolhapur,APMC Kolhapur,Sugarcane,Co-0238,220,311,276,2024-01-16
+Madhya Pradesh,Bhopal,Mandi Bhopal,Potato,Kufri Pukhraj,996,1236,1119,2024-01-16
+Punjab,Ludhiana,Grain Market Ludhiana,Sugarcane,Local,211,306,239,2024-01-15
+Karnataka,Shimoga,APMC Shimoga,Sugarcane,CO-86032,208,289,276,2024-01-15
+Karnataka,Raichur,APMC Raichur,Onion,Nasik Red,1226,1759,1540,2024-01-14
+Karnataka,Dharwad,APMC Dharwad,Cotton,Bunny,4601,5662,5107,2024-01-14
+Maharashtra,Aurangabad,APMC Aurangabad,Tomato,Cherry,1187,2236,1699,2024-01-13
+Madhya Pradesh,Gwalior,Mandi Gwalior,Rice,Basmati,2354,2831,2616,2024-01-13
+Punjab,Sangrur,Grain Market Sangrur,Soybean,NRC-37,3605,3829,3754,2024-01-11
+Punjab,Bathinda,Grain Market Bathinda,Wheat,PBW-343,1789,2046,1963,2024-01-10
+Uttar Pradesh,Lucknow,Mandi Lucknow,Soybean,Local,3577,3850,3685,2024-01-10
+Rajasthan,Nagaur,Mandi Nagaur,Onion,White Onion,1223,1905,1516,2024-01-10
+Uttarakhand,Champawat,APMC Tanakpur,Rice,Basmati,2607,3002,2766,2024-01-10
+Uttarakhand,Tehri Garhwal,APMC Chamba (Tehri),Wheat,Lokwan,2108,2290,2128,2024-01-10
+Rajasthan,Bikaner,Mandi Bikaner,Chana (Gram),Local,4048,4552,4293,2024-01-09
+Madhya Pradesh,Indore,Mandi Indore,Potato,Kufri Pukhraj,906,1240,1098,2024-01-09
+Karnataka,Davangere,APMC Davangere,Maize,Yellow,1469,1680,1546,2024-01-09
+Punjab,Moga,Grain Market Moga,Soybean,Local,3558,3817,3638,2024-01-09
+Uttarakhand,Udham Singh Nagar,Rudrapur Mandi USN,Rice,Basmati,2735,2973,2890,2024-01-09
+Punjab,Amritsar,Grain Market Amritsar,Chana (Gram),JG-11,3983,4435,4224,2024-01-08
+Karnataka,Shimoga,APMC Shimoga,Wheat,PBW-343,1837,2046,1928,2024-01-08
+Uttar Pradesh,Mathura,Mandi Mathura,Maize,Sweet Corn,1449,1782,1590,2024-01-08
+Uttarakhand,Almora,APMC Almora,Rice,Basmati,2655,3022,2864,2024-01-08
+Uttarakhand,Dehradun,Niranjanpur Mandi Dehradun,Wheat,PBW-343,2069,2299,2099,2024-01-08
+Uttarakhand,Rudraprayag,APMC Rudraprayag,Onion,Nasik Red,1363,1625,1420,2024-01-08
+Madhya Pradesh,Indore,Mandi Indore,Rice,Basmati,2308,2694,2520,2024-01-07
+Uttarakhand,Bageshwar,APMC Bageshwar,Rice,Basmati,2603,3108,2855,2024-01-07
+Uttarakhand,Chamoli,APMC Gopeshwar (Chamoli),Sugarcane,Co-0238,292,362,301,2024-01-07
+Uttarakhand,Haridwar,APMC Roorkee (Haridwar),Tomato,Hybrid,1565,1908,1899,2024-01-07
+Uttarakhand,Pauri Garhwal,Kotdwar Mandi Pauri,Onion,Nasik Red,1324,1653,1404,2024-01-07
+Uttarakhand,Pithoragarh,APMC Pithoragarh,Rice,Sona Masoori,2397,2722,2629,2024-01-07
+Uttarakhand,Uttarkashi,APMC Uttarkashi,Onion,Nasik Red,1384,1647,1430,2024-01-07
+Punjab,Bathinda,Grain Market Bathinda,Potato,Kufri Pukhraj,990,1262,1161,2024-01-06
+Punjab,Moga,Grain Market Moga,Wheat,Lokwan,1774,2133,1909,2024-01-06
+Uttarakhand,Nainital,Haldwani Mandi Nainital,Chana (Gram),Desi,4488,4816,4685,2024-01-06
+Madhya Pradesh,Rewa,Mandi Rewa,Cotton,DCH-32,4515,5497,5056,2024-01-05
+Madhya Pradesh,Indore,Mandi Indore,Soybean,Local,3468,3932,3724,2024-01-05
+Karnataka,Hassan,APMC Hassan,Rice,Ponni,2355,2715,2551,2024-01-05
+Karnataka,Raichur,APMC Raichur,Maize,Yellow,1445,1710,1529,2024-01-04
+Karnataka,Dharwad,APMC Dharwad,Sugarcane,CO-86032,211,299,289,2024-01-04
+Punjab,Bathinda,Grain Market Bathinda,Sugarcane,CoC-671,213,332,311,2024-01-04
+Madhya Pradesh,Gwalior,Mandi Gwalior,Potato,Local,924,1259,1065,2024-01-04
+Karnataka,Mysore,APMC Mysore,Potato,Local,898,1251,1072,2024-01-03
+Punjab,Moga,Grain Market Moga,Chana (Gram),Desi,3994,4227,4145,2024-01-03
+Punjab,Sangrur,Grain Market Sangrur,Chana (Gram),Local,3984,4300,4151,2024-01-02
+Punjab,Jalandhar,Grain Market Jalandhar,Rice,IR-36,2258,2578,2434,2024-01-02
+Uttar Pradesh,Kanpur,Mandi Kanpur,Tomato,Desi,1234,1786,1502,2024-01-01
